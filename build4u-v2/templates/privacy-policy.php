@@ -15,7 +15,9 @@ b4v2_page_hero(
 		'label' => 'YOUR INFORMATION',
 		'title' => 'Only what the enquiry needs.',
 		'copy'  => 'We ask for contact and project details so the team can respond to your request.',
-		'steps' => array( 'You choose what to share', 'We use it to respond', 'You can ask us about it' ),
+		'steps'        => array( 'You choose what to share', 'We use it to respond', 'You can ask us about it' ),
+		'action_label' => 'Ask a privacy question',
+		'action_url'   => 'mailto:support@build4u.in',
 	)
 );
 ?>

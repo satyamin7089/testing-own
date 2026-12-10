@@ -94,54 +94,110 @@ function b4v2_immersive_sections( $page_key ) {
 	if ( ! isset( $all_sections[ $page_key ] ) ) {
 		return;
 	}
-	$layouts = array( 'signal', 'cards', 'steps' );
+
+	$layout_plans = array(
+		'about'        => array( 'manifesto', 'timeline', 'columns', 'orbit' ),
+		'case-studies' => array( 'evidence', 'timeline', 'manifesto', 'comparison', 'ledger', 'orbit' ),
+		'contact'      => array( 'contact', 'columns', 'journey', 'statement', 'ledger', 'orbit', 'process' ),
+		'marketing4u'  => array( 'journey', 'statement', 'timeline', 'columns', 'ledger' ),
+		'pricing'      => array( 'comparison', 'ledger', 'columns', 'statement' ),
+		'resources'    => array( 'toolkit', 'statement', 'ledger', 'orbit', 'timeline' ),
+		'seo4u'        => array( 'search', 'ledger', 'timeline' ),
+		'services'     => array( 'constellation', 'columns', 'statement', 'timeline', 'ledger' ),
+		'smo4u'        => array( 'calendar', 'statement', 'timeline', 'ledger' ),
+		'solutions'    => array( 'system', 'comparison', 'ledger', 'orbit', 'timeline' ),
+		'terms'        => array( 'legal' ),
+		'website4u'    => array( 'website', 'statement', 'timeline' ),
+		'whatsapp4u'   => array( 'conversation', 'statement', 'timeline', 'ledger' ),
+	);
+	$layout_families = array(
+		'manifesto'     => 'statement',
+		'statement'     => 'statement',
+		'contact'       => 'statement',
+		'legal'         => 'statement',
+		'evidence'      => 'ledger',
+		'ledger'        => 'ledger',
+		'toolkit'       => 'ledger',
+		'conversation'  => 'ledger',
+		'timeline'      => 'timeline',
+		'journey'       => 'timeline',
+		'calendar'      => 'timeline',
+		'process'       => 'timeline',
+		'columns'       => 'columns',
+		'comparison'    => 'columns',
+		'website'       => 'columns',
+		'orbit'         => 'orbit',
+		'search'        => 'orbit',
+		'constellation' => 'orbit',
+		'system'        => 'orbit',
+	);
+	$plans = isset( $layout_plans[ $page_key ] ) ? $layout_plans[ $page_key ] : array();
+
 	foreach ( $all_sections[ $page_key ] as $index => $section ) {
-		$layout = $layouts[ $index % count( $layouts ) ];
+		$layout = isset( $plans[ $index ] ) ? $plans[ $index ] : 'statement';
+		$family = isset( $layout_families[ $layout ] ) ? $layout_families[ $layout ] : 'statement';
 		?>
-		<section class="section depth-section depth-section--<?php echo esc_attr( $layout ); ?> depth-section--tone-<?php echo esc_attr( (string) ( $index % 2 ) ); ?>">
-			<div class="container depth-section__container">
-				<?php if ( 'cards' === $layout ) : ?>
-					<header class="depth-section__heading" data-reveal>
+		<section class="section depth-section depth-section--page-<?php echo esc_attr( $page_key ); ?> depth-section--tone-<?php echo esc_attr( (string) ( $index % 2 ) ); ?> depth-section--<?php echo esc_attr( $layout ); ?> depth-story--<?php echo esc_attr( $family ); ?>">
+			<div class="container depth-story__container">
+				<?php if ( 'statement' === $family ) : ?>
+					<div class="depth-story__statement" data-reveal>
 						<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $section['eyebrow'] ); ?></p>
 						<h2><?php echo esc_html( $section['title'] ); ?></h2>
-						<p><?php echo esc_html( $section['copy'] ); ?></p>
-					</header>
-					<div class="depth-card-grid">
-						<?php foreach ( $section['points'] as $point_index => $point ) : ?>
-							<article class="depth-card" data-reveal data-tilt>
-								<span class="depth-card__index">0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span>
-								<span class="depth-card__orb" aria-hidden="true"><?php echo b4v2_icon( array( 'spark', 'check', 'workflow' )[ $point_index ] ); ?></span>
-								<h3><?php echo esc_html( $point ); ?></h3>
-								<span class="depth-card__line" aria-hidden="true"></span>
-							</article>
-						<?php endforeach; ?>
+						<p class="depth-story__copy"><?php echo esc_html( $section['copy'] ); ?></p>
 					</div>
-				<?php elseif ( 'steps' === $layout ) : ?>
-					<header class="depth-section__heading depth-section__heading--wide" data-reveal>
+					<ul class="depth-story__phrases" aria-label="<?php echo esc_attr( $section['eyebrow'] . ' principles' ); ?>">
+						<?php foreach ( $section['points'] as $point ) : ?>
+							<li data-reveal><?php echo esc_html( $point ); ?></li>
+						<?php endforeach; ?>
+					</ul>
+				<?php elseif ( 'timeline' === $family ) : ?>
+					<header class="depth-story__lead" data-reveal>
 						<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $section['eyebrow'] ); ?></p>
 						<h2><?php echo esc_html( $section['title'] ); ?></h2>
 						<p><?php echo esc_html( $section['copy'] ); ?></p>
 					</header>
-					<ol class="depth-step-track">
+					<ol class="depth-story__timeline">
 						<?php foreach ( $section['points'] as $point_index => $point ) : ?>
-							<li class="depth-step" data-reveal data-tilt><span class="depth-step__number">0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><span class="depth-step__pulse" aria-hidden="true"></span><h3><?php echo esc_html( $point ); ?></h3></li>
+							<li data-reveal><span class="depth-story__timeline-number">0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><span class="depth-story__timeline-dot" aria-hidden="true"></span><strong><?php echo esc_html( $point ); ?></strong></li>
 						<?php endforeach; ?>
 					</ol>
+				<?php elseif ( 'columns' === $family ) : ?>
+					<div class="depth-story__columns-head" data-reveal>
+						<div><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $section['eyebrow'] ); ?></p><h2><?php echo esc_html( $section['title'] ); ?></h2></div>
+						<p><?php echo esc_html( $section['copy'] ); ?></p>
+					</div>
+					<ol class="depth-story__columns-list">
+						<?php foreach ( $section['points'] as $point_index => $point ) : ?>
+							<li data-reveal><span>0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><strong><?php echo esc_html( $point ); ?></strong></li>
+						<?php endforeach; ?>
+					</ol>
+				<?php elseif ( 'ledger' === $family ) : ?>
+					<div class="depth-story__ledger-layout">
+						<header class="depth-story__ledger-head" data-reveal>
+							<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $section['eyebrow'] ); ?></p>
+							<h2><?php echo esc_html( $section['title'] ); ?></h2>
+							<p><?php echo esc_html( $section['copy'] ); ?></p>
+						</header>
+						<ol class="depth-story__ledger">
+							<?php foreach ( $section['points'] as $point_index => $point ) : ?>
+								<li data-reveal><span class="depth-story__ledger-number">0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><strong><?php echo esc_html( $point ); ?></strong><span class="depth-story__ledger-mark" aria-hidden="true">↗</span></li>
+							<?php endforeach; ?>
+						</ol>
+					</div>
 				<?php else : ?>
-					<div class="depth-signal-grid">
-						<div class="depth-section__copy" data-reveal>
+					<div class="depth-story__orbit-layout">
+						<div class="depth-story__orbit-copy" data-reveal>
 							<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $section['eyebrow'] ); ?></p>
 							<h2><?php echo esc_html( $section['title'] ); ?></h2>
 							<p><?php echo esc_html( $section['copy'] ); ?></p>
 						</div>
-						<div class="depth-signal-panel" data-reveal data-tilt role="group" aria-label="<?php echo esc_attr( $section['eyebrow'] . ' practical checkpoints' ); ?>">
-							<div class="depth-signal-panel__head"><span class="depth-signal-panel__mark" aria-hidden="true">B4</span><span><?php echo esc_html( $section['eyebrow'] ); ?></span><span class="depth-signal-panel__live"><i></i> IN FOCUS</span></div>
+						<div class="depth-story__orbit-visual" role="group" aria-label="<?php echo esc_attr( $section['eyebrow'] . ' key elements' ); ?>">
+							<span class="depth-story__orbit-ring depth-story__orbit-ring--one" aria-hidden="true"></span><span class="depth-story__orbit-ring depth-story__orbit-ring--two" aria-hidden="true"></span>
 							<ol>
 								<?php foreach ( $section['points'] as $point_index => $point ) : ?>
-									<li><span>0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><b><?php echo esc_html( $point ); ?></b><i aria-hidden="true"></i></li>
+									<li data-reveal><span>0<?php echo esc_html( (string) ( $point_index + 1 ) ); ?></span><strong><?php echo esc_html( $point ); ?></strong></li>
 								<?php endforeach; ?>
 							</ol>
-							<div class="depth-signal-panel__foot"><span>CLARITY</span><i></i><span>OWNERSHIP</span><i></i><span>FOLLOW-THROUGH</span></div>
 						</div>
 					</div>
 				<?php endif; ?>

@@ -1,6 +1,6 @@
 # Build4U v2 WordPress theme
 
-Build4U v2 is a standalone WordPress theme inspired by the visual system in the existing Build4U site. It uses a dark navy canvas, bright cyan accents, a consistent Plus Jakarta Sans / Sora / Space Grotesk type system, a 3D-inspired motion system, global header and footer, and separate CSS and JavaScript for every page template. Typography uses fixed pixel sizes with explicit responsive breakpoints and does not use `rem` or `clamp()`. Each core page has at least ten content sections, excluding the shared header and footer. The theme includes two original illustrative 3D image sections and a preset-response chat demo. It does not depend on a page-builder, form, SEO, CRM or ecommerce plugin.
+Build4U v2 is a standalone WordPress theme for a considered, brand-first digital systems studio. A cinematic, original 3D hero artwork leads into a calm editorial rhythm: each core page has its own story modules instead of the same card-and-steps sequence. The design pairs a navy/cyan visual language with Plus Jakarta Sans, Sora, Space Grotesk and Fraunces; it uses fixed pixel type sizes, explicit responsive breakpoints, and neither `rem` nor `clamp()`. Page narratives are tailored to their subject rather than padded to a fixed section count. A single primary hero action leads into useful exploration; no generic closing CTA is repeated immediately before the footer. Home includes two additional illustrative image stories and a preset-response chat demo. The theme does not depend on a page-builder, form, SEO, CRM or ecommerce plugin.
 
 ## Install
 
@@ -42,8 +42,8 @@ The theme has no runtime dependency on a third-party plugin. That does not mean 
 - `assets/css/global.css`: shared design tokens, typography, header, footer and form styling.
 - `assets/css/pages/`: one page stylesheet per template.
 - `assets/css/experience.css`: fixed-size type scale, responsive refinements, light-theme contrast, 3D surfaces and motion components.
-- `assets/images/`: two compressed illustrative 3D images used in homepage feature sections.
+- `assets/images/`: one cinematic homepage hero background and two compressed illustrative 3D images for homepage feature sections.
 - `assets/js/global.js`: shared navigation, theme switch, scroll reveals, 3D pointer tilt, reading progress and quick-chat interactions.
 - `assets/js/pages/`: one page script per template.
 
-No visual breadcrumb trail is used in page banners. Every inner-page banner uses the same layout, type scale, action placement and visual panel so headings can change without changing the banner system.
+No visual breadcrumb trail is used in page banners. Inner-page heroes share a concise base structure for navigation clarity; below-hero narratives, visual rhythm and feature layouts are tailored to each template. The homepage uses a separate cinematic art direction.

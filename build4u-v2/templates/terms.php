@@ -15,7 +15,8 @@ b4v2_page_hero(
 		'label' => 'WEBSITE USE',
 		'title' => 'Clear information. Fair use.',
 		'copy'  => 'A website enquiry is a request to talk—not a signed project agreement.',
-		'steps' => array( 'Browse the information', 'Ask about a service', 'Agree scope separately' ),
+		'steps'        => array( 'Browse the information', 'Ask about a service', 'Agree scope separately' ),
+		'action_label' => 'Ask about a service',
 	)
 );
 ?>

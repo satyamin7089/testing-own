@@ -2,13 +2,6 @@
 
 defined( 'ABSPATH' ) || exit;
 ?>
-<section class="footer-invitation">
-	<div class="container footer-invitation__inner">
-		<div class="footer-invitation__mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-		<div class="footer-invitation__copy"><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>One clear next step</p><h2>Let’s make your digital setup work <span>together.</span></h2><p>Tell us what is slowing your business down. We’ll help you map the right next move.</p></div>
-		<a class="button button--primary" href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">Start a conversation <span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a>
-	</div>
-</section>
 <footer class="site-footer">
 	<div class="container site-footer__main">
 		<div class="site-footer__brand-block">

@@ -12,14 +12,16 @@ b4v2_page_hero(
 	'to work better.',
 	'Share a little about your business and what is getting in the way. We will review the request and reply using your preferred contact method.',
 	array(
-		'label' => 'START A CONVERSATION',
-		'title' => 'Clear questions. Useful next steps.',
-		'copy'  => 'No pressure to buy a package. Let’s understand the requirement first.',
-		'steps' => array( 'Tell us what is happening', 'We review the requirement', 'We respond with a next step' ),
+		'label'        => 'START A CONVERSATION',
+		'title'        => 'Clear questions. Useful next steps.',
+		'copy'         => 'No pressure to buy a package. Let’s understand the requirement first.',
+		'steps'        => array( 'Tell us what is happening', 'We review the requirement', 'We respond with a next step' ),
+		'action_label' => 'Go to the enquiry form',
+		'action_url'   => '#contact-form',
 	)
 );
 ?>
-	<section class="section contact-content-section"><div class="container contact-content-grid">
+	<section class="section contact-content-section" id="contact-form"><div class="container contact-content-grid">
 		<div class="contact-sidebar" data-reveal><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>REACH THE TEAM</p><h2>Choose how you’d like to <span>talk it through.</span></h2><p>Tell us your goals, timeline and current tools. We will help you identify the right starting point.</p><div class="contact-channel"><span><?php echo b4v2_icon( 'message' ); ?></span><div><small>WHATSAPP</small><a href="https://wa.me/917007607191" target="_blank" rel="noopener noreferrer">Chat with Build4U</a></div><span class="contact-channel__arrow">↗</span></div><div class="contact-channel"><span><?php echo b4v2_icon( 'phone' ); ?></span><div><small>CALL</small><a href="tel:+917007607191">+91 700 760 7191</a></div><span class="contact-channel__arrow">↗</span></div><div class="contact-channel"><span><?php echo b4v2_icon( 'mail' ); ?></span><div><small>EMAIL</small><a href="mailto:support@build4u.in">support@build4u.in</a></div><span class="contact-channel__arrow">↗</span></div><div class="contact-address"><span><?php echo b4v2_icon( 'globe' ); ?></span><p>MIG-49, Barra-6<br>Kanpur, Uttar Pradesh 208027, India</p></div><p class="contact-response">We reply during working hours, Monday to Saturday.</p></div>
 		<div class="contact-form-card" data-reveal><div class="contact-form-card__head"><span class="contact-form-card__icon"><?php echo b4v2_icon( 'arrow-up' ); ?></span><div><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>ENQUIRY FORM</p><h2>Start with the details.</h2></div></div><p class="contact-form-card__intro">The form is part of this website. Your details can be sent securely to our CRM after the site connection is configured.</p><?php b4v2_lead_form( 'Contact page' ); ?></div>
 	</div></section>
