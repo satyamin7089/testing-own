@@ -113,10 +113,15 @@ function b4v2_enqueue_assets() {
 	wp_enqueue_style( 'build4u-v2-fonts', $font_url, array(), null );
 	wp_enqueue_style( 'build4u-v2-global', BUILD4U_V2_URI . '/assets/css/global.css', array( 'build4u-v2-fonts' ), b4v2_asset_version( 'assets/css/global.css' ) );
 	wp_enqueue_script( 'build4u-v2-global', BUILD4U_V2_URI . '/assets/js/global.js', array(), b4v2_asset_version( 'assets/js/global.js' ), true );
+	$experience_dependencies = array( 'build4u-v2-global' );
 
 	if ( file_exists( BUILD4U_V2_DIR . '/' . $css_path ) ) {
-		wp_enqueue_style( 'build4u-v2-page-' . $key, BUILD4U_V2_URI . '/' . $css_path, array( 'build4u-v2-global' ), b4v2_asset_version( $css_path ) );
+		$page_style_handle = 'build4u-v2-page-' . $key;
+		wp_enqueue_style( $page_style_handle, BUILD4U_V2_URI . '/' . $css_path, array( 'build4u-v2-global' ), b4v2_asset_version( $css_path ) );
+		$experience_dependencies[] = $page_style_handle;
 	}
+
+	wp_enqueue_style( 'build4u-v2-experience', BUILD4U_V2_URI . '/assets/css/experience.css', $experience_dependencies, b4v2_asset_version( 'assets/css/experience.css' ) );
 
 	if ( file_exists( BUILD4U_V2_DIR . '/' . $js_path ) ) {
 		wp_enqueue_script( 'build4u-v2-page-' . $key, BUILD4U_V2_URI . '/' . $js_path, array( 'build4u-v2-global' ), b4v2_asset_version( $js_path ), true );

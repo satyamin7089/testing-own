@@ -22,6 +22,35 @@ defined( 'ABSPATH' ) || exit;
 	</div>
 	<div class="container site-footer__bottom"><p>© <?php echo esc_html( wp_date( 'Y' ) ); ?> Build4U.in. All rights reserved.</p><div><a href="<?php echo esc_url( b4v2_page_url( 'privacy-policy' ) ); ?>">Privacy Policy</a><a href="<?php echo esc_url( b4v2_page_url( 'terms' ) ); ?>">Terms</a></div><span class="footer-credit">Designed to connect. Built to stay yours.</span></div>
 </footer>
+<aside class="chat-widget" data-chat-widget data-chat-root="<?php echo esc_url( home_url( '/' ) ); ?>">
+	<section class="chat-panel" id="build4u-chat-panel" role="dialog" aria-modal="false" aria-labelledby="build4u-chat-title" aria-hidden="true" hidden>
+		<div class="chat-panel__head">
+			<span class="chat-avatar" aria-hidden="true"><?php echo b4v2_icon( 'spark' ); ?></span>
+			<div><h2 id="build4u-chat-title">Build4U quick chat</h2><p><span class="chat-online-dot" aria-hidden="true"></span>Automated topic guide</p></div>
+			<button class="chat-close" type="button" data-chat-close aria-label="Close quick chat"><?php echo b4v2_icon( 'plus' ); ?></button>
+		</div>
+		<div class="chat-panel__content">
+			<div class="chat-messages" data-chat-messages role="log" aria-live="polite" aria-relevant="additions text">
+				<div class="chat-message chat-message--bot"><p>Hi! I can point you to a useful starting place. What are you working on?</p><span>Build4U guide · now</span></div>
+			</div>
+			<div class="chat-prompts" data-chat-prompts aria-label="Choose a topic">
+				<button type="button" data-chat-topic="website crm">Website + CRM</button>
+				<button type="button" data-chat-topic="payments">Payments</button>
+				<button type="button" data-chat-topic="seo">SEO</button>
+				<button type="button" data-chat-topic="social automation">Social + automation</button>
+			</div>
+			<div class="chat-compose" data-chat-form>
+				<label class="screen-reader-text" for="build4u-chat-question">Ask the Build4U quick guide</label>
+				<input id="build4u-chat-question" name="question" type="text" maxlength="200" autocomplete="off" placeholder="Ask a quick question…">
+				<button type="button" data-chat-send aria-label="Send question"><?php echo b4v2_icon( 'arrow-up' ); ?></button>
+			</div>
+			<p class="chat-disclaimer">Demo helper with preset replies. Nothing is sent or saved here. For a person, <a href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">contact our team</a>.</p>
+		</div>
+	</section>
+	<button class="chat-launcher" type="button" data-chat-launcher aria-expanded="false" aria-controls="build4u-chat-panel" aria-haspopup="dialog">
+		<span class="chat-launcher__icon"><?php echo b4v2_icon( 'message' ); ?></span><span class="chat-launcher__copy"><strong>Quick chat</strong><small>Instant topic guide</small></span><span class="chat-launcher__pulse" aria-hidden="true"></span>
+	</button>
+</aside>
 <nav class="mobile-action-bar" aria-label="Quick contact">
 	<a href="tel:+917007607191" aria-label="Call Build4U"><?php echo b4v2_icon( 'phone' ); ?><span>Call</span></a>
 	<a href="https://wa.me/917007607191" target="_blank" rel="noopener noreferrer" aria-label="Chat with Build4U on WhatsApp"><?php echo b4v2_icon( 'message' ); ?><span>WhatsApp</span></a>

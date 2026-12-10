@@ -24,6 +24,7 @@ b4v2_page_hero(
 		<div class="contact-form-card" data-reveal><div class="contact-form-card__head"><span class="contact-form-card__icon"><?php echo b4v2_icon( 'arrow-up' ); ?></span><div><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>ENQUIRY FORM</p><h2>Start with the details.</h2></div></div><p class="contact-form-card__intro">The form is part of this website. Your details can be sent securely to our CRM after the site connection is configured.</p><?php b4v2_lead_form( 'Contact page' ); ?></div>
 	</div></section>
 	<section class="section contact-expectations"><div class="container contact-expectations-grid"><article data-reveal><span>01</span><h3>We read your brief</h3><p>Share the business problem, not just the tools you think you need.</p></article><article data-reveal><span>02</span><h3>We ask the right questions</h3><p>We clarify your customers, scope, constraints and existing systems.</p></article><article data-reveal><span>03</span><h3>You get a useful next step</h3><p>We explain options, dependencies and what a realistic plan could include.</p></article></div></section>
+	<?php b4v2_immersive_sections( 'contact' ); ?>
 </main>
 <?php
 get_footer();

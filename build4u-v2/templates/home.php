@@ -67,6 +67,23 @@ get_header();
 		</div>
 	</section>
 
+	<section class="section image-story image-story--systems">
+		<div class="container image-story__layout">
+			<div class="image-story__copy" data-reveal>
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>CONNECTED SYSTEMS, MADE HUMAN</p>
+				<h2>Good technology should feel <span>like one clear experience.</span></h2>
+				<p>Behind a calm customer journey is careful coordination: a useful page, a thoughtful form, clear consent and a CRM hand-off that your team can actually own.</p>
+				<div class="image-story__signals"><span>01 / CUSTOMER FIRST</span><span>02 / SYSTEMS CONNECTED</span><span>03 / OWNERSHIP CLEAR</span></div>
+				<a class="text-link" href="<?php echo esc_url( b4v2_page_url( 'solutions' ) ); ?>">See how the pieces connect <span aria-hidden="true">→</span></a>
+			</div>
+			<figure class="image-story__visual" data-reveal data-tilt>
+				<div class="image-story__halo" aria-hidden="true"></div>
+				<img src="<?php echo esc_url( BUILD4U_V2_URI . '/assets/images/connected-systems.jpg' ); ?>" alt="Illustrative 3D network of softly rounded glass tiles connected by luminous cyan lines." width="1376" height="768" loading="lazy" decoding="async">
+				<figcaption>Illustrative 3D artwork · a connected digital journey</figcaption>
+			</figure>
+		</div>
+	</section>
+
 	<section class="section service-shelf" id="services">
 		<div class="container">
 			<?php b4v2_section_heading( 'BUILD4U SERVICES', 'One partner. The right pieces.', 'Start with the problem you need to solve. Add another service only when it supports the same business goal.', '' ); ?>
@@ -134,6 +151,23 @@ get_header();
 				<p>We can help build social media workflows for planning, approval, scheduling and automatic posting where a platform’s official tools, APIs and account permissions support it. We can also connect campaign leads and follow-up steps to your CRM.</p>
 				<p>Automation should remove repetitive work—not remove judgement. We keep people in control of approval, consent and customer context.</p>
 				<a class="text-link" href="<?php echo esc_url( b4v2_page_url( 'services/smo4u' ) ); ?>">Explore social media automation <span aria-hidden="true">→</span></a>
+			</div>
+		</div>
+	</section>
+
+	<section class="section image-story image-story--workflow">
+		<div class="container image-story__layout image-story__layout--reverse">
+			<figure class="image-story__visual image-story__visual--workspace" data-reveal data-tilt>
+				<div class="image-story__halo" aria-hidden="true"></div>
+				<img src="<?php echo esc_url( BUILD4U_V2_URI . '/assets/images/creative-workflow.jpg' ); ?>" alt="Illustrative 3D creative workspace with a softly rounded content calendar and a luminous cyan workflow orbit." width="1376" height="768" loading="lazy" decoding="async">
+				<figcaption>Illustrative 3D artwork · an approval-first content workflow</figcaption>
+			</figure>
+			<div class="image-story__copy" data-reveal>
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>HUMAN JUDGEMENT, AUTOMATED ROUTINE</p>
+				<h2>Make room for better work, <span>not more busywork.</span></h2>
+				<p>Schedule social posts and marketing steps where the official platform tools and account permissions support it. Keep approval, consent and customer context in human hands.</p>
+				<div class="image-story__signals"><span>PLAN WITH INTENT</span><span>APPROVE BEFORE PUBLISHING</span><span>LEARN FROM REAL SIGNALS</span></div>
+				<a class="text-link" href="<?php echo esc_url( b4v2_page_url( 'services/smo4u' ) ); ?>">Explore thoughtful automation <span aria-hidden="true">→</span></a>
 			</div>
 		</div>
 	</section>
