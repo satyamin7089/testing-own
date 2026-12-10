@@ -36,7 +36,7 @@ get_header();
 		<div class="container">
 			<?php b4v2_section_heading( 'A CONNECTED TOOLKIT', 'The right pieces, without the extra noise.', 'Start with the part of the customer journey that needs attention. Add another service only when it makes the whole experience work better.', '' ); ?>
 			<div class="home-service-list">
-				<?php foreach ( b4v2_services() as $index => $service ) : ?>
+				<?php foreach ( array_values( b4v2_services() ) as $index => $service ) : ?>
 					<a class="home-service-line" href="<?php echo esc_url( b4v2_page_url( $service['slug'] ) ); ?>" data-reveal>
 						<span class="home-service-line__index">0<?php echo esc_html( (string) ( $index + 1 ) ); ?></span>
 						<span class="home-service-line__icon" aria-hidden="true"><?php echo b4v2_icon( $service['icon'] ); ?></span>
