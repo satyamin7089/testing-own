@@ -1,6 +1,6 @@
 # Build4U v2 WordPress theme
 
-Build4U v2 is a standalone WordPress theme inspired by the visual system in the existing Build4U site. It uses a dark navy canvas, bright cyan accents, a consistent Plus Jakarta Sans / Sora / Space Grotesk type system, global header and footer, and a separate stylesheet and script for every page template. It does not depend on a page-builder, form, SEO, CRM or ecommerce plugin.
+Build4U v2 is a standalone WordPress theme inspired by the visual system in the existing Build4U site. It uses a dark navy canvas, bright cyan accents, a consistent Plus Jakarta Sans / Sora / Space Grotesk type system, a 3D-inspired motion system, global header and footer, and separate CSS and JavaScript for every page template. Typography uses fixed pixel sizes with explicit responsive breakpoints and does not use `rem` or `clamp()`. Each core page has at least ten content sections, excluding the shared header and footer. The theme includes two original illustrative 3D image sections and a preset-response chat demo. It does not depend on a page-builder, form, SEO, CRM or ecommerce plugin.
 
 ## Install
 
@@ -20,6 +20,8 @@ In **Appearance → Build4U CRM**, provide an HTTPS URL for an endpoint you cont
 
 The event is `lead.created`. Its JSON object contains `source`, `submitted_at`, and a `lead` object with `name`, `business`, `email`, `phone`, `service`, `form_context`, `preference`, `message`, `page`, `consent` and `consent_at`. Test this with a staging CRM endpoint before launch. Keep the endpoint and token private, use HTTPS, and collect only fields your process needs.
 
+The floating quick-chat demo answers common topic questions with preset, in-browser replies. It does not contact a live agent, send chat text to a server or save chat history; the contact form remains the route for a real enquiry.
+
 ## SEO and content
 
 The theme outputs a page title, a theme-default description, canonical URL, Open Graph metadata and Organization / Service JSON-LD without an SEO plugin. Pages and posts include a **Build4U Search Preview** editor box for a custom SEO title and meta description. Write for real search intent: research queries, map them to useful pages, publish accurate supporting content and review results over time. The theme makes no ranking guarantee.
@@ -34,12 +36,14 @@ The theme has no runtime dependency on a third-party plugin. That does not mean 
 
 ## Theme structure
 
-- `functions.php` and `inc/`: setup, page templates, native lead handler, CRM settings and SEO metadata.
+- `functions.php` and `inc/`: setup, page templates, native lead handler, CRM settings, SEO metadata and page-specific extended sections.
 - `templates/`: complete page templates, each selected by its own WordPress template entry.
-- `header.php` and `footer.php`: global navigation, shared announcement, footer and document shell.
+- `header.php` and `footer.php`: global navigation, shared announcement, footer, quick-chat demo and document shell.
 - `assets/css/global.css`: shared design tokens, typography, header, footer and form styling.
 - `assets/css/pages/`: one page stylesheet per template.
-- `assets/js/global.js`: shared navigation, theme switch, reveal effects and form UX.
+- `assets/css/experience.css`: fixed-size type scale, responsive refinements, light-theme contrast, 3D surfaces and motion components.
+- `assets/images/`: two compressed illustrative 3D images used in homepage feature sections.
+- `assets/js/global.js`: shared navigation, theme switch, scroll reveals, 3D pointer tilt, reading progress and quick-chat interactions.
 - `assets/js/pages/`: one page script per template.
 
 No visual breadcrumb trail is used in page banners. Every inner-page banner uses the same layout, type scale, action placement and visual panel so headings can change without changing the banner system.

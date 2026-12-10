@@ -29,6 +29,7 @@ b4v2_page_hero(
 		<section class="legal-block"><h2>Contact</h2><p>Questions about these terms can be sent to <a href="mailto:support@build4u.in">support@build4u.in</a>.</p></section>
 		<p class="legal-note">Have these terms reviewed for the final business, services and jurisdiction before publishing them as a binding legal document.</p>
 	</div></section>
+	<?php b4v2_immersive_sections( 'terms' ); ?>
 </main>
 <?php
 get_footer();
