@@ -1,0 +1,33 @@
+{
+  "theme": "Build4U V4",
+  "version": "4.0.0",
+  "art_direction": "Premium dark agency art in deep navy #070b14 with cyan #00d2ff accents. Conceptual 3D glass-and-light artwork; no logos, no readable interface text, no people in conceptual pieces, no implied client proof. Editorial photographs (about/contact, when added) use abstract blank screens only.",
+  "assets": [
+    { "file": "home-hero.jpg", "page": "Home — hero", "purpose": "Cinematic hero atmosphere behind the outcome-focused headline and contact actions; decorative background hidden from assistive technology.", "alt": "Decorative cinematic background (hidden from assistive technology).", "dimensions": "1672x941" },
+    { "file": "home-systems.jpg", "page": "Home — Connected systems story", "purpose": "Conceptual connected-systems artwork supporting the CRM hand-off story; not a real client implementation.", "alt": "Conceptual artwork of softly rounded glass forms connected by luminous cyan lines on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "home-workflow.jpg", "page": "Home — Content workflow story", "purpose": "Conceptual workflow artwork supporting the human-judgement story; not a real calendar or client tool.", "alt": "Conceptual artwork of floating glass calendar cards and glowing cyan orbit rings on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "service-website.jpg", "page": "Website4U hero + Services overview + Home service list", "purpose": "Conceptual bespoke-website artwork; not a screenshot of a real client site.", "alt": "Conceptual artwork of floating glass browser frames with blank layouts on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "service-whatsapp.jpg", "page": "WhatsApp4U hero + Services overview + Home service list", "purpose": "Conceptual business-messaging artwork; not a real WhatsApp screenshot or client implementation.", "alt": "Conceptual artwork of a smartphone with abstract blank chat bubbles on a deep navy background.", "dimensions": "1024x1536" },
+    { "file": "service-seo.jpg", "page": "SEO4U hero + Services overview + Home service list", "purpose": "Conceptual search-discovery artwork; not a ranking or results visualization.", "alt": "Conceptual artwork of glowing map contours and a luminous lens on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "service-smo.jpg", "page": "SMO4U hero + Services overview + Home service list", "purpose": "Conceptual social-presence artwork; not a real social post or client account.", "alt": "Conceptual artwork of floating glass content frames on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "service-marketing.jpg", "page": "Marketing4U hero + Services overview + Home service list", "purpose": "Conceptual campaign-journey artwork; not a real email or client campaign.", "alt": "Conceptual artwork of a glowing journey path connecting soft glass nodes on a deep navy background.", "dimensions": "1536x1024" },
+    { "file": "services-overview.jpg", "page": "Services overview hero + About hero (placeholder)", "purpose": "Conceptual five-service constellation artwork; not client proof. About page uses this until a dedicated studio photograph is added.", "alt": "Conceptual artwork of five glowing glass nodes connected by cyan light lines on a deep navy background.", "dimensions": "1254x1254" },
+    { "file": "solutions-journey.jpg", "page": "Solutions hero", "purpose": "Conceptual customer-journey artwork supporting the bottleneck-first solutions story.", "alt": "Conceptual artwork of a glowing cyan route winding through soft glass waypoints on a deep navy background.", "dimensions": "1536x1024" }
+  ],
+  "responsive_variants": {
+    "folder": "responsive/",
+    "description": "640-pixel-wide optimized JPEG alternatives used through srcset for inline images.",
+    "files": ["home-hero-640.jpg", "home-systems-640.jpg", "home-workflow-640.jpg", "service-marketing-640.jpg", "service-seo-640.jpg", "service-smo-640.jpg", "service-website-640.jpg", "service-whatsapp-640.jpg", "services-overview-640.jpg", "solutions-journey-640.jpg"]
+  },
+  "imagery_intentionally_omitted": {
+    "Case Studies": "No verified, approved client case material was present. No conceptual art is presented as proof; the page explains the proof standard instead.",
+    "Pricing": "Scope-led pricing is best served by a clear explanation; a decorative image would add little.",
+    "Resources": "A scannable checklist and practical questions are more useful than decorative imagery.",
+    "Contact": "Kept focused on channels and the enquiry form for clarity; no forced hero image.",
+    "Privacy Policy and Terms": "Kept text-focused for legibility; no imagery."
+  },
+  "pending": [
+    { "file": "about-studio.jpg", "page": "About", "purpose": "Dedicated editorial studio photograph. About currently uses services-overview.jpg as a placeholder.", "status": "pending generation (per-turn image limit)" },
+    { "file": "contact-conversation.jpg", "page": "Contact (optional)", "purpose": "Optional editorial conversation photograph. Contact is intentionally form-focused and works without it.", "status": "pending generation (per-turn image limit)" }
+  ]
+}
