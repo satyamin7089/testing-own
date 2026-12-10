@@ -1,0 +1,26 @@
+{
+  "theme": "Build4U V3",
+  "version": "3.0.0",
+  "art_direction": "Tactile editorial still life photography in ink black, parchment, burnt orange and muted silver; no logos, interface copy or implied client proof.",
+  "assets": [
+    { "file": "home-hero.jpg", "page": "Home", "purpose": "Cinematic hero atmosphere behind the positioning and contact actions; decorative background hidden from assistive technology." },
+    { "file": "service-website.jpg", "page": "Website4U and Home", "purpose": "Conceptual editorial still life for Website4U; reused in the homepage connected-systems story and Services overview." },
+    { "file": "service-whatsapp.jpg", "page": "WhatsApp4U and Services", "purpose": "Conceptual phone-and-conversation still life; not a real WhatsApp screenshot or client implementation." },
+    { "file": "service-seo.jpg", "page": "SEO4U and Services", "purpose": "Paper contour-map still life representing search discovery; not a ranking or results visualization." },
+    { "file": "service-smo.jpg", "page": "SMO4U and Services", "purpose": "Layered abstract paper and acrylic composition representing a considered social presence." },
+    { "file": "service-marketing.jpg", "page": "Marketing4U and Services", "purpose": "Nested paper forms and orange thread representing a thoughtful campaign journey." },
+    { "file": "about-studio.jpg", "page": "About", "purpose": "Editorial workspace scene supporting the studio story; no real people or client materials depicted." }
+  ],
+  "responsive_variants": {
+    "folder": "responsive/",
+    "description": "640-pixel-wide optimized JPEG alternatives used through srcset for inline images and a mobile-specific homepage hero background.",
+    "files": ["about-studio-640.jpg", "home-hero-640.jpg", "service-marketing-640.jpg", "service-seo-640.jpg", "service-smo-640.jpg", "service-website-640.jpg", "service-whatsapp-640.jpg"]
+  },
+  "imagery_intentionally_omitted": {
+    "Solutions": "The customer journey is explained as a four-stage sequence; an extra illustration would add little.",
+    "Case Studies": "No verified, approved client case material was present. No conceptual art is presented as proof.",
+    "Pricing": "Scope-led pricing is best served by a clear three-step explanation.",
+    "Resources": "A scannable set of practical questions and service links is more useful than decorative imagery.",
+    "Contact and legal pages": "These are kept focused on clarity and legibility."
+  }
+}
