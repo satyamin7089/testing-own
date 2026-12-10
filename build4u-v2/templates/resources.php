@@ -15,11 +15,12 @@ b4v2_page_hero(
 		'label' => 'FIELD NOTES',
 		'title' => 'Useful before you buy.',
 		'copy'  => 'Start with the customer journey and business question. Choose technology after.',
-		'steps' => array( 'Review the experience', 'Find the workflow gap', 'Choose a measurable next step' ),
+		'steps'        => array( 'Review the experience', 'Find the workflow gap', 'Choose a measurable next step' ),
+		'action_label' => 'Talk through a gap',
 	)
 );
 ?>
-	<section class="section resource-checklist-section"><div class="container resource-checklist-grid"><div data-reveal><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>FREE DIGITAL PRESENCE CHECK</p><h2>How many of the basics are <span>already working?</span></h2><p>Mark the items that are in place. Your score is calculated in your browser and is not sent to Build4U.</p><div class="checklist-score" aria-live="polite"><span class="checklist-score__number" data-checklist-count>0</span><span>of 10 in place</span><div class="checklist-score__bar"><span data-checklist-progress></span></div></div><a class="button button--primary" href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">Talk through the gaps <span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a></div><div class="resource-checklist" data-reveal>
+	<section class="section resource-checklist-section"><div class="container resource-checklist-grid"><div data-reveal><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>FREE DIGITAL PRESENCE CHECK</p><h2>How many of the basics are <span>already working?</span></h2><p>Mark the items that are in place. Your score is calculated in your browser and is not sent to Build4U.</p><div class="checklist-score" aria-live="polite"><span class="checklist-score__number" data-checklist-count>0</span><span>of 10 in place</span><div class="checklist-score__bar"><span data-checklist-progress></span></div></div></div><div class="resource-checklist" data-reveal>
 			<?php
 			$checklist = array(
 				'Your homepage clearly says what you do and who you help.',
@@ -53,7 +54,6 @@ b4v2_page_hero(
 	</div></section>
 	<section class="section resource-note-section"><div class="container resource-note" data-reveal><span><?php echo b4v2_icon( 'search' ); ?></span><div><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>A NOTE ON SEO</p><h2>Organic visibility takes patient, useful work.</h2><p>Research queries, plan pages and content, fix technical issues and learn from results. There is no one-day SEO trick and no honest guarantee of top rankings in 15 days.</p></div><a class="text-link" href="<?php echo esc_url( b4v2_page_url( 'services/seo4u' ) ); ?>">Read about SEO4U <span aria-hidden="true">→</span></a></div></section>
 	<?php b4v2_immersive_sections( 'resources' ); ?>
-	<?php b4v2_cta_section( 'FROM CHECKLIST TO CLARITY', 'Want a second set of eyes on your setup?', 'Share what is working and what is not. We will suggest the next question worth answering.', 'Request an assessment' ); ?>
 </main>
 <?php
 get_footer();

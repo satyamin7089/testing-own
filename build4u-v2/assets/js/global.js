@@ -64,7 +64,7 @@
 
   var tiltEnabled=!reducedMotion&&window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if(tiltEnabled){
-    var tiltItems=document.querySelectorAll('[data-tilt],.service-card,.service-page-card,.solution-card,.pricing-level,.problem-card,.depth-card,.depth-step');
+    var tiltItems=document.querySelectorAll('[data-tilt]');
     tiltItems.forEach(function(item){
       item.classList.add('tilt-card');
       item.addEventListener('pointermove',function(event){

@@ -94,10 +94,12 @@ function b4v2_page_hero( $eyebrow, $title, $accent, $description, $panel ) {
 	$panel = wp_parse_args(
 		$panel,
 		array(
-			'label' => 'BUILD4U APPROACH',
-			'title' => 'Built around your business.',
-			'copy'  => 'Choose the right pieces, connect them carefully and keep the experience yours.',
-			'steps' => array( 'Understand the requirement', 'Build the right experience', 'Connect the workflow' ),
+			'label'         => 'BUILD4U APPROACH',
+			'title'         => 'Built around your business.',
+			'copy'          => 'Choose the right pieces, connect them carefully and keep the experience yours.',
+			'steps'         => array( 'Understand the requirement', 'Build the right experience', 'Connect the workflow' ),
+			'action_label'  => 'Talk through your goals',
+			'action_url'    => b4v2_page_url( 'contact' ),
 		)
 	);
 	?>
@@ -110,8 +112,7 @@ function b4v2_page_hero( $eyebrow, $title, $accent, $description, $panel ) {
 				<h1 class="page-hero__title"><?php echo esc_html( $title ); ?> <span><?php echo esc_html( $accent ); ?></span></h1>
 				<p class="page-hero__description"><?php echo esc_html( $description ); ?></p>
 				<div class="page-hero__actions">
-					<a class="button button--primary" href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">Talk through your goals <span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a>
-					<a class="button button--quiet" href="<?php echo esc_url( b4v2_page_url( 'services' ) ); ?>">Explore services</a>
+					<a class="button button--primary" href="<?php echo esc_url( $panel['action_url'] ); ?>"><?php echo esc_html( $panel['action_label'] ); ?> <span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a>
 				</div>
 				<div class="page-hero__trust"><span><?php echo b4v2_icon( 'check' ); ?> Built around your process</span><span><?php echo b4v2_icon( 'check' ); ?> Scope before software</span></div>
 			</div>
@@ -132,22 +133,6 @@ function b4v2_page_hero( $eyebrow, $title, $accent, $description, $panel ) {
 				</div>
 				<span class="page-hero__orbit page-hero__orbit--one" aria-hidden="true"></span><span class="page-hero__orbit page-hero__orbit--two" aria-hidden="true"></span>
 			</div>
-		</div>
-	</section>
-	<?php
-}
-
-function b4v2_cta_section( $eyebrow, $title, $description, $button_text = 'Plan your next step' ) {
-	?>
-	<section class="closing-cta">
-		<div class="container closing-cta__inner" data-reveal>
-			<div class="closing-cta__signal" aria-hidden="true"><span></span><span></span><span></span></div>
-			<div class="closing-cta__copy">
-				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $eyebrow ); ?></p>
-				<h2><?php echo esc_html( $title ); ?></h2>
-				<p><?php echo esc_html( $description ); ?></p>
-			</div>
-			<a class="button button--primary" href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>"><?php echo esc_html( $button_text ); ?><span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a>
 		</div>
 	</section>
 	<?php

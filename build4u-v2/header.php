@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 <?php wp_body_open(); ?>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="announcement-bar">
-	<div class="container announcement-bar__inner"><span class="status-pip" aria-hidden="true"></span><p><strong>Your brand stays front and centre.</strong> We connect the systems behind it.</p><a href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">Plan your setup <span aria-hidden="true">→</span></a></div>
+	<div class="container announcement-bar__inner"><span class="status-pip" aria-hidden="true"></span><p><strong>Your brand stays front and centre.</strong> We connect the systems behind it.</p></div>
 </div>
 <header class="site-header" data-site-header>
 	<div class="container site-header__inner">
@@ -39,7 +39,6 @@ defined( 'ABSPATH' ) || exit;
 		</nav>
 		<div class="site-header__actions">
 			<button class="theme-switch" type="button" aria-label="Switch to light theme" aria-pressed="false" data-theme-switch><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>Light</span></button>
-			<a class="button button--primary button--small header-cta" href="<?php echo esc_url( b4v2_page_url( 'contact' ) ); ?>">Free assessment <span class="button__icon"><?php echo b4v2_icon( 'arrow' ); ?></span></a>
 			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu" data-menu-toggle><span></span><span></span></button>
 		</div>
 	</div>

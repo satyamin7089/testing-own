@@ -15,7 +15,8 @@ b4v2_page_hero(
 		'label' => 'HOW WE WORK',
 		'title' => 'Purpose before platform.',
 		'copy'  => 'We learn what your customers need and what your team can maintain before recommending a tool or feature.',
-		'steps' => array( 'Listen to the real requirement', 'Plan a right-sized solution', 'Build, connect and improve' ),
+		'steps'        => array( 'Listen to the real requirement', 'Plan a right-sized solution', 'Build, connect and improve' ),
+		'action_label' => 'Talk through a project',
 	)
 );
 ?>
@@ -36,7 +37,6 @@ b4v2_page_hero(
 	</section>
 	<section class="section about-location-section"><div class="container about-location-card" data-reveal><div><p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>BASED IN KANPUR, INDIA</p><h2>Local understanding. <span>Work that travels.</span></h2><p>Our team is based in Kanpur, Uttar Pradesh, and works with businesses across India. Whether the need is a local service website, a CRM-connected lead funnel or a broader digital growth plan, start with a conversation about the customer and the business.</p></div><div class="location-contact"><span class="location-contact__pin"><?php echo b4v2_icon( 'globe' ); ?></span><p>MIG-49, Barra-6<br>Kanpur, Uttar Pradesh 208027</p><a href="tel:+917007607191">+91 700 760 7191</a><a href="mailto:support@build4u.in">support@build4u.in</a></div></div></section>
 	<?php b4v2_immersive_sections( 'about' ); ?>
-	<?php b4v2_cta_section( 'READY WHEN YOU ARE', 'Bring us the problem—not a list of tools.', 'We will help you identify the right first move and explain the trade-offs before any build begins.', 'Talk to Build4U' ); ?>
 </main>
 <?php
 get_footer();
