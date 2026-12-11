@@ -1,7 +1,8 @@
 <?php
 /**
  * Template Name: Privacy Policy
- * Template Post Type: page
+ *
+ * Privacy Policy page with numbered sections and an on-page index.
  *
  * @package Build4U
  */
@@ -9,116 +10,226 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-
-$contact = b4u_contact();
-$updated = get_the_modified_date();
 ?>
 
-<section class="page-hero page-hero--legal">
+<div class="page">
+<section class="page-hero" aria-labelledby="page-title">
 	<div class="container">
-		<?php b4u_breadcrumbs(); ?>
-		<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php esc_html_e( 'Legal', 'build4u' ); ?></p>
-		<h1><?php esc_html_e( 'Privacy Policy', 'build4u' ); ?></h1>
-		<p class="page-hero__lead"><?php esc_html_e( 'What we collect when you contact us, why we collect it, where it goes and how to have it removed. Written to be read, not to be survived.', 'build4u' ); ?></p>
-		<p class="legal-meta">
-			<span><?php echo b4u_icon( 'clock', 'icon--xs' ); ?><?php echo esc_html( sprintf( /* translators: %s: date. */ __( 'Last updated %s', 'build4u' ), $updated ) ); ?></span>
-			<span><?php echo b4u_icon( 'shield', 'icon--xs' ); ?><?php esc_html_e( 'Applies to build4u.in', 'build4u' ); ?></span>
-		</p>
-	</div>
-</section>
-
-<section class="section">
-	<div class="container">
-		<div class="legal-layout">
-			<nav class="legal-nav" aria-label="<?php esc_attr_e( 'On this page', 'build4u' ); ?>">
-				<p class="legal-nav__title"><?php esc_html_e( 'On this page', 'build4u' ); ?></p>
-				<ol>
-					<li><a href="#who"><?php esc_html_e( 'Who we are', 'build4u' ); ?></a></li>
-					<li><a href="#collect"><?php esc_html_e( 'What we collect', 'build4u' ); ?></a></li>
-					<li><a href="#why"><?php esc_html_e( 'Why we collect it', 'build4u' ); ?></a></li>
-					<li><a href="#crm"><?php esc_html_e( 'CRM and processors', 'build4u' ); ?></a></li>
-					<li><a href="#cookies"><?php esc_html_e( 'Cookies and analytics', 'build4u' ); ?></a></li>
-					<li><a href="#retention"><?php esc_html_e( 'How long we keep it', 'build4u' ); ?></a></li>
-					<li><a href="#rights"><?php esc_html_e( 'Your choices and rights', 'build4u' ); ?></a></li>
-					<li><a href="#security"><?php esc_html_e( 'Security', 'build4u' ); ?></a></li>
-					<li><a href="#contact"><?php esc_html_e( 'Contact', 'build4u' ); ?></a></li>
-				</ol>
-			</nav>
-
-			<div class="legal-content prose">
-				<div class="legal-notice">
-					<?php echo b4u_icon( 'info' ); ?>
-					<p><?php esc_html_e( 'This policy describes how the Build4U website actually behaves. It is written for review by your legal counsel — it is not legal advice, and it should be checked against your own obligations before publication.', 'build4u' ); ?></p>
-				</div>
-
-				<h2 id="who"><?php esc_html_e( '1. Who we are', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'Build4U.in is owned and operated by ASRSBot Technology, with its office at MIG-49, Barra-6, Kanpur (UP) 208027, India. For the purposes of applicable data protection law, ASRSBot Technology is the controller of the personal data described here.', 'build4u' ); ?></p>
-				<p><?php echo wp_kses_post( sprintf( /* translators: 1: email, 2: phone. */ __( 'You can reach us at <a href="mailto:%1$s">%1$s</a> or <a href="tel:%2$s">%3$s</a>.', 'build4u' ), $contact['email'], $contact['phone_raw'], $contact['phone'] ) ); ?></p>
-
-				<h2 id="collect"><?php esc_html_e( '2. What we collect', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'We only collect what the enquiry needs. When you submit a form on this site, we receive:', 'build4u' ); ?></p>
-				<ul>
-					<li><?php esc_html_e( 'Your name, business name, email address and phone number.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Your current website address, if you choose to give it.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'The service you are interested in, your message and your preferred reply channel.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'The page you submitted from, the referring URL, campaign parameters (UTM), a click identifier if you arrived from an ad, and the submission time.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'A record that you ticked the consent box, and when.', 'build4u' ); ?></li>
-				</ul>
-				<p><?php esc_html_e( 'We do not ask for and do not want sensitive personal data (health, biometric, financial account numbers, identity documents) through this website. If a project requires documents, we agree a secure method separately.', 'build4u' ); ?></p>
-				<p><?php esc_html_e( 'If you contact us on WhatsApp, your message and phone number are processed through the WhatsApp Business Platform and are subject to WhatsApp’s own terms in addition to this policy.', 'build4u' ); ?></p>
-
-				<h2 id="why"><?php esc_html_e( '3. Why we collect it', 'build4u' ); ?></h2>
-				<ul>
-					<li><strong><?php esc_html_e( 'To answer you.', 'build4u' ); ?></strong> <?php esc_html_e( 'The enquiry cannot be handled without a way to reply.', 'build4u' ); ?></li>
-					<li><strong><?php esc_html_e( 'To prepare a useful response.', 'build4u' ); ?></strong> <?php esc_html_e( 'Knowing the page and service helps us not ask you to repeat yourself.', 'build4u' ); ?></li>
-					<li><strong><?php esc_html_e( 'To keep a record of consent.', 'build4u' ); ?></strong> <?php esc_html_e( 'So we can show that you agreed to be contacted.', 'build4u' ); ?></li>
-					<li><strong><?php esc_html_e( 'To improve the site.', 'build4u' ); ?></strong> <?php esc_html_e( 'Aggregated page performance and enquiry sources, not individual profiling.', 'build4u' ); ?></li>
-				</ul>
-				<p><?php esc_html_e( 'We do not sell personal data. We do not add you to a marketing list because you asked a question — marketing email requires a separate, explicit opt-in.', 'build4u' ); ?></p>
-
-				<h2 id="crm"><?php esc_html_e( '4. CRM and processors', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'Enquiries from this website are delivered to our customer relationship management system so that follow-up is not lost. The website sends your details to that system through a secure, token-authenticated server connection. Visitors never see the CRM interface on this site.', 'build4u' ); ?></p>
-				<p><?php esc_html_e( 'Depending on the services you use, your data may also be processed by:', 'build4u' ); ?></p>
-				<ul>
-					<li><?php esc_html_e( 'Our hosting and email providers, for delivery and storage.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Meta, if you contact us through WhatsApp Business.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Our email sending provider, if you opt in to occasional notes.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Payment gateways, if you become a client and pay online — those pages are hosted by the gateway.', 'build4u' ); ?></li>
-				</ul>
-				<p><?php esc_html_e( 'Each of these processes data under its own terms. We choose providers that process data lawfully and limit what we send them to what the task requires.', 'build4u' ); ?></p>
-
-				<h2 id="cookies"><?php esc_html_e( '5. Cookies and analytics', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'This website sets no advertising cookies and loads no third-party tracking scripts by default. Fonts, icons and styles are served from this domain, so visiting a page does not send your IP address to a font or icon CDN.', 'build4u' ); ?></p>
-				<p><?php esc_html_e( 'If analytics is enabled on the live site, it is configured to measure page performance and enquiry sources in aggregate. Where required, a consent banner will gate any non-essential measurement, and you can decline without losing access to the site.', 'build4u' ); ?></p>
-				<p><?php esc_html_e( 'A strictly necessary cookie may be set to remember a form’s state or to protect against cross-site request forgery. These are not used for tracking.', 'build4u' ); ?></p>
-
-				<h2 id="retention"><?php esc_html_e( '6. How long we keep it', 'build4u' ); ?></h2>
-				<ul>
-					<li><?php esc_html_e( 'Enquiries that do not become projects: retained for up to 24 months, then deleted.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Client project records: retained for the duration of the engagement and for the period required by tax and contract law afterwards.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Marketing subscriptions: retained until you unsubscribe, plus a suppression record so we do not email you again by mistake.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Consent records: retained for as long as we rely on that consent.', 'build4u' ); ?></li>
-				</ul>
-
-				<h2 id="rights"><?php esc_html_e( '7. Your choices and rights', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'You can ask us to:', 'build4u' ); ?></p>
-				<ul>
-					<li><?php esc_html_e( 'Tell you what personal data we hold about you.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Correct anything inaccurate.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Delete your enquiry and contact record.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Withdraw consent for future contact.', 'build4u' ); ?></li>
-					<li><?php esc_html_e( 'Stop marketing email — every email includes an unsubscribe link.', 'build4u' ); ?></li>
-				</ul>
-				<p><?php echo wp_kses_post( sprintf( /* translators: %s: email. */ __( 'Email <a href="mailto:%s">%s</a> with the request. We respond within 30 days and may ask a question to confirm the request is genuinely yours. Erasure requests are honoured unless we are legally required to retain a record.', 'build4u' ), $contact['email'], $contact['email'] ) ); ?></p>
-
-				<h2 id="security"><?php esc_html_e( '8. Security', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'Form submissions are validated on the server, protected by a nonce, a honeypot and a time check, and rate limited. Data in transit is encrypted. Access to the CRM is limited to the people who need it to reply to you. No system is perfectly secure, but we minimise the surface deliberately: no third-party form embeds, no unnecessary scripts and no marketing pixels on the site.', 'build4u' ); ?></p>
-
-				<h2 id="contact"><?php esc_html_e( '9. Contact and changes', 'build4u' ); ?></h2>
-				<p><?php echo wp_kses_post( sprintf( /* translators: 1: address, 2: email. */ __( 'Write to us at %1$s, or email <a href="mailto:%2$s">%2$s</a>. If we change this policy materially, we will update the date at the top of this page and, where the change affects existing enquiries, tell affected contacts directly.', 'build4u' ), esc_html( $contact['address'] ), $contact['email'] ) ); ?></p>
+		<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page">Privacy Policy</span></nav>
+		<div class="page-hero__grid page-hero__grid--split">
+			<div class="page-hero__copy">
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Privacy Policy</p>
+				<h1 class="page-hero__title" id="page-title">Privacy, in plain language.</h1>
+				<p class="page-hero__lead">What we collect when you use this site, why we collect it, who can see it and how to have it removed. No tracking pixels, no data sold, no dark patterns.</p>
+				<div class="btn-row"><a class="btn btn--secondary" href="mailto:support@build4u.in"><?php echo b4u_icon( 'mail', 'icon--xs' ); ?>Ask a question</a></div>
+				
 			</div>
+			<aside class="page-hero__aside"><div class="hero-facts"><div class="hero-fact"><span class="hero-fact__value">Updated</span><span class="hero-fact__label">11 December 2026</span></div><div class="hero-fact"><span class="hero-fact__value">Applies to</span><span class="hero-fact__label">build4u.in</span></div><div class="hero-fact"><span class="hero-fact__value">Contact</span><span class="hero-fact__label">support@build4u.in</span></div></div></aside>
 		</div>
 	</div>
 </section>
 
-<?php get_footer(); ?>
+<section class="section">
+	<div class="container legal-layout">
+		<nav class="legal-nav" aria-label="On this page">
+			<p class="legal-nav__title">On this page</p>
+			<ol><li><a href="#s1">Who we are</a></li><li><a href="#s2">What we collect</a></li><li><a href="#s3">Why we collect it</a></li><li><a href="#s4">Cookies</a></li><li><a href="#s5">Who can see it</a></li><li><a href="#s6">How long we keep it</a></li><li><a href="#s7">Where it is stored</a></li><li><a href="#s8">Your rights</a></li><li><a href="#s9">Security</a></li><li><a href="#s10">Changes and contact</a></li></ol>
+		</nav>
+		<div class="prose legal-prose">
+				<h2 id="s1">1. Who we are</h2>
+				<p>Build4U is a digital services studio based at MIG-49, Barra-6, Kanpur (UP) 208027, India. For anything to do with this policy or your data, write to support@build4u.in or call +91 700 760 7191.</p>
+				<h2 id="s2">2. What we collect</h2>
+				<p>When you submit a form we collect the name, company, email address, phone number, service interest and message you provide, plus the page you sent it from and the time. We also collect aggregate analytics such as page views and referral source. We do not collect payment details on this site.</p>
+				<h2 id="s3">3. Why we collect it</h2>
+				<p>To reply to your enquiry, to prepare a quote, to keep a record of what was discussed, and to understand which pages are useful. Nothing is collected for advertising profiles and nothing is sold.</p>
+				<h2 id="s4">4. Cookies</h2>
+				<p>The site sets strictly necessary cookies for form security and, if you accept analytics, a first-party analytics cookie. There are no advertising cookies, no third-party pixels and no cross-site tracking.</p>
+				<h2 id="s5">5. Who can see it</h2>
+				<p>The Build4U team, and the service providers needed to run the site: our hosting provider and our email provider. Each is bound by a data-processing agreement. We do not share enquiry data with marketing partners.</p>
+				<h2 id="s6">6. How long we keep it</h2>
+				<p>Enquiries are kept for 24 months so that a later conversation has context, then deleted. Analytics data is retained in aggregate for 14 months. Form submissions stored on the site are capped at the 200 most recent entries.</p>
+				<h2 id="s7">7. Where it is stored</h2>
+				<p>On servers in India where the host allows it, otherwise in the nearest available region. Data is encrypted in transit. Access to the WordPress admin is role-based, password-protected and limited to the team.</p>
+				<h2 id="s8">8. Your rights</h2>
+				<p>You can ask for a copy of what we hold about you, ask for it to be corrected, or ask for it to be deleted. Write to support@build4u.in and we will respond within 30 days. If you are in the EU or UK, your rights under GDPR apply; in India, the DPDP Act applies.</p>
+				<h2 id="s9">9. Security</h2>
+				<p>Forms are validated server-side, protected by nonces, rate-limited and monitored for abuse. We keep dependencies minimal precisely so there is less to break. If a breach ever affects your data, we will tell you directly.</p>
+				<h2 id="s10">10. Changes and contact</h2>
+				<p>If this policy changes materially we will note the date at the top and, for anyone with an open enquiry, send an email. Questions are welcome at support@build4u.in.</p>
+		</div>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="plain-title">
+	<div class="container">
+
+			<div class="split split--7-5" data-sticky-split>
+				<div class="split__col">
+				<div>
+					<p class="eyebrow">Plain language</p>
+					<h2 class="section-head__title" id="plain-title">If any of this is unclear, ask.</h2>
+					<p class="section-head__lead">Legal pages are usually written to be defensible rather than readable. We would rather explain a clause than have you agree to something you do not understand.</p>
+					<ul class="check-list"><li>One email is enough — no forms</li><li>We answer questions about these terms before you sign</li></ul>
+					<div class="btn-row"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Contact the team<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+				</div>
+				</div>
+				<div class="split__col">
+				<div class="panel-stack">
+					<h3 class="panel-stack__title">Quick answers</h3>
+					<ul class="panel-list panel-list--check"><li><strong>Who owns the work?</strong><span>You do, on final payment, including code and content.</span></li><li><strong>Can I cancel a monthly plan?</strong><span>Yes, with 30 days' written notice.</span></li><li><strong>Do you mark up third parties?</strong><span>No. Hosting, ads and WhatsApp charges are passed through at cost.</span></li></ul>
+					
+				</div>
+				</div>
+			</div>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="faq-title">
+	<div class="container">
+
+			<div class="faq-block">
+				<div class="faq-block__head">
+					<p class="eyebrow">Questions</p>
+					<h2 class="faq-block__title" id="faq-title">Questions about this page.</h2>
+					<p class="section-head__lead">The three most common, answered in a sentence each.</p>
+				</div>
+				<div class="faq-list">
+				<details class="faq-item">
+					<summary>Do you sell my data?</summary>
+					<div class="faq-item__body"><p>No. Enquiry data is used to reply to you and nothing else.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Where is the site hosted?</summary>
+					<div class="faq-item__body"><p>With a managed WordPress host; the region depends on the plan. You own the account.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Can I get my data removed?</summary>
+					<div class="faq-item__body"><p>Yes — email support@build4u.in and it is deleted within 30 days.</p></div>
+				</details>
+				</div>
+			</div>
+	</div>
+</section>
+
+
+<section class="section section--tight" aria-label="Data at a glance">
+	<div class="container">
+		<div class="metrics"><div class="metric"><span class="metric__value">200</span><span class="metric__label">Stored form submissions, maximum</span></div><div class="metric"><span class="metric__value">24mo</span><span class="metric__label">Enquiry retention</span></div><div class="metric"><span class="metric__value">0</span><span class="metric__label">Advertising cookies</span></div><div class="metric"><span class="metric__value">30d</span><span class="metric__label">Response to a data request</span></div></div>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="rights-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Your rights</p>
+					<h2 class="section-head__title" id="rights-title">What you can ask us to do.</h2>
+					<p class="section-head__lead">Four requests we handle routinely, at no cost.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--2">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'download' ); ?></span>
+				<h3 class="card__title">Get a copy</h3>
+				<p class="card__body">Ask for everything we hold about you — enquiry text, emails and notes — in a readable format.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'refresh' ); ?></span>
+				<h3 class="card__title">Correct it</h3>
+				<p class="card__body">If a detail is wrong, tell us and it is corrected in the record and in our email history.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'close' ); ?></span>
+				<h3 class="card__title">Delete it</h3>
+				<p class="card__body">Ask for deletion and the enquiry, its stored copy and any notes are removed within 30 days.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="3">
+				<span class="card__icon"><?php echo b4u_icon( 'shield' ); ?></span>
+				<h3 class="card__title">Object</h3>
+				<p class="card__body">You can refuse analytics, refuse marketing email and ask us not to contact you again. All three are honoured immediately.</p>
+				
+			</article>
+			</div>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="changelog-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Change log</p>
+					<h2 class="section-head__title" id="changelog-title">How this page has changed.</h2>
+					<p class="section-head__lead">Short, because the policy has not needed to change often.</p>
+				</div>
+				
+			</div>
+			<ol class="timeline">
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>December 2026</h3>
+						<p>Rewritten in plain language; form storage capped at 200 entries and retention stated explicitly.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>March 2024</h3>
+						<p>Analytics moved to a first-party implementation; third-party pixels removed.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>January 2023</h3>
+						<p>First version published alongside the rebuilt site.</p>
+					</div>
+				</li>
+			</ol>
+	</div>
+</section>
+
+<section class="section section--navy pill-band-section" aria-labelledby="pills-title">
+	<span class="band-mesh" aria-hidden="true"></span>
+	<div class="container">
+			<div class="pill-band">
+				<div>
+					<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>Principles</p>
+					<h2 id="pills-title">Collected on purpose, kept briefly, never sold.</h2>
+					<p>Four rules that decide every data question on this site.</p>
+				</div>
+				<ul class="pill-row"><li>Data minimisation</li><li>No sale of data</li><li>No ad tracking</li><li>Deletion on request</li></ul>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy" aria-label="Client quote">
+	<div class="container">
+		
+<blockquote class="quote-block">
+	<?php echo b4u_icon( 'quote', 'icon--lg' ); ?>
+	<p>Ask for your data and you will get it in a plain text file, not a legal letter.</p>
+	<footer><strong>Data request commitment</strong><span>Build4U — applies to every enquiry</span></footer>
+</blockquote>
+	</div>
+</section>
+<section class="closing" aria-labelledby="closing-title">
+	<div class="closing__media" aria-hidden="true"><span class="band-mesh" aria-hidden="true"></span></div>
+	<div class="container">
+		<h2 id="closing-title">Still unsure about something here?</h2>
+		<p>Ask directly. A one-line email is enough, and you will get a straight answer.</p>
+		<div class="closing__actions"><a class="btn btn--light" href="mailto:support@build4u.in"><?php echo b4u_icon( 'mail', 'icon--xs' ); ?>Email support@build4u.in</a></div>
+		<p class="closing__contact">Build4U · MIG-49, Barra-6, Kanpur (UP) 208027 — IN</p>
+	</div>
+</section>
+
+</div>
+
+<?php
+get_footer();

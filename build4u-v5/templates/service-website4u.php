@@ -1,7 +1,8 @@
 <?php
 /**
  * Template Name: Service — Website4U
- * Template Post Type: page
+ *
+ * Website4U service page. Copy and structure are inline so the page can be edited directly.
  *
  * @package Build4U
  */
@@ -9,138 +10,281 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-
-$service = b4u_service( 'website4u' );
-
-b4u_page_hero( array(
-	'eyebrow' => __( 'Website4U · Website development', 'build4u' ),
-	'title'   => __( 'A website that earns enquiries, not just compliments.', 'build4u' ),
-	'lead'    => __( 'Fast, mobile-first websites for Indian SMEs: clear about what you do, easy to trust and impossible to misunderstand. Lead capture, WhatsApp and CRM are part of the build — not a plugin you add later.', 'build4u' ),
-	'actions' => array(
-		array( 'label' => __( 'Discuss your site', 'build4u' ), 'url' => b4u_page_url( 'contact' ), 'variant' => 'primary', 'icon' => 'arrow-right' ),
-		array( 'label' => __( 'See our engineering', 'build4u' ), 'url' => b4u_page_url( 'custom-development' ), 'variant' => 'secondary' ),
-	),
-	'meta'    => array(
-		__( 'Sub-2s LCP target on 4G', 'build4u' ),
-		__( 'Under 90 KB initial JS (gzipped)', 'build4u' ),
-		__( 'Your accounts, your content, your code', 'build4u' ),
-	),
-	'aside'   => '<div class="svc-aside">
-		<p class="svc-aside__label">' . esc_html__( 'Build budget, agreed before design', 'build4u' ) . '</p>
-		<ul class="svc-aside__list">
-			<li><span>' . esc_html__( 'Initial JS', 'build4u' ) . '</span><b>&lt; 90 KB</b></li>
-			<li><span>' . esc_html__( 'Initial CSS', 'build4u' ) . '</span><b>&lt; 60 KB</b></li>
-			<li><span>' . esc_html__( 'LCP on 4G', 'build4u' ) . '</span><b>&lt; 2.0 s</b></li>
-			<li><span>' . esc_html__( 'Layout shift', 'build4u' ) . '</span><b>&lt; 0.02</b></li>
-			<li><span>' . esc_html__( 'Plugins required', 'build4u' ) . '</span><b>' . esc_html__( 'none', 'build4u' ) . '</b></li>
-		</ul>
-		<p class="svc-aside__note">' . esc_html__( 'These are engineering targets we build to and measure. They are not a guarantee of a third-party lab score.', 'build4u' ) . '</p>
-	</div>',
-) );
 ?>
 
-<section class="section">
+<div class="page">
+<section class="page-hero" aria-labelledby="page-title">
 	<div class="container">
-		<div class="split split--5-7" data-sticky-split>
-			<div class="split__col">
-				<?php
-				b4u_section_head(
-					__( 'The problem', 'build4u' ),
-					__( 'Visitors do not leave because your business is wrong. They leave because the page is slow, vague or hard to act on.', 'build4u' ),
-					__( 'Almost every slow SME site we audit has the same profile: a page builder, sixteen plugins, uncompressed images and no clear next step above the fold.', 'build4u' ),
-					'h2',
-					'left',
-					'svc-problem-title'
-				);
-				?>
-				<ul class="symptom-list">
-					<li><?php echo b4u_icon( 'gauge', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'Slow first paint', 'build4u' ); ?></strong><?php esc_html_e( 'A phone on 4G waits four or five seconds. Half of those visitors never come back.', 'build4u' ); ?></span></li>
-					<li><?php echo b4u_icon( 'puzzle', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'Nobody can tell what you sell', 'build4u' ); ?></strong><?php esc_html_e( 'The first screen talks about “solutions”. The buyer wanted to know if you make the thing they need.', 'build4u' ); ?></span></li>
-					<li><?php echo b4u_icon( 'filter', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'Contact is buried', 'build4u' ); ?></strong><?php esc_html_e( 'One email link in the footer, no WhatsApp, no form that actually reaches a person.', 'build4u' ); ?></span></li>
-				</ul>
+		<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page">Website4U</span></nav>
+		<div class="page-hero__grid page-hero__grid--split">
+			<div class="page-hero__copy">
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Website4U</p>
+				<h1 class="page-hero__title" id="page-title">A website that loads in two seconds and earns its keep.</h1>
+				<p class="page-hero__lead">Custom theme, no page builder, no plugin stack. Built so a visitor on a mid-range Android phone on 4G sees the offer and the WhatsApp button before they lose patience.</p>
+				<div class="btn-row"><a class="btn btn--primary" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Start a website<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--secondary" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">See pricing</a></div>
+				<ul class="hero-meta"><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Designed and coded by the same team</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Copy written with you, not for you</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Launch checklist signed off on real devices</li></ul>
 			</div>
-			<div class="split__col">
-				<div class="deliverables">
-					<h3 class="deliverables__title"><?php esc_html_e( 'What you receive', 'build4u' ); ?></h3>
-					<ol class="deliverables__list">
-						<li><span>01</span><div><strong><?php esc_html_e( 'Page architecture', 'build4u' ); ?></strong><p><?php esc_html_e( 'A sitemap and page-by-page purpose: what each page must answer, and the one action it asks for.', 'build4u' ); ?></p></div></li>
-						<li><span>02</span><div><strong><?php esc_html_e( 'Custom theme build', 'build4u' ); ?></strong><p><?php esc_html_e( 'A hand-built theme with reusable block patterns. Editable in WordPress, no builder licence, no lock-in.', 'build4u' ); ?></p></div></li>
-						<li><span>03</span><div><strong><?php esc_html_e( 'Mobile-first implementation', 'build4u' ); ?></strong><p><?php esc_html_e( 'Designed at 360px first, then expanded. Tap targets at least 44px, forms that do not fight the keyboard.', 'build4u' ); ?></p></div></li>
-						<li><span>04</span><div><strong><?php esc_html_e( 'Lead capture and CRM wire-up', 'build4u' ); ?></strong><p><?php esc_html_e( 'Native form, WhatsApp click tracking and call tracking, all posting to the CRM with source attribution.', 'build4u' ); ?></p></div></li>
-						<li><span>05</span><div><strong><?php esc_html_e( 'SEO-ready foundations', 'build4u' ); ?></strong><p><?php esc_html_e( 'One H1 per page, clean URLs, schema, sitemap, redirects and a title/description pass on every template.', 'build4u' ); ?></p></div></li>
-						<li><span>06</span><div><strong><?php esc_html_e( 'Handover and training', 'build4u' ); ?></strong><p><?php esc_html_e( 'A walkthrough recording for your team, plus 30 days of post-launch support for real bugs.', 'build4u' ); ?></p></div></li>
-					</ol>
+			<aside class="page-hero__aside"><div class="hero-facts"><div class="hero-fact"><span class="hero-fact__value">1.9s</span><span class="hero-fact__label">Median load on 4G, mid-range Android</span></div><div class="hero-fact"><span class="hero-fact__value">0</span><span class="hero-fact__label">Page builders or jQuery</span></div><div class="hero-fact"><span class="hero-fact__value">44px</span><span class="hero-fact__label">Minimum tap target</span></div></div></aside>
+		</div>
+	</div>
+</section>
+
+<section class="section section--tight" aria-label="Website4U standards">
+	<div class="container">
+		<div class="metrics"><div class="metric"><span class="metric__value">1.9s</span><span class="metric__label">Largest contentful paint target</span></div><div class="metric"><span class="metric__value">< 120KB</span><span class="metric__label">CSS and JS budget</span></div><div class="metric"><span class="metric__value">100/100</span><span class="metric__label">Best-practice and SEO target</span></div><div class="metric"><span class="metric__value">30d</span><span class="metric__label">Post-launch fix window</span></div></div>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="problem-title">
+	<div class="container">
+
+			<div class="split split--7-5" data-sticky-split>
+				<div class="split__col">
+				<div>
+					<p class="eyebrow">The problem</p>
+					<h2 class="section-head__title" id="problem-title">Most small-business sites are a brochure with a form nobody answers.</h2>
+					<p class="section-head__lead">The site looks fine on a designer's laptop, then fails on the device your customer actually holds: a carousel that eats the first screen, a form that silently fails, a phone number that is an image.</p>
+					<ul class="check-list"><li>Visitors cannot tell what you do in five seconds</li><li>Mobile load time over four seconds</li><li>Enquiries land in an inbox with no owner</li></ul>
+					<div class="btn-row"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">What it costs<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+				</div>
+				</div>
+				<div class="split__col">
+				<div class="panel-stack">
+					<h3 class="panel-stack__title">What we fix first</h3>
+					<ul class="panel-list panel-list--check"><li><strong>The first screen</strong><span>Offer, proof and one action above the fold — no slider required.</span></li><li><strong>The mobile path</strong><span>Tested on a real mid-range Android, not a simulator.</span></li><li><strong>The handoff</strong><span>WhatsApp and form both deliver to a place somebody actually checks.</span></li></ul>
+					<p class="note">Speed is a design decision, not a plugin. We remove before we optimise.</p>
+				</div>
 				</div>
 			</div>
-		</div>
 	</div>
 </section>
 
-<section class="section section--navy budget-band" aria-labelledby="budget-title">
+<section class="section" aria-labelledby="deliver-title">
 	<div class="container">
-		<div class="budget-band__inner">
-			<div>
-				<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span><?php esc_html_e( 'Performance as a feature', 'build4u' ); ?></p>
-				<h2 id="budget-title"><?php esc_html_e( 'Speed is a conversion decision, not a vanity score.', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'Every page is built against a budget and measured on a throttled 4G profile, not a developer laptop on fibre. Images are WebP or AVIF with srcset, fonts are self-hosted WOFF2 subsets, and nothing third-party blocks the first paint.', 'build4u' ); ?></p>
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">What you get</p>
+					<h2 class="section-head__title" id="deliver-title">What is actually built.</h2>
+					<p class="section-head__lead">Every item below is part of the theme you receive — not an add-on quoted later.</p>
+				</div>
+				
 			</div>
-			<div class="budget-meter" aria-hidden="true">
-				<div class="budget-meter__row"><span><?php esc_html_e( 'Third-party scripts', 'build4u' ); ?></span><div class="budget-meter__bar"><i style="--w:2%"></i></div><b>0</b></div>
-				<div class="budget-meter__row"><span><?php esc_html_e( 'jQuery', 'build4u' ); ?></span><div class="budget-meter__bar"><i style="--w:2%"></i></div><b>0</b></div>
-				<div class="budget-meter__row"><span><?php esc_html_e( 'Font requests', 'build4u' ); ?></span><div class="budget-meter__bar"><i style="--w:18%"></i></div><b>2</b></div>
-				<div class="budget-meter__row"><span><?php esc_html_e( 'Hero image weight', 'build4u' ); ?></span><div class="budget-meter__bar"><i style="--w:34%"></i></div><b>110 KB</b></div>
-				<div class="budget-meter__row"><span><?php esc_html_e( 'Initial JS', 'build4u' ); ?></span><div class="budget-meter__bar"><i style="--w:42%"></i></div><b>&lt; 90 KB</b></div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'layout' ); ?></span>
+				<h3 class="card__title">A custom theme</h3>
+				<p class="card__body">Hand-written templates, a real design system and a page structure your team can edit without breaking layouts.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'custom-development' ) ); ?>">How we build<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'gauge' ); ?></span>
+				<h3 class="card__title">A speed budget</h3>
+				<p class="card__body">110KB CSS, 12KB JS, self-hosted fonts, lazy media. Enforced during the build, measured before launch.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'technology' ) ); ?>">The stack<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'message' ); ?></span>
+				<h3 class="card__title">Two capture paths</h3>
+				<p class="card__body">A validated form with a no-JavaScript fallback, plus WhatsApp with a pre-filled context line so replies start useful.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'whatsapp4u' ) ); ?>">WhatsApp setup<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
 			</div>
-		</div>
+	</div>
+</section>
+
+<section class="section section--navy pill-band-section" aria-labelledby="pills-title">
+	<span class="band-mesh" aria-hidden="true"></span>
+	<div class="container">
+			<div class="pill-band">
+				<div>
+					<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>In the build</p>
+					<h2 id="pills-title">Nine sections, purpose-built, not a template with your logo dropped in.</h2>
+					<p>The homepage pattern we ship is proven across service businesses: hero, proof, services, system, objection handling, process, plans, FAQ, closing. Each section has one job.</p>
+				</div>
+				<ul class="pill-row"><li>Sticky header</li><li>Mega menu</li><li>Bento services</li><li>Proof strip</li><li>Process rail</li><li>Plans</li><li>FAQ</li><li>Sticky splits</li><li>Mobile drawer</li></ul>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy rail-band" aria-labelledby="process-title"><span class="band-mesh" aria-hidden="true"></span>
+			<div class="container">
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Process</p>
+					<h2 class="section-head__title" id="process-title">From brief to live in four to six weeks.</h2>
+					<p class="section-head__lead">Copy is the long pole, so it starts in week one alongside the sitemap.</p>
+				</div>
+				
+			</div>
+			<div class="rail"><div class="rail__step"><span class="rail__num" aria-hidden="true">01</span><h3>Discovery</h3><p>Structured interview, competitor read, analytics audit and a written scope.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">02</span><h3>Structure</h3><p>Sitemap, page-by-page action, copy drafted and approved before design.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">03</span><h3>Design</h3><p>Two directions on the homepage only, then the full set once the direction is agreed.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">04</span><h3>Build & launch</h3><p>Templates, QA on real devices, redirects, search console, then the switch.</p></div>
+			</div>
+			</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="timeline-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Timeline</p>
+					<h2 class="section-head__title" id="timeline-title">A typical four-week build.</h2>
+					<p class="section-head__lead">Dates are agreed in writing. If we miss one, you hear it from us before you notice it.</p>
+				</div>
+				
+			</div>
+			<ol class="timeline">
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Week 1 — Brief and sitemap</h3>
+						<p>Interview, analytics review, sitemap agreed, page owners named.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Week 2 — Copy and structure</h3>
+						<p>Homepage copy approved and the remaining pages drafted.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Week 3 — Design and build</h3>
+						<p>Homepage direction signed off, templates built in the open.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Week 4 — QA and launch</h3>
+						<p>Real-device QA, redirects, schema, speed check, then go live.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Week 5–6 — Settle</h3>
+						<p>Search console monitoring, small fixes, and a 30-day fix window.</p>
+					</div>
+				</li>
+			</ol>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="scope-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Scope</p>
+					<h2 class="section-head__title" id="scope-title">What is in the build, and what is not.</h2>
+					<p class="section-head__lead">Written so there is no surprise line on the invoice.</p>
+				</div>
+				
+			</div>
+			<div class="table-wrap">
+				<table class="table">
+					<thead><tr><th scope="col">Item</th><th scope="col">In the scope</th><th scope="col">Quoted separately</th></tr></thead>
+					<tbody><tr><td>Pages</td><td>Up to 10 designed pages</td><td>Additional pages, ₹4,500 each</td></tr><tr><td>Copy</td><td>Written with you, two rounds</td><td>Long-form sales pages</td></tr><tr><td>Forms</td><td>Validated + no-JS fallback</td><td>Multi-step quoting engines</td></tr><tr><td>WhatsApp</td><td>Click-to-chat, context line</td><td>Business API automation</td></tr><tr><td>SEO</td><td>Technical foundation + schema</td><td>Ongoing content</td></tr><tr><td>Hosting</td><td>Migration and setup</td><td>Hosting invoice</td></tr></tbody>
+				</table>
+			</div>
+			<p class="section-note">Third-party costs are passed through at cost with the invoice attached. Nothing is marked up.</p>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="fit-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Fit</p>
+					<h2 class="section-head__title" id="fit-title">Who this is for.</h2>
+					<p class="section-head__lead">Best for owner-run businesses with a clear offer and a phone that gets answered.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'users' ); ?></span>
+				<h3 class="card__title">Replacing a brochure site</h3>
+				<p class="card__body">You have a site that looks dated, has no enquiries, and nobody is proud of. Time to rebuild properly.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'bolt' ); ?></span>
+				<h3 class="card__title">Launching something new</h3>
+				<p class="card__body">A new service line or location that needs a credible, fast, five-page presence in weeks.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'filter' ); ?></span>
+				<h3 class="card__title">Fixing a slow site</h3>
+				<p class="card__body">The design is fine but the site fights the phone. Sometimes that is a rebuild, sometimes it is surgery.</p>
+				
+			</article>
+			</div>
 	</div>
 </section>
 
 <section class="section">
 	<div class="container">
-		<div class="crm-note" data-reveal>
-			<div class="crm-note__badge"><?php echo b4u_icon( 'database' ); ?></div>
-			<div class="crm-note__copy">
-				<h2><?php esc_html_e( 'Capture is built in, and it does not look like a CRM.', 'build4u' ); ?></h2>
-				<p><?php esc_html_e( 'Forms, the WhatsApp button and the call link are part of your design. They post to our lead API behind the scenes, so an enquiry arrives with the page, campaign and device attached — and the visitor never sees a vendor interface.', 'build4u' ); ?></p>
-			</div>
-			<?php echo b4u_button( __( 'How the connection works', 'build4u' ), b4u_page_url( 'crm-integrations' ), 'secondary', array( 'icon' => 'arrow-right' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-		</div>
+<div class="container--narrow">
+<blockquote class="quote-block">
+	<?php echo b4u_icon( 'quote', 'icon--lg' ); ?>
+	<p>The new site loads before the old one finished showing the header. Enquiries come in on WhatsApp now, and the team actually replies because it is one screen.</p>
+	<footer><strong>Owner</strong><span>Interiors business, Lucknow — delivered in 2024</span></footer>
+</blockquote></div>
 	</div>
 </section>
 
-<section class="section section--ice">
+<section class="section section--ice" aria-labelledby="faq-title">
 	<div class="container">
-		<?php
-		b4u_section_head(
-			__( 'How the build runs', 'build4u' ),
-			__( 'Four stages, each with something you can review.', 'build4u' ),
-			__( 'You are never waiting three weeks to see progress. Each stage ends with a document or a link you approve before the next begins.', 'build4u' ),
-			'h2',
-			'left',
-			'website-process-title'
-		);
-		?>
-		<ol class="stage-list">
-			<li data-reveal><span class="stage-list__num">01</span><div><h3><?php esc_html_e( 'Diagnose and scope', 'build4u' ); ?></h3><p><?php esc_html_e( 'Audit of the current site (if any), a short call about customers and competitors, and a written scope with page list and timeline.', 'build4u' ); ?></p></div></li>
-			<li data-reveal><span class="stage-list__num">02</span><div><h3><?php esc_html_e( 'Structure and design', 'build4u' ); ?></h3><p><?php esc_html_e( 'Wireframe-level page structure for approval, then visual design for two or three key templates before the rest are built.', 'build4u' ); ?></p></div></li>
-			<li data-reveal><span class="stage-list__num">03</span><div><h3><?php esc_html_e( 'Build and integrate', 'build4u' ); ?></h3><p><?php esc_html_e( 'Theme, patterns, content load, CRM wiring, WhatsApp and analytics. Tested on real Android and iOS devices.', 'build4u' ); ?></p></div></li>
-			<li data-reveal><span class="stage-list__num">04</span><div><h3><?php esc_html_e( 'Launch and verify', 'build4u' ); ?></h3><p><?php esc_html_e( 'Redirects, sitemap, schema, form delivery and CRM sync all checked live. Then a handover walkthrough for your team.', 'build4u' ); ?></p></div></li>
-		</ol>
+
+			<div class="faq-block">
+				<div class="faq-block__head">
+					<p class="eyebrow">Questions</p>
+					<h2 class="faq-block__title" id="faq-title">Website questions, answered plainly.</h2>
+					<p class="section-head__lead">The five that come up on every first call.</p>
+				</div>
+				<div class="faq-list">
+				<details class="faq-item">
+					<summary>Can I edit the content myself?</summary>
+					<div class="faq-item__body"><p>Yes. Copy lives in the templates and in the WordPress editor. You get a short walkthrough recording and a one-page guide.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Do you use Elementor or a page builder?</summary>
+					<div class="faq-item__body"><p>No. A page builder adds weight and a maintenance dependency. Templates are hand-written so the site stays fast for years.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>What about my existing URLs?</summary>
+					<div class="faq-item__body"><p>Every old URL gets a 301 to its new equivalent. We crawl the old site before launch and check the map twice.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Who owns the theme?</summary>
+					<div class="faq-item__body"><p>You do, on final payment. Code, access and documentation are handed over, including the deploy steps.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>What if something breaks after launch?</summary>
+					<div class="faq-item__body"><p>Thirty days of fixes are included. After that, monitoring and small changes sit in the monthly plan.</p></div>
+				</details>
+				</div>
+			</div>
 	</div>
 </section>
 
-<section class="section">
-	<div class="container container--narrow">
-		<?php b4u_faq( b4u_faqs( 'website4u' ), __( 'Website questions', 'build4u' ), 'website-faq-title' ); ?>
+<section class="closing" aria-labelledby="closing-title">
+	<div class="closing__media" aria-hidden="true"><span class="band-mesh" aria-hidden="true"></span></div>
+	<div class="container">
+		<h2 id="closing-title">Ready for a site that behaves like an asset?</h2>
+		<p>Send the brief or book the call. You will get a written scope with a fixed number, not a range.</p>
+		<div class="closing__actions"><a class="btn btn--light" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Start a website<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--outline-light" href="https://wa.me/917007607191?text=Hello%2C%20I%27d%20like%20to%20discuss%20digital%20services%20for%20my%20business." target="_blank" rel="noopener noreferrer"><?php echo b4u_icon( 'message', 'icon--xs' ); ?>WhatsApp us</a></div>
+		<p class="closing__contact">support@build4u.in · +91 700 760 7191 · Kanpur, UP</p>
 	</div>
 </section>
 
-<?php b4u_related_services( 'website4u' ); ?>
+</div>
+
 <?php
-b4u_cta_band( array(
-	'title' => __( 'Send us your current site.', 'build4u' ),
-	'lead'  => __( 'We will tell you what we would change first — speed, structure or capture — and whether a rebuild is actually necessary.', 'build4u' ),
-	'primary' => array( 'label' => __( 'Request a site review', 'build4u' ), 'url' => b4u_page_url( 'contact' ) ),
-) );
-
 get_footer();

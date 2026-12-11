@@ -295,13 +295,20 @@ hr {
 
 /* Reveal on scroll — transform/opacity only */
 [data-reveal] {
+	opacity: 1;
+	transform: none;
+}
+
+/* Only hide when JavaScript is running, so a failed script never leaves the
+   page blank. */
+.js [data-reveal] {
 	opacity: 0;
 	transform: translateY(16px);
 	transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
 	will-change: opacity, transform;
 }
 
-[data-reveal].is-visible {
+.js [data-reveal].is-visible {
 	opacity: 1;
 	transform: none;
 	will-change: auto;

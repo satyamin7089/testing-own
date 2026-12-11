@@ -32,24 +32,17 @@ Elevation is ambient, never a hard 1px rule: `--shadow-soft`, `--shadow-raised`,
 
 ## Artwork
 
-Three generated brand visuals, abstract only (no photography, no devices, no people), each in three widths:
+All artwork is code: inline SVG and CSS gradients. There are no raster images in the design.
 
-| File | Used on | Size |
-|------|---------|------|
-| `hero-glass-{600,860,1180}.webp` | Homepage hero (`fetchpriority="high"`) | 26 / 45 / 72 KB |
-| `orbs-{520,760,1120}.webp` | Featured service card | 12 / 21 / 35 KB |
-| `mesh-{720,1080,1600}.webp` | Every page banner, the "system" band and closing bands | 6 / 14 / 35 KB |
+| Where | How it is drawn |
+|-------|-----------------|
+| Homepage hero | Inline SVG (glass panels, orbit rings, dot field, bar mark) inside `.art-frame--vector` |
+| Featured service card | CSS: two blurred radial glows, 44px grid mask, two orbit rings (`.bento__*`) |
+| Service diagram | `orbit_svg` composition — five nodes on a ring around a gradient core |
+| Case studies | Inline SVG charts, flow diagram and module grid |
+| Case art | SVG gradient chart / flow / grid variants |
+| Dark bands and banners | `--band-mesh`: layered radial + conic gradients with a masked grid (`.band-mesh`) |
+| Closing band | Same mesh, plus the type stack |
 
-They carry the palette directly, so the hero has real visual weight without a single stock image or mockup.
+Why: vector art is a few hundred bytes, scales to any breakpoint without srcset, never blocks LCP, and can be restyled from CSS variables when the palette changes.
 
-## Space, radius, motion
-
-* Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128 (`--s-1` … `--s-10`), section rhythm via `--section-y`.
-* Radius: 12 (`--radius-sm`), 16 (`--radius-md`), 24 (`--radius-lg`), 32 (`--radius-xl`), pill.
-* Grid: 12 columns, max 1240px, gutters through one `--gutter` variable (24 / 20 / 16).
-* Breakpoints: 480, 768, 860, 1024, 1200 — plus 960 for the sticky split (measured, disabled below).
-* Motion: `--dur-fast` 120ms, `--dur` 180ms, `--dur-slow` 320ms, all with `cubic-bezier(.22,.61,.36,1)`. Every transform/opacity animation is disabled inside `@media (prefers-reduced-motion: reduce)`.
-
-## Icons
-
-One inline sprite in `b4u_sprite()`, printed once in the footer. 39 symbols on a 24×24 viewBox, `stroke-width: 1.75`, `stroke: currentColor`, `fill: none`. Call sites use `b4u_icon( $name, $class, $label )`, where an empty label means decorative (`aria-hidden`).
