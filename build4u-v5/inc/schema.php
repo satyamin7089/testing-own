@@ -101,7 +101,7 @@ function b4u_output_schema() {
 		'@type'       => array( 'ProfessionalService', 'LocalBusiness' ),
 		'@id'         => $biz_id,
 		'name'        => 'Build4U — Digital Services',
-		'image'       => BUILD4U_URI . '/assets/img/og-cover.jpg',
+		'image'       => BUILD4U_URI . '/assets/img/og-cover.png',
 		'url'         => $home,
 		'telephone'   => $contact['phone_raw'],
 		'email'       => $contact['email'],

@@ -301,15 +301,12 @@
 .mega {
 	position: absolute;
 	top: calc(100% + 10px);
-	right: 0;
-	width: min(660px, calc(50vw - var(--s-4)));
+	left: 50%;
+	width: min(680px, calc(50vw + 40px));
+	margin-inline: 0;
 	padding: 0;
 	border-radius: var(--radius-xl);
 	background: linear-gradient(168deg, #ffffff 0%, #f7fbff 55%, #eef5ff 100%);
-	box-shadow:
-		0 32px 64px -28px rgba(11, 18, 32, 0.35),
-		0 12px 24px -16px rgba(11, 18, 32, 0.22),
-		inset 0 1px 0 #ffffff;
 	box-shadow:
 		0 32px 64px -28px rgba(11, 18, 32, 0.35),
 		0 12px 24px -16px rgba(11, 18, 32, 0.22),
@@ -317,8 +314,8 @@
 		0 0 0 1px rgba(37, 99, 235, 0.08);
 	opacity: 0;
 	visibility: hidden;
-	transform: translateY(-8px) scale(0.985);
-	transform-origin: top right;
+	transform: translate(-50%, -10px) scale(0.985);
+	transform-origin: top center;
 	transition:
 		opacity var(--dur) var(--ease-out),
 		transform var(--dur) var(--ease-out),
@@ -342,7 +339,7 @@
 .mega.is-open {
 	opacity: 1;
 	visibility: visible;
-	transform: translateY(0) scale(1);
+	transform: translate(-50%, 0) scale(1);
 	transition:
 		opacity var(--dur) var(--ease-out),
 		transform var(--dur) var(--ease-out),
@@ -554,7 +551,8 @@
 
 @media (max-width: 1080px) {
 	.mega {
-		width: min(600px, calc(100vw - 48px));
+		left: 50%;
+		width: min(640px, calc(100vw - 40px));
 	}
 }
 

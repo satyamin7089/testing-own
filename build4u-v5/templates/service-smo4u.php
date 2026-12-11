@@ -1,7 +1,8 @@
 <?php
 /**
  * Template Name: Service — SMO4U
- * Template Post Type: page
+ *
+ * SMO4U service page.
  *
  * @package Build4U
  */
@@ -9,138 +10,274 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-
-b4u_page_hero( array(
-	'eyebrow' => __( 'SMO4U · Social media optimisation', 'build4u' ),
-	'title'   => __( 'Consistent presence, without hiring a content team.', 'build4u' ),
-	'lead'    => __( 'Profiles that look active, content planned around what your buyers ask, and assisted scheduling so posting does not stop the week you get busy. Automation here means publishing and reporting — never purchased followers or fake engagement.', 'build4u' ),
-	'actions' => array(
-		array( 'label' => __( 'Plan my content', 'build4u' ), 'url' => b4u_page_url( 'contact' ), 'variant' => 'primary', 'icon' => 'arrow-right' ),
-		array( 'label' => __( 'See the ecosystem', 'build4u' ), 'url' => b4u_page_url( 'ecosystem' ), 'variant' => 'secondary' ),
-	),
-	'meta'    => array(
-		__( 'Human approval before anything publishes', 'build4u' ),
-		__( 'No bots, no follower purchases', 'build4u' ),
-		__( 'Leads from social land in the same CRM', 'build4u' ),
-	),
-) );
 ?>
 
-<section class="section">
+<div class="page">
+<section class="page-hero" aria-labelledby="page-title">
 	<div class="container">
-		<div class="split split--7-5" data-sticky-split>
-			<div class="split__col">
-				<?php
-				b4u_section_head(
-					__( 'The real problem', 'build4u' ),
-					__( 'Most SME profiles are not bad. They are abandoned.', 'build4u' ),
-					__( 'Posting starts with energy, then a busy month ends it. Three months later the profile looks closed, and a prospect quietly assumes the business is too. Consistency beats brilliance here — and consistency needs a system, not willpower.', 'build4u' ),
-					'h2',
-					'left',
-					'smo-problem-title'
-				);
-				?>
-				<ul class="symptom-list">
-					<li><?php echo b4u_icon( 'calendar', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'No plan, so every post is a decision', 'build4u' ); ?></strong><?php esc_html_e( 'Deciding daily what to post is why posting stops.', 'build4u' ); ?></span></li>
-					<li><?php echo b4u_icon( 'users', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'One person owns it informally', 'build4u' ); ?></strong><?php esc_html_e( 'When they are on leave, the brand goes quiet.', 'build4u' ); ?></span></li>
-					<li><?php echo b4u_icon( 'chart', 'icon--sm' ); ?><span><strong><?php esc_html_e( 'No link to business outcomes', 'build4u' ); ?></strong><?php esc_html_e( 'Likes are reported, enquiries are not — because nothing is tracked.', 'build4u' ); ?></span></li>
-				</ul>
+		<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page">SMO4U</span></nav>
+		<div class="page-hero__grid page-hero__grid--split">
+			<div class="page-hero__copy">
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>SMO4U</p>
+				<h1 class="page-hero__title" id="page-title">A social presence that looks like your business.</h1>
+				<p class="page-hero__lead">A calendar you approve once a month, creative built from your actual work, and replies handled by someone who knows the answer. Volume is not the goal — being believable is.</p>
+				<div class="btn-row"><a class="btn btn--primary" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Plan the calendar<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--secondary" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">See pricing</a></div>
+				<ul class="hero-meta"><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Calendar approved before anything is scheduled</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Creative from your own work</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Comment and DM handling included</li></ul>
 			</div>
-			<div class="split__col">
-				<div class="calendar-card" aria-label="<?php esc_attr_e( 'Example content calendar', 'build4u' ); ?>">
-					<div class="calendar-card__head">
-						<strong><?php esc_html_e( 'A planned week', 'build4u' ); ?></strong>
-						<?php echo b4u_illustrative( __( 'Sample', 'build4u' ) ); ?>
-					</div>
-					<ul class="calendar-card__list">
-						<li><span class="calendar-card__day"><?php esc_html_e( 'Mon', 'build4u' ); ?></span><span class="calendar-card__type calendar-card__type--teach"><?php esc_html_e( 'Teach', 'build4u' ); ?></span><p><?php esc_html_e( 'One technical question customers always ask.', 'build4u' ); ?></p><span class="calendar-card__status"><?php esc_html_e( 'approved', 'build4u' ); ?></span></li>
-						<li><span class="calendar-card__day"><?php esc_html_e( 'Tue', 'build4u' ); ?></span><span class="calendar-card__type calendar-card__type--show"><?php esc_html_e( 'Show', 'build4u' ); ?></span><p><?php esc_html_e( 'A process photo from the workshop floor.', 'build4u' ); ?></p><span class="calendar-card__status"><?php esc_html_e( 'approved', 'build4u' ); ?></span></li>
-						<li><span class="calendar-card__day"><?php esc_html_e( 'Thu', 'build4u' ); ?></span><span class="calendar-card__type calendar-card__type--prove"><?php esc_html_e( 'Prove', 'build4u' ); ?></span><p><?php esc_html_e( 'A delivery note with the client name removed.', 'build4u' ); ?></p><span class="calendar-card__status"><?php esc_html_e( 'queued', 'build4u' ); ?></span></li>
-						<li><span class="calendar-card__day"><?php esc_html_e( 'Fri', 'build4u' ); ?></span><span class="calendar-card__type calendar-card__type--ask"><?php esc_html_e( 'Ask', 'build4u' ); ?></span><p><?php esc_html_e( 'A direct question with a WhatsApp link.', 'build4u' ); ?></p><span class="calendar-card__status"><?php esc_html_e( 'needs approval', 'build4u' ); ?></span></li>
-					</ul>
-					<p class="calendar-card__foot"><?php echo b4u_icon( 'info', 'icon--xs' ); ?><?php esc_html_e( 'Illustrative schedule showing the approval flow.', 'build4u' ); ?></p>
+			<aside class="page-hero__aside"><div class="hero-facts"><div class="hero-fact"><span class="hero-fact__value">1</span><span class="hero-fact__label">Monthly approval round</span></div><div class="hero-fact"><span class="hero-fact__value">5</span><span class="hero-fact__label">Post formats per cycle</span></div><div class="hero-fact"><span class="hero-fact__value">0</span><span class="hero-fact__label">Stock-photo filler</span></div></div></aside>
+		</div>
+	</div>
+</section>
+
+<section class="section section--tight" aria-label="SMO4U standards">
+	<div class="container">
+		<div class="metrics"><div class="metric"><span class="metric__value">12</span><span class="metric__label">Posts a month, planned</span></div><div class="metric"><span class="metric__value">48h</span><span class="metric__label">Approval turnaround</span></div><div class="metric"><span class="metric__value">0</span><span class="metric__label">Unapproved publishing</span></div><div class="metric"><span class="metric__value">5</span><span class="metric__label">Formats per cycle</span></div></div>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="problem-title">
+	<div class="container">
+
+			<div class="split split--7-5" data-sticky-split>
+				<div class="split__col">
+				<div>
+					<p class="eyebrow">The problem</p>
+					<h2 class="section-head__title" id="problem-title">Posting daily is not the same as being present.</h2>
+					<p class="section-head__lead">Generic quotes, festival greetings and a stock photo of a handshake do not make anyone trust you. What works is specific: the work, the process, the face behind it, and a reply when somebody comments.</p>
+					<ul class="check-list"><li>Content nobody remembers two minutes later</li><li>No reply to genuine comments and DMs</li><li>No link between social effort and enquiries</li></ul>
+					<div class="btn-row"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">What it costs<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+				</div>
+				</div>
+				<div class="split__col">
+				<div class="panel-stack">
+					<h3 class="panel-stack__title">What we change</h3>
+					<ul class="panel-list panel-list--check"><li><strong>Specific over generic</strong><span>Real projects, real process, real people — no stock library.</span></li><li><strong>One approval, one month</strong><span>You approve a calendar, we schedule and reply, you get a monthly read.</span></li><li><strong>A path to the enquiry</strong><span>Every post has somewhere to go: WhatsApp, a page, a booking.</span></li></ul>
+					<p class="note">We would rather post eight good things than thirty forgettable ones.</p>
+				</div>
 				</div>
 			</div>
-		</div>
 	</div>
 </section>
 
-<section class="section section--ice">
+<section class="section" aria-labelledby="deliver-title">
 	<div class="container">
-		<?php
-		b4u_section_head(
-			__( 'What is included', 'build4u' ),
-			__( 'A system, not a content dump.', 'build4u' ),
-			__( 'We set the profile foundations, agree the themes, then run a calendar you approve. Everything is scheduled through our own queue.', 'build4u' ),
-			'h2',
-			'left',
-			'smo-included-title'
-		);
-		?>
-		<div class="card-grid card-grid--3">
-			<article class="card" data-reveal>
-				<span class="card__icon"><?php echo b4u_icon( 'grid' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Profile foundations', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'Bio, categories, links, cover assets and contact buttons consistent across platforms — and consistent with your website.', 'build4u' ); ?></p>
-			</article>
-			<article class="card" data-reveal data-reveal-delay="1">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">What you get</p>
+					<h2 class="section-head__title" id="deliver-title">What a month contains.</h2>
+					<p class="section-head__lead">The same structure every month, so you always know what is coming.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
 				<span class="card__icon"><?php echo b4u_icon( 'calendar' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Monthly content plan', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'Teach, show, prove, ask — a balance that builds trust rather than a feed of offers.', 'build4u' ); ?></p>
+				<h3 class="card__title">A calendar</h3>
+				<p class="card__body">Twelve posts with copy, format and purpose, sent for approval on the 25th.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Approve the next one<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
 			</article>
-			<article class="card" data-reveal data-reveal-delay="2">
-				<span class="card__icon"><?php echo b4u_icon( 'clock' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Assisted scheduling', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'You approve in a review queue; the queue publishes. If you are travelling, the calendar still runs.', 'build4u' ); ?></p>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'sparkles' ); ?></span>
+				<h3 class="card__title">Creative</h3>
+				<p class="card__body">Carousels, short video edits, before/after sets and quote cards built from your photographs.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'work' ) ); ?>">See the work<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
 			</article>
-			<article class="card" data-reveal>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
 				<span class="card__icon"><?php echo b4u_icon( 'message' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Reply guidance', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'Saved responses and routing so a DM or comment becomes a CRM lead instead of a forgotten notification.', 'build4u' ); ?></p>
+				<h3 class="card__title">Community</h3>
+				<p class="card__body">Comments and DMs answered within a working day using approved answers, escalated when needed.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'whatsapp4u' ) ); ?>">WhatsApp side<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
 			</article>
-			<article class="card" data-reveal data-reveal-delay="1">
-				<span class="card__icon"><?php echo b4u_icon( 'chart' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Reporting that connects', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'Reach and engagement beside website enquiries from social, so you can see whether the work produced conversations.', 'build4u' ); ?></p>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy pill-band-section" aria-labelledby="pills-title">
+	<span class="band-mesh" aria-hidden="true"></span>
+	<div class="container">
+			<div class="pill-band">
+				<div>
+					<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>In the build</p>
+					<h2 id="pills-title">Five formats, rotated so the feed does not look repetitive.</h2>
+					<p>Formats are chosen to suit an Indian SME audience on a phone, where most of this is seen.</p>
+				</div>
+				<ul class="pill-row"><li>Project carousel</li><li>Process reel</li><li>Before / after</li><li>Team portrait</li><li>Customer answer</li><li>Offer post</li><li>Festival, done properly</li><li>Behind the scenes</li><li>Testimonial</li></ul>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy rail-band" aria-labelledby="process-title"><span class="band-mesh" aria-hidden="true"></span>
+			<div class="container">
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Process</p>
+					<h2 class="section-head__title" id="process-title">The monthly loop.</h2>
+					<p class="section-head__lead">Approval is the only step that needs you, and it takes about ten minutes.</p>
+				</div>
+				
+			</div>
+			<div class="rail"><div class="rail__step"><span class="rail__num" aria-hidden="true">01</span><h3>Plan</h3><p>Review what worked, choose the angles, brief the creative.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">02</span><h3>Approve</h3><p>Calendar and copy sent on the 25th, approved by the 28th.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">03</span><h3>Publish</h3><p>Scheduled, with first-hour engagement checks and replies.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">04</span><h3>Read</h3><p>Saves, shares, DMs and profile actions in one short monthly note.</p></div>
+			</div>
+			</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="timeline-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Timeline</p>
+					<h2 class="section-head__title" id="timeline-title">What the first three months look like.</h2>
+					<p class="section-head__lead">A realistic ramp for an account starting from near-zero.</p>
+				</div>
+				
+			</div>
+			<ol class="timeline">
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Month 1 — Reset</h3>
+						<p>Profile cleanup, highlight covers, tone guide, first calendar.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Month 2 — Rhythm</h3>
+						<p>Full month published, replies handled, first performance read.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Month 3 — What works</h3>
+						<p>Double down on the two formats that earn saves and DMs.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Month 4+ — Compound</h3>
+						<p>Consistent cadence, seasonal planning, and a link to WhatsApp and the site.</p>
+					</div>
+				</li>
+			</ol>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="scope-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Scope</p>
+					<h2 class="section-head__title" id="scope-title">Scope and extras.</h2>
+					<p class="section-head__lead">Creative volume is the variable, so it is priced explicitly.</p>
+				</div>
+				
+			</div>
+			<div class="table-wrap">
+				<table class="table">
+					<thead><tr><th scope="col">Item</th><th scope="col">In the scope</th><th scope="col">Quoted separately</th></tr></thead>
+					<tbody><tr><td>Posts</td><td>12 per month</td><td>Additional 8-post block</td></tr><tr><td>Video</td><td>2 short edits</td><td>On-site shoots</td></tr><tr><td>Replies</td><td>Comments and DMs</td><td>Full inbox management</td></tr><tr><td>Paid</td><td>Not included</td><td>Boosted posts via Marketing4U</td></tr><tr><td>Photography</td><td>Your photos, edited</td><td>Photographer day rate</td></tr></tbody>
+				</table>
+			</div>
+			<p class="section-note">If you have no photographs, we plan a half-day shoot once rather than filling the feed with stock.</p>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="fit-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Fit</p>
+					<h2 class="section-head__title" id="fit-title">Who this is for.</h2>
+					<p class="section-head__lead">Best for businesses that want to be found credible, not loud.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'users' ); ?></span>
+				<h3 class="card__title">Local credibility</h3>
+				<p class="card__body">Customers check your profile before they call. It should look alive and specific.</p>
+				
 			</article>
-			<article class="card" data-reveal data-reveal-delay="2">
-				<span class="card__icon"><?php echo b4u_icon( 'shield' ); ?></span>
-				<h3 class="card__title"><?php esc_html_e( 'Clear anti-practice', 'build4u' ); ?></h3>
-				<p class="card__body"><?php esc_html_e( 'No bought followers, no engagement pods, no automated DMs pretending to be a person. Ever.', 'build4u' ); ?></p>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'bolt' ); ?></span>
+				<h3 class="card__title">Founder-led brands</h3>
+				<p class="card__body">The face of the business is the differentiator, and the feed should show it.</p>
+				
 			</article>
-		</div>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'filter' ); ?></span>
+				<h3 class="card__title">Not for vanity volume</h3>
+				<p class="card__body">If the goal is followers for their own sake, we are the wrong team.</p>
+				
+			</article>
+			</div>
 	</div>
 </section>
 
 <section class="section">
 	<div class="container">
-		<div class="approval-flow">
-			<div class="approval-flow__copy">
-				<h2><?php esc_html_e( 'How approval actually works', 'build4u' ); ?></h2>
-				<p class="muted"><?php esc_html_e( 'Automation is only useful when a human stays in charge of what gets said. This is the loop we run every month.', 'build4u' ); ?></p>
+<div class="container--narrow">
+<blockquote class="quote-block">
+	<?php echo b4u_icon( 'quote', 'icon--lg' ); ?>
+	<p>The calendar takes me ten minutes to approve and the posts finally look like our workshop instead of a stock library.</p>
+	<footer><strong>Co-founder</strong><span>Furniture studio, Kanpur — 2024</span></footer>
+</blockquote></div>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="faq-title">
+	<div class="container">
+
+			<div class="faq-block">
+				<div class="faq-block__head">
+					<p class="eyebrow">Questions</p>
+					<h2 class="faq-block__title" id="faq-title">Social questions.</h2>
+					<p class="section-head__lead">Answered before you have to ask them on a call.</p>
+				</div>
+				<div class="faq-list">
+				<details class="faq-item">
+					<summary>Do I have to appear on camera?</summary>
+					<div class="faq-item__body"><p>No. Product, process and workshop content performs well without a face. If you are comfortable on camera, we use it.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Which platforms?</summary>
+					<div class="faq-item__body"><p>Instagram and Facebook are the default for this audience. LinkedIn is added when the buyers are businesses.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Who replies to messages?</summary>
+					<div class="faq-item__body"><p>We do, using approved answers, and we escalate anything that needs pricing or a commitment.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Can we reuse the content elsewhere?</summary>
+					<div class="faq-item__body"><p>Yes. Everything is delivered in editable form for WhatsApp status, email and the website.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>What if we do not like a post?</summary>
+					<div class="faq-item__body"><p>You approve the calendar before scheduling. If a post underperforms later, we retire the format.</p></div>
+				</details>
+				</div>
 			</div>
-			<ol class="approval-flow__steps">
-				<li><span>01</span><div><strong><?php esc_html_e( 'Plan', 'build4u' ); ?></strong><p><?php esc_html_e( 'Content themes and dates proposed against what customers ask.', 'build4u' ); ?></p></div></li>
-				<li><span>02</span><div><strong><?php esc_html_e( 'Draft', 'build4u' ); ?></strong><p><?php esc_html_e( 'Copy, visuals and links prepared for your review.', 'build4u' ); ?></p></div></li>
-				<li><span>03</span><div><strong><?php esc_html_e( 'Approve', 'build4u' ); ?></strong><p><?php esc_html_e( 'You edit or approve; nothing publishes without that step.', 'build4u' ); ?></p></div></li>
-				<li><span>04</span><div><strong><?php esc_html_e( 'Publish & measure', 'build4u' ); ?></strong><p><?php esc_html_e( 'The queue posts on schedule and the report ties back to enquiries.', 'build4u' ); ?></p></div></li>
-			</ol>
-		</div>
 	</div>
 </section>
 
-<section class="section section--tight">
-	<div class="container container--narrow">
-		<?php b4u_faq( b4u_faqs( 'smo4u' ), __( 'Social media questions', 'build4u' ), 'smo-faq-title' ); ?>
+<section class="closing" aria-labelledby="closing-title">
+	<div class="closing__media" aria-hidden="true"><span class="band-mesh" aria-hidden="true"></span></div>
+	<div class="container">
+		<h2 id="closing-title">Show the work, not the stock photos.</h2>
+		<p>Send a link to your profile and we will tell you the three things to change this month.</p>
+		<div class="closing__actions"><a class="btn btn--light" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Plan the calendar<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--outline-light" href="https://wa.me/917007607191?text=Hello%2C%20I%27d%20like%20to%20discuss%20digital%20services%20for%20my%20business." target="_blank" rel="noopener noreferrer"><?php echo b4u_icon( 'message', 'icon--xs' ); ?>WhatsApp us</a></div>
+		<p class="closing__contact">support@build4u.in · +91 700 760 7191 · Kanpur, UP</p>
 	</div>
 </section>
 
-<?php b4u_related_services( 'smo4u' ); ?>
+</div>
+
 <?php
-b4u_cta_band( array(
-	'title' => __( 'Is your last post older than your last invoice?', 'build4u' ),
-	'lead'  => __( 'We will build a four-week calendar around questions your customers already ask, and set up an approval flow that survives a busy month.', 'build4u' ),
-	'primary' => array( 'label' => __( 'Plan my content', 'build4u' ), 'url' => b4u_page_url( 'contact' ) ),
-) );
-
 get_footer();

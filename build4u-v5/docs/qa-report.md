@@ -1,7 +1,9 @@
-# QA report — v5.1.0
+# QA report — v5.2.0
 
 **Status: static verification complete; runtime + visual verification not yet run.**
 
+> **v5.2.0 note.** Every page now ships 10–12 full sections with inline copy, the theme installs its own pages and templates on activation, all raster artwork is gone (inline SVG and CSS only), and the mega menu is centred instead of right-aligned. Defects found and fixed in this pass are listed in §9.
+>
 > **v5.1.0 note.** This release is a design pass: IBM Plex Sans only, generated brand artwork, a rebuilt homepage, half-width mega menu, and the removal of the companion plugin and CRM wiring. It has **not** been rendered in a browser from this environment, so the pixel-perfect checks at 320/360/390/480/768/860/1024/1200/1440/1920 are still the reviewer's step. What could be verified statically is listed below.
 
 This environment has no PHP binary, no web server and no browser, so nothing in this report claims a Lighthouse score, an axe result, a rendered screenshot or a live keyboard test. Everything below is either an automated static check that was actually executed, or an explicit test still to be run on a real install. Read the columns literally.
@@ -10,7 +12,7 @@ This environment has no PHP binary, no web server and no browser, so nothing in 
 
 | Check | Tool | Scope | Result |
 |-------|------|-------|--------|
-| PHP syntax | php-parser 3.2.5 (node) | 49 theme files | **49/49 parsed, 0 errors** |
+| PHP syntax | php-parser 3.2.5 (node) | 50 theme files | **50/50 parsed, 0 errors** |
 | JavaScript syntax | `node --check` | 8 ES modules (incl. `pages/home.js`) | **8/8 OK** |
 | CSS brace balance | script | 17 stylesheets | **17/17 balanced** |
 | `theme.json` | `JSON.parse` | theme config | **valid, version 3** |
@@ -69,7 +71,14 @@ Script for the overflow sweep (run in the browser console on each template):
 12. v5.1.0 — `.contact-layout__form`, `.approval-flow__copy` and `.seo-stages-head` were used in templates but never styled; all three now have rules.
 13. v5.1.0 — hero and banner top padding added `--header-h` on top of a `position: sticky` header that already occupies flow, which would have pushed every banner 76px down; padding now budgets for the sticky bar only.
 14. v5.1.0 — plan-card rules lived in `home.css` but were also used by `/pricing/`; moved to `components.css`. Same for `.strip`, `.premium-split`, `.quote-block`, `.answer-list`, `.rail` and `.closing`.
-15. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
+15. **v5.2.0** — mega panel was anchored `right: 0`, so it flew to the right edge of the header. Now `left: 50%` with `translate(-50%, …)`, centred under the header at every width.
+16. **v5.2.0** — reveal animations hid `[data-reveal]` before JavaScript ran and the `.no-js` fallback class was never printed, so a blocked script left cards invisible. Rules are now `.js`-scoped.
+17. **v5.2.0** — `.page-hero__aside` carried a top margin and `--split` used `align-items: end`, which pushed the facts panel down and out of alignment with the copy; both corrected.
+18. **v5.2.0** — `about.php` / `pricing.php` emitted `.step-grid` straight into the page wrapper with no `.section` or `.container`, so the grid had no gutters.
+19. **v5.2.0** — split sections put the same `id` on the wrapper and the heading (duplicate IDs on 17 templates).
+20. **v5.2.0** — `.footer-hours` declared `display` twice and used `--c-muted-soft` on the navy footer (4.75:1 on ice, not on navy); now `-muted-dark`.
+21. **v5.2.0** — schema referenced `assets/img/og-cover.jpg` and `logo.png`, neither of which existed; `logo.png` is generated from the brand mark and the OG path corrected.
+22. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
 
 ## 4. Accessibility engineering already in the code (to be verified above)
 

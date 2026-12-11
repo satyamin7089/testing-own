@@ -1,7 +1,8 @@
 <?php
 /**
  * Template Name: Ecosystem
- * Template Post Type: page
+ *
+ * Ecosystem page.
  *
  * @package Build4U
  */
@@ -9,160 +10,274 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-
-$services = b4u_services();
-
-b4u_page_hero( array(
-	'eyebrow' => __( 'Ecosystem', 'build4u' ),
-	'title'   => __( 'One digital partner. Everything connected.', 'build4u' ),
-	'lead'    => __( 'This is a service ecosystem, not one software product. Five disciplines, run by one team, writing to one lead record — so you stop managing vendors and start following up on enquiries.', 'build4u' ),
-	'actions' => array(
-		array( 'label' => __( 'Book a walkthrough', 'build4u' ), 'url' => b4u_page_url( 'contact' ), 'variant' => 'primary', 'icon' => 'arrow-right' ),
-		array( 'label' => __( 'See the CRM model', 'build4u' ), 'url' => b4u_page_url( 'crm-integrations' ), 'variant' => 'secondary' ),
-	),
-	'meta'    => array(
-		__( 'Not a SaaS licence — a service relationship', 'build4u' ),
-		__( 'Every part works on its own too', 'build4u' ),
-		__( 'One report, one accountable contact', 'build4u' ),
-	),
-) );
 ?>
+
+<div class="page">
+<section class="page-hero" aria-labelledby="page-title">
+	<div class="container">
+		<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page">Ecosystem</span></nav>
+		<div class="page-hero__grid page-hero__grid--split">
+			<div class="page-hero__copy">
+				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>The ecosystem</p>
+				<h1 class="page-hero__title" id="page-title">Five services that behave like one system.</h1>
+				<p class="page-hero__lead">A website that feeds WhatsApp, WhatsApp that feeds the record, search that sends the right people to both, and reporting that sees the whole path. This page shows how the pieces connect — and what breaks when they do not.</p>
+				<div class="btn-row"><a class="btn btn--primary" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">See it on your business<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--secondary" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">See pricing</a></div>
+				<ul class="hero-meta"><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>One plan, one monthly report</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Add services without a rebuild</li><li><?php echo b4u_icon( 'check', 'icon--xs' ); ?>Every stage measured</li></ul>
+			</div>
+			<aside class="page-hero__aside"><div class="hero-facts"><div class="hero-fact"><span class="hero-fact__value">5</span><span class="hero-fact__label">Disciplines, one loop</span></div><div class="hero-fact"><span class="hero-fact__value">1</span><span class="hero-fact__label">Record per enquiry</span></div><div class="hero-fact"><span class="hero-fact__value">0</span><span class="hero-fact__label">Handovers between vendors</span></div></div></aside>
+		</div>
+	</div>
+</section>
+
+<section class="section section--tight" aria-label="Ecosystem standards">
+	<div class="container">
+		<div class="metrics"><div class="metric"><span class="metric__value">1</span><span class="metric__label">Enquiry path, end to end</span></div><div class="metric"><span class="metric__value">5</span><span class="metric__label">Services in one loop</span></div><div class="metric"><span class="metric__value">24h</span><span class="metric__label">Typical response target</span></div><div class="metric"><span class="metric__value">0</span><span class="metric__label">Vendor handovers</span></div></div>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="problem-title">
+	<div class="container">
+
+			<div class="split split--7-5" data-sticky-split>
+				<div class="split__col">
+				<div>
+					<p class="eyebrow">The problem</p>
+					<h2 class="section-head__title" id="problem-title">Where the loop breaks today.</h2>
+					<p class="section-head__lead">Four vendors, four reports, and a customer who falls between them. The site sends an email, the ad sends a click, WhatsApp gets a reply, and nobody can say what happened next.</p>
+					<ul class="check-list"><li>Attribution lost between the ad and the inbox</li><li>Follow-up owned by nobody in particular</li><li>Monthly reports that cannot be reconciled</li></ul>
+					<div class="btn-row"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">What it costs<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+				</div>
+				</div>
+				<div class="split__col">
+				<div class="panel-stack">
+					<h3 class="panel-stack__title">What one system looks like</h3>
+					<ul class="panel-list panel-list--check"><li><strong>Capture is consistent</strong><span>Site, WhatsApp, social and ads all write the same fields.</span></li><li><strong>Follow-up is owned</strong><span>One name, one next action, one due date.</span></li><li><strong>Measurement is shared</strong><span>Every report reads from the same record.</span></li></ul>
+					<p class="note">The order of adoption matters more than the size of the first invoice.</p>
+				</div>
+				</div>
+			</div>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="deliver-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">What you get</p>
+					<h2 class="section-head__title" id="deliver-title">The five stages of the loop.</h2>
+					<p class="section-head__lead">Each stage is a service in its own right. Together they remove the gaps between them.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'layout' ); ?></span>
+				<h3 class="card__title">Presence</h3>
+				<p class="card__body">Website4U gives the business a fast, credible place to land — and two ways to enquire.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'website4u' ) ); ?>">Website4U<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'message' ); ?></span>
+				<h3 class="card__title">Conversation</h3>
+				<p class="card__body">WhatsApp4U turns the channel people prefer into one the team can actually run.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'whatsapp4u' ) ); ?>">WhatsApp4U<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'search' ); ?></span>
+				<h3 class="card__title">Discovery</h3>
+				<p class="card__body">SEO4U and SMO4U put the business in front of people already looking, and keep it credible when they check.</p>
+				<div class="card__footer"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'seo4u' ) ); ?>">SEO4U<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
+			</article>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy pill-band-section" aria-labelledby="pills-title">
+	<span class="band-mesh" aria-hidden="true"></span>
+	<div class="container">
+			<div class="pill-band">
+				<div>
+					<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>In the build</p>
+					<h2 id="pills-title">What “connected” means at the data level.</h2>
+					<p>Not a slogan: the same fields, in the same order, from every entry point — and one place where the follow-up is recorded.</p>
+				</div>
+				<ul class="pill-row"><li>Source tag</li><li>Service interest</li><li>Budget band</li><li>Owner</li><li>Next action</li><li>Response time</li><li>Outcome</li><li>Reason lost</li><li>Monthly roll-up</li></ul>
+			</div>
+	</div>
+</section>
+
+<section class="section section--navy rail-band" aria-labelledby="process-title"><span class="band-mesh" aria-hidden="true"></span>
+			<div class="container">
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Process</p>
+					<h2 class="section-head__title" id="process-title">Adoption order that avoids waste.</h2>
+					<p class="section-head__lead">Doing all five at once is how programmes stall. This is the order that compounds.</p>
+				</div>
+				
+			</div>
+			<div class="rail"><div class="rail__step"><span class="rail__num" aria-hidden="true">01</span><h3>Stage 1 — Presence</h3><p>A site that loads, explains and captures. Nothing else works without it.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">02</span><h3>Stage 2 — Conversation</h3><p>WhatsApp set up and staffed, so enquiries get answered.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">03</span><h3>Stage 3 — Discovery</h3><p>Search and social feeding the two stages above.</p></div><div class="rail__step"><span class="rail__num" aria-hidden="true">04</span><h3>Stage 4 — Payback</h3><p>Paid media and email only once the capture and follow-up hold.</p></div>
+			</div>
+			</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="timeline-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Timeline</p>
+					<h2 class="section-head__title" id="timeline-title">A year of building the loop.</h2>
+					<p class="section-head__lead">Each quarter adds a stage and compounds the previous ones.</p>
+				</div>
+				
+			</div>
+			<ol class="timeline">
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Q1 — Foundation</h3>
+						<p>Site, WhatsApp, tracking and the first honest report.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Q2 — Discovery</h3>
+						<p>Search foundation and the first content cycle.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Q3 — Conversation at scale</h3>
+						<p>Social cadence, follow-up rules, response-time discipline.</p>
+					</div>
+				</li>
+				<li class="timeline__item">
+					<span class="timeline__marker" aria-hidden="true"></span>
+					<div>
+						<h3>Q4 — Payback</h3>
+						<p>Paid campaigns against measured cost per lead, plus email.</p>
+					</div>
+				</li>
+			</ol>
+	</div>
+</section>
+
+<section class="section" aria-labelledby="scope-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Scope</p>
+					<h2 class="section-head__title" id="scope-title">What connects to what.</h2>
+					<p class="section-head__lead">A map you can hold us to.</p>
+				</div>
+				
+			</div>
+			<div class="table-wrap">
+				<table class="table">
+					<thead><tr><th scope="col">Item</th><th scope="col">In the scope</th><th scope="col">Quoted separately</th></tr></thead>
+					<tbody><tr><td>Site → WhatsApp</td><td>Pre-filled context line</td><td>—</td></tr><tr><td>Site → record</td><td>Native form POST</td><td>—</td></tr><tr><td>WhatsApp → record</td><td>Logged conversation</td><td>Full API archive</td></tr><tr><td>Search → site</td><td>Landing pages per intent</td><td>—</td></tr><tr><td>Social → WhatsApp</td><td>Click-to-chat links</td><td>DM automation</td></tr></tbody>
+				</table>
+			</div>
+			<p class="section-note">If a connection cannot be made cleanly, we say so before the build rather than inventing a bridge.</p>
+	</div>
+</section>
+
+<section class="section section--ice" aria-labelledby="fit-title">
+	<div class="container">
+
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">Fit</p>
+					<h2 class="section-head__title" id="fit-title">Who this is for.</h2>
+					<p class="section-head__lead">Best for a business that has outgrown piecemeal vendors.</p>
+				</div>
+				
+			</div>
+			<div class="card-grid card-grid--3">
+			<article class="card card--lift" data-reveal>
+				<span class="card__icon"><?php echo b4u_icon( 'users' ); ?></span>
+				<h3 class="card__title">Multiple channels live</h3>
+				<p class="card__body">Site, social and WhatsApp all running, none of them talking.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="1">
+				<span class="card__icon"><?php echo b4u_icon( 'bolt' ); ?></span>
+				<h3 class="card__title">Growth with a plan</h3>
+				<p class="card__body">Ready to sequence the work instead of buying everything at once.</p>
+				
+			</article>
+			<article class="card card--lift" data-reveal data-reveal-delay="2">
+				<span class="card__icon"><?php echo b4u_icon( 'filter' ); ?></span>
+				<h3 class="card__title">Not for a single fix</h3>
+				<p class="card__body">One page or one campaign is a small engagement, not an ecosystem.</p>
+				
+			</article>
+			</div>
+	</div>
+</section>
 
 <section class="section">
 	<div class="container">
-		<div class="clarify" data-reveal>
-			<?php echo b4u_icon( 'info' ); ?>
-			<p><strong><?php esc_html_e( 'A clarification:', 'build4u' ); ?></strong> <?php esc_html_e( 'you do not log into a Build4U platform. There is no dashboard licence to renew. What connects here is the work and the data — your website, your messaging, your search presence, your campaigns and your CRM — under one accountable team.', 'build4u' ); ?></p>
-		</div>
+<div class="container--narrow">
+<blockquote class="quote-block">
+	<?php echo b4u_icon( 'quote', 'icon--lg' ); ?>
+	<p>The value was not any one service. It was that the enquiry stopped disappearing between them.</p>
+	<footer><strong>Owner</strong><span>Hospitality group, Kanpur — 2024</span></footer>
+</blockquote></div>
 	</div>
 </section>
 
-<section class="section section--flush" aria-labelledby="node-map-title">
+<section class="section section--ice" aria-labelledby="faq-title">
 	<div class="container">
-		<h2 id="node-map-title" class="visually-hidden"><?php esc_html_e( 'Interactive ecosystem map', 'build4u' ); ?></h2>
-		<div class="ecosystem" data-ecosystem>
-			<div class="ecosystem__map" role="tablist" aria-label="<?php esc_attr_e( 'Ecosystem services', 'build4u' ); ?>" aria-orientation="horizontal">
-				<div class="ecosystem__core" aria-hidden="true">
-					<span class="ecosystem__core-pulse"></span>
-					<?php echo b4u_icon( 'database' ); ?>
-					<strong><?php esc_html_e( 'One lead record', 'build4u' ); ?></strong>
-					<small><?php esc_html_e( 'CRM', 'build4u' ); ?></small>
+
+			<div class="faq-block">
+				<div class="faq-block__head">
+					<p class="eyebrow">Questions</p>
+					<h2 class="faq-block__title" id="faq-title">Ecosystem questions.</h2>
+					<p class="section-head__lead">How the pieces fit, and what order to buy them in.</p>
 				</div>
-
-				<?php $index = 0; foreach ( $services as $key => $service ) : ?>
-					<button type="button"
-						class="ecosystem__node ecosystem__node--<?php echo esc_attr( $key ); ?><?php echo 0 === $index ? ' is-active' : ''; ?>"
-						id="node-<?php echo esc_attr( $key ); ?>"
-						role="tab"
-						aria-selected="<?php echo 0 === $index ? 'true' : 'false'; ?>"
-						aria-controls="node-panel-<?php echo esc_attr( $key ); ?>"
-						tabindex="<?php echo 0 === $index ? '0' : '-1'; ?>"
-						data-node="<?php echo esc_attr( $key ); ?>">
-						<span class="ecosystem__node-icon"><?php echo b4u_icon( $service['icon'] ); ?></span>
-						<span class="ecosystem__node-name"><?php echo esc_html( $service['name'] ); ?></span>
-						<span class="ecosystem__node-meta"><?php echo esc_html( $service['discipline'] ); ?></span>
-					</button>
-					<?php $index++; ?>
-				<?php endforeach; ?>
-
-				<svg class="ecosystem__lines" viewBox="0 0 900 520" aria-hidden="true" preserveAspectRatio="none">
-					<path d="M450 260 L150 120" />
-					<path d="M450 260 L150 400" />
-					<path d="M450 260 L750 120" />
-					<path d="M450 260 L750 400" />
-					<path d="M450 260 L450 40" />
-				</svg>
-			</div>
-
-			<div class="ecosystem__panel">
-				<?php $index = 0; foreach ( $services as $key => $service ) : ?>
-					<div class="ecosystem__detail<?php echo 0 === $index ? ' is-active' : ''; ?>"
-						id="node-panel-<?php echo esc_attr( $key ); ?>"
-						role="tabpanel"
-						aria-labelledby="node-<?php echo esc_attr( $key ); ?>"
-						data-node-panel="<?php echo esc_attr( $key ); ?>"
-						<?php echo 0 === $index ? '' : 'hidden'; ?>>
-						<p class="ecosystem__detail-label"><?php echo esc_html( $service['discipline'] ); ?></p>
-						<h3><?php echo esc_html( $service['name'] ); ?></h3>
-						<p><?php echo esc_html( $service['preview'] ); ?></p>
-						<ul class="ecosystem__caps">
-							<?php foreach ( $service['capabilities'] as $capability ) : ?>
-								<li><?php echo b4u_icon( 'check', 'icon--xs' ); ?><?php echo esc_html( $capability ); ?></li>
-							<?php endforeach; ?>
-						</ul>
-						<div class="ecosystem__detail-foot">
-							<a class="text-link" href="<?php echo esc_url( b4u_service_url( $key ) ); ?>"><?php echo esc_html( sprintf( /* translators: %s: service name. */ __( 'Explore %s', 'build4u' ), $service['name'] ) ); ?><?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a>
-						</div>
-					</div>
-					<?php $index++; ?>
-				<?php endforeach; ?>
-			</div>
-		</div>
-	</div>
-</section>
-
-<section class="section section--ice" id="automation" aria-labelledby="automation-title">
-	<div class="container">
-		<div class="split split--5-7" data-sticky-split>
-			<div class="split__col">
-				<?php
-				b4u_section_head(
-					__( 'Automation', 'build4u' ),
-					__( 'Automate the repetitive. Keep the judgement human.', 'build4u' ),
-					__( 'Our own queue and scheduler handle the boring parts: publishing, reminders, routing and sequences. Decisions about what to say, who to prioritise and how to price stay with people.', 'build4u' ),
-					'h2',
-					'left',
-					'automation-title'
-				);
-				?>
-				<p class="muted"><?php esc_html_e( 'Automation is not a growth hack. It is what keeps follow-up consistent on the week everyone is busy.', 'build4u' ); ?></p>
-			</div>
-			<div class="split__col">
-				<div class="auto-grid">
-					<div class="auto-card"><span><?php echo b4u_icon( 'calendar' ); ?></span><strong><?php esc_html_e( 'Publishing queue', 'build4u' ); ?></strong><p><?php esc_html_e( 'Approved posts and pages go out on schedule.', 'build4u' ); ?></p></div>
-					<div class="auto-card"><span><?php echo b4u_icon( 'message' ); ?></span><strong><?php esc_html_e( 'WhatsApp templates', 'build4u' ); ?></strong><p><?php esc_html_e( 'Acknowledgements, reminders and status updates.', 'build4u' ); ?></p></div>
-					<div class="auto-card"><span><?php echo b4u_icon( 'mail' ); ?></span><strong><?php esc_html_e( 'Email sequences', 'build4u' ); ?></strong><p><?php esc_html_e( 'Nurture stops when a human replies.', 'build4u' ); ?></p></div>
-					<div class="auto-card"><span><?php echo b4u_icon( 'users' ); ?></span><strong><?php esc_html_e( 'Lead routing', 'build4u' ); ?></strong><p><?php esc_html_e( 'By service, location or availability.', 'build4u' ); ?></p></div>
-					<div class="auto-card"><span><?php echo b4u_icon( 'clock' ); ?></span><strong><?php esc_html_e( 'Reminders', 'build4u' ); ?></strong><p><?php esc_html_e( 'Tasks appear before a lead goes cold.', 'build4u' ); ?></p></div>
-					<div class="auto-card"><span><?php echo b4u_icon( 'refresh' ); ?></span><strong><?php esc_html_e( 'Retry queue', 'build4u' ); ?></strong><p><?php esc_html_e( 'Delivery survives an outage.', 'build4u' ); ?></p></div>
+				<div class="faq-list">
+				<details class="faq-item">
+					<summary>Do we have to start with the website?</summary>
+					<div class="faq-item__body"><p>Usually yes. Without a fast, credible place to land, search and paid traffic is wasted spend.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Can we add services later?</summary>
+					<div class="faq-item__body"><p>That is the design. Each quarter adds a stage without a rebuild.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>Who owns the data?</summary>
+					<div class="faq-item__body"><p>You do — database, analytics, ad accounts and WhatsApp number.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>How is this reported?</summary>
+					<div class="faq-item__body"><p>One monthly document covering all live stages, with the enquiry path as the spine.</p></div>
+				</details>
+				<details class="faq-item">
+					<summary>What if one stage underperforms?</summary>
+					<div class="faq-item__body"><p>We stop and fix it before scaling the next. Compounding only works when each stage holds.</p></div>
+				</details>
 				</div>
 			</div>
-		</div>
 	</div>
 </section>
 
-<section class="section" aria-labelledby="versus-title">
+<section class="closing" aria-labelledby="closing-title">
+	<div class="closing__media" aria-hidden="true"><span class="band-mesh" aria-hidden="true"></span></div>
 	<div class="container">
-		<div class="section-head">
-			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php esc_html_e( 'Why not five specialists', 'build4u' ); ?></p>
-			<h2 id="versus-title"><?php esc_html_e( 'The hidden cost is coordination.', 'build4u' ); ?></h2>
-		</div>
-		<div class="table-wrap">
-			<table class="table">
-				<thead>
-					<tr>
-						<th scope="col"><?php esc_html_e( 'Situation', 'build4u' ); ?></th>
-						<th scope="col"><?php esc_html_e( 'Five vendors', 'build4u' ); ?></th>
-						<th scope="col"><?php esc_html_e( 'Build4U ecosystem', 'build4u' ); ?></th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr><td><?php esc_html_e( 'A form stops sending leads', 'build4u' ); ?></td><td><?php esc_html_e( 'Four people say it is not their part', 'build4u' ); ?></td><td><?php esc_html_e( 'One team fixes it and reports back', 'build4u' ); ?></td></tr>
-					<tr><td><?php esc_html_e( 'WhatsApp enquiries are missed', 'build4u' ); ?></td><td><?php esc_html_e( 'Nobody owns the handset', 'build4u' ); ?></td><td><?php esc_html_e( 'Shared inbox with assignment and reminders', 'build4u' ); ?></td></tr>
-					<tr><td><?php esc_html_e( 'SEO and site work conflict', 'build4u' ); ?></td><td><?php esc_html_e( 'Two agencies blame each other', 'build4u' ); ?></td><td><?php esc_html_e( 'One roadmap, one set of priorities', 'build4u' ); ?></td></tr>
-					<tr><td><?php esc_html_e( 'Reporting', 'build4u' ); ?></td><td><?php esc_html_e( 'Four dashboards, no joined-up number', 'build4u' ); ?></td><td><?php esc_html_e( 'Enquiries attributed across every channel', 'build4u' ); ?></td></tr>
-					<tr><td><?php esc_html_e( 'Cost of switching', 'build4u' ); ?></td><td><?php esc_html_e( 'Rebuild the stack every time', 'build4u' ); ?></td><td><?php esc_html_e( 'Add or pause a discipline without rebuilding', 'build4u' ); ?></td></tr>
-				</tbody>
-			</table>
-		</div>
+		<h2 id="closing-title">See the loop on your own numbers.</h2>
+		<p>Twenty minutes, your current setup, and a drawing of where the enquiries leak.</p>
+		<div class="closing__actions"><a class="btn btn--light" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">See it on your business<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--outline-light" href="https://wa.me/917007607191?text=Hello%2C%20I%27d%20like%20to%20discuss%20digital%20services%20for%20my%20business." target="_blank" rel="noopener noreferrer"><?php echo b4u_icon( 'message', 'icon--xs' ); ?>WhatsApp us</a></div>
+		<p class="closing__contact">support@build4u.in · +91 700 760 7191 · Kanpur, UP</p>
 	</div>
 </section>
+
+</div>
 
 <?php
-b4u_cta_band( array(
-	'title' => __( 'See how it would fit your business.', 'build4u' ),
-	'lead'  => __( 'A 20-minute walkthrough of the ecosystem, mapped to what you already run — including what to keep and what to retire.', 'build4u' ),
-	'primary' => array( 'label' => __( 'Book a walkthrough', 'build4u' ), 'url' => b4u_page_url( 'contact' ) ),
-) );
-
 get_footer();

@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BUILD4U_VERSION', '5.1.0' );
+define( 'BUILD4U_VERSION', '5.2.0' );
 define( 'BUILD4U_DIR', get_template_directory() );
 define( 'BUILD4U_URI', get_template_directory_uri() );
 
@@ -21,6 +21,7 @@ require_once BUILD4U_DIR . '/inc/nav.php';
 require_once BUILD4U_DIR . '/inc/seo.php';
 require_once BUILD4U_DIR . '/inc/schema.php';
 require_once BUILD4U_DIR . '/inc/template-hooks.php';
+require_once BUILD4U_DIR . '/inc/installer.php';
 
 /**
  * Body classes that describe the current surface.

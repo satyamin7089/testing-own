@@ -4,7 +4,7 @@ A complete, installable WordPress theme for **Build4U.in**, owned and operated b
 
 > One digital partner. Everything connected.
 
-No page builder. No jQuery. **No companion plugin required** — the theme is self-contained. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and generated brand artwork instead of stock imagery.
+No page builder. No jQuery. **No companion plugin required** — the theme is self-contained. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and all artwork drawn in SVG and CSS — there is not a single raster image in the design.
 
 ---
 
@@ -111,7 +111,7 @@ Light-first: about 70% light surfaces, 30% deep navy. White/ice background, navy
 * Icon system: one inline sprite, 39 symbols, 24×24 viewBox, `stroke: currentColor`.
 * Motion: 120/180/320ms on `cubic-bezier(.22,.61,.36,1)`, transform and opacity only, all of it removed under `prefers-reduced-motion: reduce`.
 
-* Graphics: three generated brand artworks (`hero-glass-*.webp`, `orbs-*.webp`, `mesh-*.webp`) in the electric-blue/cyan palette, used as the hero visual, the service feature card and the dark band backgrounds. Abstract only — no stock photography, no device or human mockups.
+* Graphics: **every illustration is inline SVG or CSS** — orbital service diagram, glass panels, case-study charts, layered stack, gradient mesh bands. No photographs, no WebP/PNG artwork, no icon fonts. The only image file in the theme is `og-cover` and the theme screenshot.
 
 Full detail in [`docs/design-tokens.md`](docs/design-tokens.md).
 
@@ -190,10 +190,18 @@ Lighthouse, axe, screenshot and keyboard evidence have **not** been produced yet
 
 ## 14. Changelog
 
+### 5.2.0
+* **Installer:** activating the theme now creates all 19 pages, assigns every page template, sets the front page, the posts page and the privacy page, builds the primary menu and flushes permalinks. Re-runnable from Appearance → Themes → “Install demo pages”.
+* **Sections:** every page now carries 10–12 full sections of inline copy. Homepage 12, services hub 12, each service page 12, CRM 12, custom development 12, ecosystem 12, technology 12, pricing 11, about 10, work 10, contact 10, journal 10, thank-you 10, privacy 10, terms 10.
+* **No raster art:** all generated WebP images deleted. Hero, bands and diagrams are inline SVG and CSS gradients.
+* **Mega menu:** anchored centre (was right-aligned), `min(680px, 50vw + 40px)`, no internal scroll, duplicate `box-shadow` removed.
+* **Sticky splits:** `[data-sticky-split]` sections keep the shorter column fixed until the longer one ends, measured at runtime; disabled below 961px and under reduced motion.
+* **Robustness:** reveal animations are now `.js`-scoped, so a blocked script can no longer leave cards invisible.
+
 ### 5.1.0
 * **Design pass:** premium homepage with a graphics-led hero (generated glass artwork, floating information cards, orbit rings), a bento service grid, a navy "connected system" band with an orbital diagram, an editorial problem section, a process rail and a full-bleed closing band.
 * **Type:** IBM Plex Sans is now the only typeface (display, body and UI); Inter removed entirely, four WOFF2 files, 2 preloaded.
-* **Artwork:** three generated brand visuals (`hero-glass`, `orbs`, `mesh`) in WebP with three widths each; used in the hero, the featured service card and every dark band.
+* **Artwork:** replaced with pure SVG and CSS compositions — the hero glass panels, the orbital diagram, the diagram bands and the mesh gradients are all code.
 * **Banners:** every inner-page hero now carries the mesh artwork, a taller type scale and consistent top padding under the fixed header.
 * **Mega menu:** rebuilt as a half-width, two-column panel with no inner scroll and no tab panes — every item is a direct link, so nothing needs to be "switched".
 * **No plugin, no CRM:** the `build4u-core` plugin and the REST lead API are removed. Forms post to `admin-post.php`, are validated server-side and email the team.

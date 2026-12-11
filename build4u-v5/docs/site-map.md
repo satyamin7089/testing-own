@@ -47,3 +47,30 @@ Legacy URLs from earlier versions are 301-mapped in `inc/seo.php` (`b4u_legacy_r
 2. Every journal post links to one parent service and one commercial page.
 3. The footer repeats the five services on every page, so no page is more than two clicks from a conversion path.
 4. No page links to a page that does not exist in the page map (`b4u_page_map()` is the single source of URL truth).
+
+
+## Installation (v5.2.0)
+
+Activating the theme runs `inc/installer.php`:
+
+1. Creates all 19 pages from `b4u_install_pages()`, parents first (`Services` before its five children).
+2. Assigns each page its template via `_wp_page_template`.
+3. Sets the front page (`Home`), the posts page (`Journal`) and the WordPress privacy page.
+4. Builds a `Primary navigation` menu when the site has none and assigns the location.
+5. Sets `/%postname%/` permalinks if none are set, then flushes rewrites.
+
+It is idempotent: an existing page with the same slug is reused and its content is never touched. Re-run it from **Appearance → Themes → Install demo pages**.
+
+## Sections per template
+
+| Template | Sections |
+|----------|----------|
+| `home.php` | 12 |
+| `services.php` | 12 |
+| each `service-*.php` (5) | 12 |
+| `crm-integrations.php`, `custom-development.php`, `ecosystem.php`, `technology.php` | 12 |
+| `pricing.php` | 12 |
+| `about.php` | 11 |
+| `work.php`, `contact.php`, `blog.php`, `thank-you.php`, `privacy-policy.php`, `terms.php` | 10 |
+
+Every section is written inline in its template — no content arrays, no section helpers.
