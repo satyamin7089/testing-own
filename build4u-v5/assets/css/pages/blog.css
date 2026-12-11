@@ -1,0 +1,71 @@
+/* Build4U — blog index extras */
+.newsletter {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: clamp(24px, 4vw, 48px);
+	align-items: center;
+	padding: clamp(24px, 3.5vw, 48px);
+	border-radius: var(--radius-xl);
+	background: #fff;
+	box-shadow: var(--shadow-raised), inset 0 1px 0 #fff;
+}
+
+.newsletter h2 {
+	font-size: var(--fs-h2);
+	margin-bottom: var(--s-2);
+}
+
+.newsletter p {
+	margin: 0;
+	color: var(--c-muted);
+	font-size: 0.9375rem;
+	max-width: 56ch;
+}
+
+.newsletter__form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--s-2);
+}
+
+.newsletter__form input {
+	flex: 1 1 200px;
+	min-height: 48px;
+	padding: 0.7rem 1rem;
+	font-family: var(--font-body);
+	font-size: 0.9375rem;
+	color: var(--c-ink);
+	background: var(--c-ice-50);
+	border: 0;
+	border-radius: var(--radius-pill);
+	box-shadow: inset 0 0 0 1px rgba(11, 18, 32, 0.1);
+}
+
+.newsletter__form input:focus {
+	outline: none;
+	box-shadow: inset 0 0 0 2px var(--c-blue-600);
+}
+
+.post-card__placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	color: var(--c-blue-500);
+	background: linear-gradient(150deg, #eef5ff, #dbe7fe);
+}
+
+.post-card__link {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	color: inherit;
+	text-decoration: none;
+}
+
+@media (max-width: 860px) {
+	.newsletter {
+		grid-template-columns: 1fr;
+	}
+}

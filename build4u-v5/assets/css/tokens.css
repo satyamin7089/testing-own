@@ -1,0 +1,178 @@
+/* ==========================================================================
+   Build4U — design tokens
+   One source of truth for colour, type, spacing, radius, elevation, motion.
+   Every value below is used by the rest of the system. Nothing arbitrary.
+   ========================================================================== */
+
+@font-face {
+	font-family: "Inter";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("../fonts/inter-latin-400-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "Inter";
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/inter-latin-500-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "Inter";
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url("../fonts/inter-latin-600-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "Inter";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("../fonts/inter-latin-700-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "IBM Plex Sans";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "IBM Plex Sans";
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "IBM Plex Sans";
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+	/* Palette — light-first, electric blue, deep navy for contrast bands */
+	--c-white: #ffffff;
+	--c-ice-50: #f5f9ff;
+	--c-ice-100: #eaf2fe;
+	--c-ice-200: #dbe7fb;
+	--c-ice-300: #c8daf7;
+	--c-navy-950: #070d18;
+	--c-navy-900: #0b1220;
+	--c-navy-800: #0f1b2d;
+	--c-navy-700: #16243a;
+	--c-navy-600: #1e304b;
+	--c-blue-700: #1d4ed8;
+	--c-blue-600: #2563eb;
+	--c-blue-500: #3b82f6;
+	--c-blue-400: #60a5fa;
+	--c-blue-100: #dbe7fe;
+	--c-blue-50: #eef4ff;
+	--c-cyan-600: #0891b2;
+	--c-cyan-500: #06b6d4;
+	--c-cyan-300: #67e8f9;
+	--c-ink: #0b1220;
+	--c-text: #26374a;
+	--c-muted: #52657c;
+	--c-muted-soft: #5e7186;
+	--c-success: #047857;
+	--c-danger: #b42318;
+	--c-line: rgba(11, 18, 32, 0.08);
+	--c-line-strong: rgba(11, 18, 32, 0.14);
+	--c-on-dark: #eaf1fb;
+	--c-on-dark-soft: #a8b8cd;
+
+	/* Gradients */
+	--g-ice: radial-gradient(120% 120% at 12% 0%, #ffffff 0%, #f7fbff 38%, #eaf2fe 72%, #dde9fb 100%);
+	--g-navy: linear-gradient(158deg, #0b1220 0%, #0f1b2d 48%, #16243a 100%);
+	--g-electric: linear-gradient(135deg, #2563eb 0%, #3b82f6 48%, #06b6d4 100%);
+	--g-panel: linear-gradient(162deg, rgba(255, 255, 255, 0.96) 0%, rgba(245, 249, 255, 0.9) 100%);
+	--g-hairline: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.22), transparent);
+
+	/* Type */
+	--font-display: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--font-body: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-mono: ui-monospace, "SFMono-Regular", "Roboto Mono", Menlo, monospace;
+
+	--fs-eyebrow: 0.75rem;
+	--fs-small: 0.875rem;
+	--fs-body: 1.0625rem;
+	--fs-body-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+	--fs-lead: clamp(1.0625rem, 0.98rem + 0.45vw, 1.3125rem);
+	--fs-h4: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+	--fs-h3: clamp(1.25rem, 1.13rem + 0.5vw, 1.5rem);
+	--fs-h2: clamp(1.625rem, 1.28rem + 1.5vw, 2.5rem);
+	--fs-h1: clamp(2.125rem, 1.5rem + 2.6vw, 3.75rem);
+	--fs-display: clamp(2.25rem, 1.45rem + 3.4vw, 4.25rem);
+
+	--lh-tight: 1.08;
+	--lh-heading: 1.14;
+	--lh-body: 1.68;
+	--tracking-tight: -0.03em;
+	--tracking-heading: -0.022em;
+
+	/* Spacing scale — 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 / 128 */
+	--s-1: 4px;
+	--s-2: 8px;
+	--s-3: 12px;
+	--s-4: 16px;
+	--s-5: 24px;
+	--s-6: 32px;
+	--s-7: 48px;
+	--s-8: 64px;
+	--s-9: 96px;
+	--s-10: 128px;
+	--section-y: clamp(56px, 7vw, 128px);
+	--section-y-tight: clamp(40px, 4.5vw, 80px);
+
+	/* Layout */
+	--container: 1240px;
+	--gutter: 24px;
+	--radius-sm: 12px;
+	--radius-md: 16px;
+	--radius-lg: 24px;
+	--radius-xl: 32px;
+	--radius-pill: 999px;
+	--header-h: 76px;
+
+	/* Elevation — three shadows plus one glow, no more */
+	--shadow-soft: 0 1px 2px rgba(11, 18, 32, 0.04), 0 10px 30px -16px rgba(11, 18, 32, 0.16);
+	--shadow-raised: 0 2px 6px rgba(11, 18, 32, 0.05), 0 22px 48px -22px rgba(11, 18, 32, 0.22);
+	--shadow-floating: 0 10px 28px -10px rgba(11, 18, 32, 0.12), 0 48px 96px -40px rgba(11, 18, 32, 0.32);
+	--shadow-glow: 0 0 0 1px rgba(37, 99, 235, 0.08), 0 24px 64px -24px rgba(37, 99, 235, 0.35);
+	--shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+
+	/* Motion */
+	--ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+	--ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+	--dur-fast: 180ms;
+	--dur-base: 280ms;
+	--dur-slow: 520ms;
+
+	/* Focus */
+	--focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.45);
+}
+
+@media (max-width: 860px) {
+	:root {
+		--gutter: 20px;
+		--header-h: 68px;
+	}
+}
+
+@media (max-width: 480px) {
+	:root {
+		--gutter: 16px;
+	}
+}
