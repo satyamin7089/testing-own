@@ -1,0 +1,4659 @@
+# Copyright (C) 2026 ASRSBot Technology
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Build4U 5.0.0\n"
+"Report-Msgid-Bugs-To: https://build4u.in/contact/\n"
+"Last-Translator: ASRSBot Technology <support@build4u.in>\n"
+"Language-Team: \n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: tools/make-pot.py (first-party extractor)\n"
+"X-Domain: build4u\n"
+
+#: 404.php:17
+#: inc/helpers.php:468
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:18
+msgid "That page has moved, or never existed."
+msgstr ""
+
+#: 404.php:19
+msgid "Nothing is broken on your side. Here are the routes people usually want — or search the site."
+msgstr ""
+
+#: 404.php:24
+msgid "All services"
+msgstr ""
+
+#: 404.php:25
+#: footer.php:33
+#: header.php:95
+#: inc/nav.php:24
+#: templates/crm-integrations.php:14
+msgid "CRM & Integrations"
+msgstr ""
+
+#: 404.php:26
+#: footer.php:45
+#: header.php:100
+#: templates/pricing.php:16
+msgid "Pricing"
+msgstr ""
+
+#: 404.php:27
+#: footer.php:46
+#: header.php:102
+#: inc/helpers.php:458
+#: inc/helpers.php:470
+msgid "Blog"
+msgstr ""
+
+#: 404.php:28
+#: footer.php:47
+#: inc/nav.php:29
+#: templates/contact.php:16
+#: templates/privacy-policy.php:44
+msgid "Contact"
+msgstr ""
+
+#: 404.php:33
+msgid "Back to home"
+msgstr ""
+
+#: 404.php:34
+#: header.php:111
+#: templates/contact.php:40
+#: templates/service-whatsapp4u.php:168
+msgid "WhatsApp us"
+msgstr ""
+
+#: comments.php:37
+msgid "Add a response"
+msgstr ""
+
+#: comments.php:38
+msgid "Post response"
+msgstr ""
+
+#: comments.php:39
+msgid "Your email address is never published. Required fields are marked."
+msgstr ""
+
+#: footer.php:16
+msgid "Site footer"
+msgstr ""
+
+#: footer.php:20
+#: header.php:39
+#: header.php:84
+msgid "Build4U — home"
+msgstr ""
+
+#: footer.php:23
+msgid "One digital partner. Everything connected. Website, WhatsApp, SEO, social and email — wired into one lead record, run by one accountable team."
+msgstr ""
+
+#: footer.php:24
+msgid "Get a free digital presence review"
+msgstr ""
+
+#: footer.php:28
+#: header.php:89
+#: inc/nav.php:23
+#: inc/nav.php:107
+#: templates/services.php:16
+msgid "Services"
+msgstr ""
+
+#: footer.php:34
+#: header.php:96
+msgid "Custom Development"
+msgstr ""
+
+#: footer.php:39
+msgid "Company"
+msgstr ""
+
+#: footer.php:41
+msgid "About Build4U"
+msgstr ""
+
+#: footer.php:42
+#: header.php:97
+#: inc/nav.php:25
+#: templates/ecosystem.php:16
+msgid "Ecosystem"
+msgstr ""
+
+#: footer.php:43
+#: header.php:98
+#: inc/nav.php:26
+#: templates/technology.php:14
+msgid "Technology"
+msgstr ""
+
+#: footer.php:44
+msgid "Case studies"
+msgstr ""
+
+#: footer.php:52
+#: header.php:70
+#: page.php:20
+#: templates/about.php:20
+#: templates/blog.php:53
+msgid "Talk to us"
+msgstr ""
+
+#: footer.php:56
+#: footer.php:81
+#: header.php:32
+#: templates/home.php:54
+#: templates/home.php:111
+#: templates/home.php:144
+msgid "WhatsApp"
+msgstr ""
+
+#: footer.php:62
+#: templates/about.php:54
+msgid "Mon–Sat, 10:00–19:00 IST"
+msgstr ""
+
+#: footer.php:70
+#: templates/privacy-policy.php:21
+msgid "Privacy Policy"
+msgstr ""
+
+#: footer.php:72
+msgid "Terms"
+msgstr ""
+
+#: footer.php:74
+msgid "Build4U.in is owned and operated by ASRSBot Technology."
+msgstr ""
+
+#: footer.php:79
+msgid "Quick contact"
+msgstr ""
+
+#: footer.php:80
+msgid "Call"
+msgstr ""
+
+#: footer.php:82
+#: templates/pricing.php:20
+msgid "Get a quote"
+msgstr ""
+
+#: header.php:19
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:25
+#: templates/ecosystem.php:17
+msgid "One digital partner. Everything connected."
+msgstr ""
+
+#: header.php:27
+msgid "Kanpur, India — working with businesses across India."
+msgstr ""
+
+#: header.php:43
+msgid "Primary"
+msgstr ""
+
+#: header.php:72
+#: header.php:110
+msgid "Get a Consultation"
+msgstr ""
+
+#: header.php:73
+msgid "Open menu"
+msgstr ""
+
+#: header.php:82
+msgid "Site menu"
+msgstr ""
+
+#: header.php:85
+msgid "Close menu"
+msgstr ""
+
+#: header.php:87
+msgid "Mobile"
+msgstr ""
+
+#: header.php:88
+#: inc/helpers.php:455
+#: inc/nav.php:22
+msgid "Home"
+msgstr ""
+
+#: header.php:99
+#: inc/nav.php:27
+#: templates/work.php:14
+msgid "Work"
+msgstr ""
+
+#: header.php:101
+#: inc/nav.php:28
+#: templates/about.php:16
+msgid "About"
+msgstr ""
+
+#: inc/assets.php:98
+msgid "Sending…"
+msgstr ""
+
+#: inc/assets.php:99
+msgid "Thank you — your message is in. We reply within one business day."
+msgstr ""
+
+#: inc/assets.php:100
+msgid "Saved. We could not reach our CRM just now, so your enquiry is queued and will be delivered automatically."
+msgstr ""
+
+#: inc/assets.php:101
+msgid "Something went wrong. Please try again, or WhatsApp us on +91 700 760 7191."
+msgstr ""
+
+#: inc/assets.php:102
+msgid "Please complete this field."
+msgstr ""
+
+#: inc/assets.php:103
+msgid "Enter a valid email address."
+msgstr ""
+
+#: inc/assets.php:104
+msgid "Enter a phone number we can reach you on."
+msgstr ""
+
+#: inc/assets.php:105
+msgid "Please accept the privacy terms so we can contact you."
+msgstr ""
+
+#: inc/assets.php:106
+#: templates/home.php:69
+#: templates/home.php:69
+msgid "Pause live updates"
+msgstr ""
+
+#: inc/assets.php:107
+#: templates/home.php:69
+msgid "Resume live updates"
+msgstr ""
+
+#: inc/helpers.php:466
+msgid "Search results"
+msgstr ""
+
+#: inc/helpers.php:487
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/helpers.php:745
+msgid "Send enquiry"
+msgstr ""
+
+#: inc/helpers.php:806
+msgid "Sample figures for demonstration — not client results."
+msgstr ""
+
+#: inc/nav.php:146
+#: inc/nav.php:210
+#: templates/ecosystem.php:94
+#: templates/home.php:296
+#: templates/services.php:63
+msgid "Explore %s"
+msgstr ""
+
+#: inc/nav.php:148
+msgid "Popular: WhatsApp Business API setup"
+msgstr ""
+
+#: inc/nav.php:158
+msgid "Solutions"
+msgstr ""
+
+#: inc/nav.php:166
+msgid "Resources"
+msgstr ""
+
+#: inc/nav.php:176
+msgid "Not sure where to start?"
+msgstr ""
+
+#: inc/nav.php:176
+msgid "Get a free digital presence review — we will tell you what we would fix first."
+msgstr ""
+
+#: inc/nav.php:178
+msgid "Book the review"
+msgstr ""
+
+#: inc/nav.php:179
+msgid "WhatsApp quick question"
+msgstr ""
+
+#: inc/seo.php:137
+msgid "Search results for “%s” | Build4U"
+msgstr ""
+
+#: inc/seo.php:138
+msgid "Search the Build4U site for services, notes and guidance on websites, WhatsApp, SEO and CRM."
+msgstr ""
+
+#: inc/seo.php:142
+msgid "Page not found | Build4U"
+msgstr ""
+
+#: inc/seo.php:143
+msgid "That page has moved or never existed. Here are the routes people usually want."
+msgstr ""
+
+#: inc/seo.php:148
+msgid " — page %d"
+msgstr ""
+
+#: inc/setup.php:35
+msgid "Primary navigation"
+msgstr ""
+
+#: inc/setup.php:36
+msgid "Footer — services"
+msgstr ""
+
+#: inc/setup.php:37
+msgid "Footer — company"
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Footer — legal"
+msgstr ""
+
+#: inc/setup.php:60
+msgid "Blog sidebar"
+msgstr ""
+
+#: inc/setup.php:62
+msgid "Shown beside blog posts and the blog index."
+msgstr ""
+
+#: inc/setup.php:100
+msgid "Build4U sections"
+msgstr ""
+
+#: inc/setup.php:101
+msgid "Build4U page starters"
+msgstr ""
+
+#: inc/template-hooks.php:58
+msgid "Please tell us your name."
+msgstr ""
+
+#: inc/template-hooks.php:61
+msgid "Please provide a valid email address."
+msgstr ""
+
+#: inc/template-hooks.php:64
+msgid "Please provide a phone number we can reach you on."
+msgstr ""
+
+#: inc/template-hooks.php:67
+msgid "Please accept the privacy terms so we can reply."
+msgstr ""
+
+#: inc/template-hooks.php:189
+msgid "Build4U:"
+msgstr ""
+
+#: inc/template-hooks.php:190
+msgid "Install and activate the Build4U Core plugin to enable the CRM lead API, queue and retry, custom post types and demo content. Forms still work without it via email fallback."
+msgstr ""
+
+#: inc/template-hooks.php:214
+msgid "Your enquiry is with us."
+msgstr ""
+
+#: inc/template-hooks.php:215
+msgid "Your enquiry is saved and will be delivered automatically."
+msgstr ""
+
+#: inc/template-hooks.php:216
+msgid "Some details were missing or invalid. Please try again."
+msgstr ""
+
+#: inc/template-hooks.php:217
+msgid "That is a lot of submissions in one hour. Please WhatsApp us instead."
+msgstr ""
+
+#: inc/template-hooks.php:218
+msgid "We could not process that submission. Please try again or WhatsApp us."
+msgstr ""
+
+#: index.php:12
+msgid "Notes on speed, search and follow-up"
+msgstr ""
+
+#: index.php:13
+msgid "Practical writing for business owners: why sites get slow, what plugin counts really cost, how SEO timelines work and how to stop leads slipping away."
+msgstr ""
+
+#: index.php:16
+msgid "Build4U journal"
+msgstr ""
+
+#: index.php:36
+msgid "Previous"
+msgstr ""
+
+#: index.php:37
+msgid "Next"
+msgstr ""
+
+#: index.php:43
+msgid "Nothing published here yet."
+msgstr ""
+
+#: index.php:44
+msgid "The journal is being written. In the meantime, the service pages explain how we work in detail."
+msgstr ""
+
+#: index.php:45
+#: single.php:56
+#: templates/blog.php:52
+msgid "Explore services"
+msgstr ""
+
+#: page.php:16
+msgid "Build4U"
+msgstr ""
+
+#: search.php:13
+#: searchform.php:13
+#: templates/home.php:143
+msgid "Search"
+msgstr ""
+
+#: search.php:15
+msgid "Results for “%s”"
+msgstr ""
+
+#: search.php:39
+msgid "No matches."
+msgstr ""
+
+#: search.php:40
+msgid "Try a shorter phrase — “website”, “WhatsApp”, “SEO”, “CRM” or “pricing”."
+msgstr ""
+
+#: search.php:43
+msgid "Browse services"
+msgstr ""
+
+#: search.php:44
+msgid "Contact us"
+msgstr ""
+
+#: searchform.php:11
+msgid "Search this site"
+msgstr ""
+
+#: searchform.php:12
+msgid "Search services, notes, answers…"
+msgstr ""
+
+#: single.php:22
+#: template-parts/card-post.php:22
+msgid "%d min read"
+msgstr ""
+
+#: single.php:41
+msgid "Post pages"
+msgstr ""
+
+#: single.php:49
+msgid "Related service"
+msgstr ""
+
+#: single.php:50
+msgid "Want this done for your business?"
+msgstr ""
+
+#: single.php:51
+msgid "Tell us what is happening now. We will say plainly whether we can help, and what we would fix first."
+msgstr ""
+
+#: single.php:55
+msgid "Get a free review"
+msgstr ""
+
+#: single.php:72
+msgid "Keep reading"
+msgstr ""
+
+#: template-parts/card-post.php:26
+msgid "Read the note"
+msgstr ""
+
+#: templates/about.php:17
+msgid "A small team in Kanpur, building the systems we wished our clients already had."
+msgstr ""
+
+#: templates/about.php:18
+msgid "Build4U.in is owned and operated by ASRSBot Technology. We work with SMEs, manufacturers, exporters, professional firms and local businesses across India — usually replacing a stack that grew one emergency at a time."
+msgstr ""
+
+#: templates/about.php:21
+msgid "See how we work"
+msgstr ""
+
+#: templates/about.php:24
+#: templates/contact.php:94
+msgid "Kanpur, Uttar Pradesh"
+msgstr ""
+
+#: templates/about.php:25
+msgid "One named contact per project"
+msgstr ""
+
+#: templates/about.php:26
+msgid "No invented team photos or client logos"
+msgstr ""
+
+#: templates/about.php:37
+msgid "Why we exist"
+msgstr ""
+
+#: templates/about.php:38
+msgid "We got tired of watching good businesses pay for bad plumbing."
+msgstr ""
+
+#: templates/about.php:39
+msgid "A manufacturer with a slow catalogue. A CA firm with no visible expertise. A trader paying for WooCommerce to sell twelve products. None of these were marketing failures — they were engineering and follow-up failures."
+msgstr ""
+
+#: templates/about.php:46
+msgid "So we built a different shape of agency. One team covers the website, the messaging, the search work and the campaigns, and all of it writes to the same lead record. That means fewer meetings about who owns what, and more time on the work that produces enquiries."
+msgstr ""
+
+#: templates/about.php:47
+msgid "We are deliberately small. The people who scope your project are the people who build it, which is why we can commit to a fixed set of deliverables and a named contact instead of an account manager relay."
+msgstr ""
+
+#: templates/about.php:52
+msgid "Legal entity"
+msgstr ""
+
+#: templates/about.php:52
+msgid "ASRSBot Technology"
+msgstr ""
+
+#: templates/about.php:52
+msgid "Owner and operator of Build4U.in"
+msgstr ""
+
+#: templates/about.php:53
+msgid "Base"
+msgstr ""
+
+#: templates/about.php:53
+msgid "Working remotely with clients across India"
+msgstr ""
+
+#: templates/about.php:54
+msgid "Hours"
+msgstr ""
+
+#: templates/about.php:54
+msgid "WhatsApp is usually the fastest route"
+msgstr ""
+
+#: templates/about.php:55
+msgid "Direct"
+msgstr ""
+
+#: templates/about.php:65
+msgid "How we decide"
+msgstr ""
+
+#: templates/about.php:66
+msgid "Five principles we actually apply."
+msgstr ""
+
+#: templates/about.php:69
+msgid "Diagnose before prescribing"
+msgstr ""
+
+#: templates/about.php:69
+msgid "We audit before quoting. Sometimes the answer is a fix, not a rebuild — and we will say so."
+msgstr ""
+
+#: templates/about.php:70
+msgid "Plain language, including the bad news"
+msgstr ""
+
+#: templates/about.php:70
+msgid "If a budget cannot achieve the goal, or a timeline is unrealistic, you hear it before you sign."
+msgstr ""
+
+#: templates/about.php:71
+msgid "Build only what earns its place"
+msgstr ""
+
+#: templates/about.php:71
+msgid "Every feature has a performance and maintenance cost. We would rather ship three things that work."
+msgstr ""
+
+#: templates/about.php:72
+msgid "No borrowed proof"
+msgstr ""
+
+#: templates/about.php:72
+msgid "No invented testimonials, logos, award badges or “#1” claims. Evidence or silence."
+msgstr ""
+
+#: templates/about.php:73
+msgid "You keep the keys"
+msgstr ""
+
+#: templates/about.php:73
+msgid "Domains, hosting, code, content and CRM data stay in your name. Leaving should be easy, which is why it rarely happens."
+msgstr ""
+
+#: templates/about.php:84
+msgid "Who we work with"
+msgstr ""
+
+#: templates/about.php:85
+msgid "Businesses where a missed enquiry actually costs money."
+msgstr ""
+
+#: templates/about.php:86
+msgid "We are not the right fit for everyone. We are a good fit when enquiries matter and someone is accountable for following them up."
+msgstr ""
+
+#: templates/about.php:92
+msgid "Check the fit with us"
+msgstr ""
+
+#: templates/about.php:96
+msgid "Manufacturers and exporters"
+msgstr ""
+
+#: templates/about.php:97
+msgid "CA, legal and consulting firms"
+msgstr ""
+
+#: templates/about.php:98
+msgid "Traders and e-commerce"
+msgstr ""
+
+#: templates/about.php:99
+msgid "Local service businesses"
+msgstr ""
+
+#: templates/about.php:100
+msgid "Real estate and education"
+msgstr ""
+
+#: templates/about.php:101
+msgid "Healthcare and clinics"
+msgstr ""
+
+#: templates/about.php:110
+msgid "About us, briefly"
+msgstr ""
+
+#: templates/about.php:116
+msgid "A conversation, not a pitch deck."
+msgstr ""
+
+#: templates/about.php:117
+msgid "Tell us what is happening. If we are not the right partner, we will say so and point you somewhere better."
+msgstr ""
+
+#: templates/about.php:118
+msgid "Talk to Build4U"
+msgstr ""
+
+#: templates/blog.php:14
+msgid "Journal"
+msgstr ""
+
+#: templates/blog.php:15
+msgid "Notes on speed, search and follow-up."
+msgstr ""
+
+#: templates/blog.php:16
+msgid "Practical writing for business owners: why sites get slow, what plugin counts really cost, how SEO timelines work, and how to stop leads slipping away. No filler, no daily posting quota."
+msgstr ""
+
+#: templates/blog.php:48
+msgid "The first notes are being written."
+msgstr ""
+
+#: templates/blog.php:49
+msgid "The journal covers WordPress performance, plugin risk, honest SEO timelines and CRM practice. In the meantime, the service pages explain how we work in detail."
+msgstr ""
+
+#: templates/blog.php:65
+msgid "One useful note a month."
+msgstr ""
+
+#: templates/blog.php:66
+msgid "No newsletter theatre. One idea you can apply, and a clear way to unsubscribe. Consent is recorded, and the list is never sold or shared."
+msgstr ""
+
+#: templates/blog.php:69
+msgid "Email address"
+msgstr ""
+
+#: templates/blog.php:71
+msgid "Request to join"
+msgstr ""
+
+#: templates/contact.php:17
+msgid "Tell us what is happening. We will tell you what we would fix first."
+msgstr ""
+
+#: templates/contact.php:18
+msgid "Every enquiry reaches a person, with the page and campaign attached so you do not have to repeat yourself. Replies within one business day, Monday to Saturday."
+msgstr ""
+
+#: templates/contact.php:29
+msgid "Send an enquiry"
+msgstr ""
+
+#: templates/contact.php:30
+msgid "Fields marked * are required. Prefer WhatsApp? Use the button below — it opens with a message ready."
+msgstr ""
+
+#: templates/contact.php:35
+msgid "Direct routes"
+msgstr ""
+
+#: templates/contact.php:39
+msgid "Need an answer today?"
+msgstr ""
+
+#: templates/contact.php:46
+msgid "Typical response time"
+msgstr ""
+
+#: templates/contact.php:46
+msgid "Within one business day. WhatsApp usually within the hour during working hours."
+msgstr ""
+
+#: templates/contact.php:59
+msgid "Free, no email wall"
+msgstr ""
+
+#: templates/contact.php:60
+msgid "The 12-point digital presence checklist."
+msgstr ""
+
+#: templates/contact.php:61
+msgid "Run through this before you spend anything on marketing. It is the same list we use in a first review — no form required, no “download to unlock”."
+msgstr ""
+
+#: templates/contact.php:67
+msgid "If two or more fail, the problem is probably technical rather than promotional."
+msgstr ""
+
+#: templates/contact.php:71
+msgid "Does the first screen say what you sell, in the customer’s words?"
+msgstr ""
+
+#: templates/contact.php:72
+msgid "Does it load in under three seconds on a mid-range Android on 4G?"
+msgstr ""
+
+#: templates/contact.php:73
+msgid "Is there one obvious next step above the fold?"
+msgstr ""
+
+#: templates/contact.php:74
+msgid "Can a visitor reach you on WhatsApp in one tap?"
+msgstr ""
+
+#: templates/contact.php:75
+msgid "Does every form actually deliver — and do you know when it fails?"
+msgstr ""
+
+#: templates/contact.php:76
+msgid "Do you know which page produced last month’s enquiries?"
+msgstr ""
+
+#: templates/contact.php:77
+msgid "Is the same enquiry answered twice by two people?"
+msgstr ""
+
+#: templates/contact.php:78
+msgid "Are your name, address and phone identical everywhere online?"
+msgstr ""
+
+#: templates/contact.php:79
+msgid "Does each page have one H1 and a clear heading order?"
+msgstr ""
+
+#: templates/contact.php:80
+msgid "Do you rank for anything other than your own business name?"
+msgstr ""
+
+#: templates/contact.php:81
+msgid "If a plugin update broke the site, who would notice?"
+msgstr ""
+
+#: templates/contact.php:82
+msgid "Can you export your content and move hosts without a rebuild?"
+msgstr ""
+
+#: templates/contact.php:93
+msgid "Office"
+msgstr ""
+
+#: templates/contact.php:96
+msgid "Local clients are welcome to visit — please call or WhatsApp first so someone is available."
+msgstr ""
+
+#: templates/contact.php:99
+msgid "Mon–Sat"
+msgstr ""
+
+#: templates/contact.php:100
+msgid "Call or WhatsApp"
+msgstr ""
+
+#: templates/contact.php:101
+msgid "Replies within one business day"
+msgstr ""
+
+#: templates/crm-integrations.php:15
+#: templates/home.php:386
+msgid "Your website stays your website. The CRM works quietly behind it."
+msgstr ""
+
+#: templates/crm-integrations.php:16
+msgid "Every enquiry from your website — form, WhatsApp, call, chat — lands in one place, attributed and ready to follow up. Your design stays yours; the plumbing is invisible."
+msgstr ""
+
+#: templates/crm-integrations.php:18
+#: templates/crm-integrations.php:209
+msgid "Map my lead flow"
+msgstr ""
+
+#: templates/crm-integrations.php:19
+msgid "See the field map"
+msgstr ""
+
+#: templates/crm-integrations.php:22
+msgid "REST endpoint with token authentication"
+msgstr ""
+
+#: templates/crm-integrations.php:23
+msgid "Queue and exponential-backoff retry"
+msgstr ""
+
+#: templates/crm-integrations.php:24
+msgid "No CRM iframe, no vendor badge, no redirect"
+msgstr ""
+
+#: templates/crm-integrations.php:33
+msgid "What it is"
+msgstr ""
+
+#: templates/crm-integrations.php:35
+msgid "Native, theme-styled forms that post to a REST lead API"
+msgstr ""
+
+#: templates/crm-integrations.php:36
+msgid "WhatsApp, call and download clicks tracked as lead events"
+msgstr ""
+
+#: templates/crm-integrations.php:37
+msgid "Each lead carries page, referrer, campaign, device and consent"
+msgstr ""
+
+#: templates/crm-integrations.php:38
+msgid "Automatic assignment, reminders and follow-up inside the CRM"
+msgstr ""
+
+#: templates/crm-integrations.php:39
+msgid "An admin screen showing connection status and failed payloads"
+msgstr ""
+
+#: templates/crm-integrations.php:43
+msgid "What it is not"
+msgstr ""
+
+#: templates/crm-integrations.php:45
+msgid "A CRM login portal for your customers"
+msgstr ""
+
+#: templates/crm-integrations.php:46
+msgid "A third-party CRM form embedded in your page"
+msgstr ""
+
+#: templates/crm-integrations.php:47
+msgid "A redirect to a vendor-hosted form"
+msgstr ""
+
+#: templates/crm-integrations.php:48
+msgid "An iframe with someone else’s typography and colours"
+msgstr ""
+
+#: templates/crm-integrations.php:49
+msgid "A “powered by” badge anywhere on your site"
+msgstr ""
+
+#: templates/crm-integrations.php:59
+msgid "The lead flow"
+msgstr ""
+
+#: templates/crm-integrations.php:60
+msgid "From a click to a follow-up task."
+msgstr ""
+
+#: templates/crm-integrations.php:61
+msgid "Five steps, all invisible to the visitor except the first one. The whole path is designed so a CRM outage cannot lose an enquiry."
+msgstr ""
+
+#: templates/crm-integrations.php:64
+msgid "Lead flow diagram"
+msgstr ""
+
+#: templates/crm-integrations.php:68
+msgid "Visitor acts"
+msgstr ""
+
+#: templates/crm-integrations.php:69
+msgid "Submits the form, taps WhatsApp, taps call, or downloads a checklist."
+msgstr ""
+
+#: templates/crm-integrations.php:70
+msgid "your design"
+msgstr ""
+
+#: templates/crm-integrations.php:75
+msgid "Checked in the page"
+msgstr ""
+
+#: templates/crm-integrations.php:76
+msgid "Nonce, honeypot field, time trap and per-IP rate limit run before anything is sent."
+msgstr ""
+
+#: templates/crm-integrations.php:77
+msgid "client + server"
+msgstr ""
+
+#: templates/crm-integrations.php:82
+msgid "Posts to the lead API"
+msgstr ""
+
+#: templates/crm-integrations.php:83
+msgid "JSON over REST with a token. No cookies, no third-party script, no cross-site form."
+msgstr ""
+
+#: templates/crm-integrations.php:84
+msgid "POST /wp-json/b4u/v1/lead"
+msgstr ""
+
+#: templates/crm-integrations.php:89
+msgid "Lands in the CRM"
+msgstr ""
+
+#: templates/crm-integrations.php:90
+msgid "Source page, campaign, UTM, device, message and consent state attach to the record."
+msgstr ""
+
+#: templates/crm-integrations.php:91
+msgid "attributed"
+msgstr ""
+
+#: templates/crm-integrations.php:96
+msgid "Follow-up runs"
+msgstr ""
+
+#: templates/crm-integrations.php:97
+msgid "Assignment, first response task, WhatsApp or email sequence, reminders and reporting."
+msgstr ""
+
+#: templates/crm-integrations.php:98
+msgid "owned"
+msgstr ""
+
+#: templates/crm-integrations.php:110
+msgid "Field map"
+msgstr ""
+
+#: templates/crm-integrations.php:111
+msgid "What travels with every enquiry."
+msgstr ""
+
+#: templates/crm-integrations.php:112
+msgid "Enough context for sales to open a conversation properly — and nothing beyond what the privacy policy covers."
+msgstr ""
+
+#: templates/crm-integrations.php:118
+msgid "The mapping is editable in the plugin admin screen, so your CRM’s fieldnames do not force a website redesign."
+msgstr ""
+
+#: templates/crm-integrations.php:119
+msgid "Talk about your CRM"
+msgstr ""
+
+#: templates/crm-integrations.php:126
+msgid "Field"
+msgstr ""
+
+#: templates/crm-integrations.php:127
+msgid "Source"
+msgstr ""
+
+#: templates/crm-integrations.php:128
+msgid "Used for"
+msgstr ""
+
+#: templates/crm-integrations.php:132
+#: templates/crm-integrations.php:133
+#: templates/crm-integrations.php:134
+#: templates/crm-integrations.php:135
+#: templates/crm-integrations.php:136
+msgid "Form field"
+msgstr ""
+
+#: templates/crm-integrations.php:132
+msgid "Contact identity and salutation"
+msgstr ""
+
+#: templates/crm-integrations.php:133
+msgid "Account matching for B2B"
+msgstr ""
+
+#: templates/crm-integrations.php:134
+msgid "Primary contact and follow-up"
+msgstr ""
+
+#: templates/crm-integrations.php:135
+msgid "Call and WhatsApp routing"
+msgstr ""
+
+#: templates/crm-integrations.php:136
+msgid "Pre-call research"
+msgstr ""
+
+#: templates/crm-integrations.php:137
+msgid "Select / page context"
+msgstr ""
+
+#: templates/crm-integrations.php:137
+msgid "Assignment and sequencing"
+msgstr ""
+
+#: templates/crm-integrations.php:138
+msgid "Message field"
+msgstr ""
+
+#: templates/crm-integrations.php:138
+#: templates/service-whatsapp4u.php:145
+msgid "Qualification"
+msgstr ""
+
+#: templates/crm-integrations.php:139
+msgid "Radio group"
+msgstr ""
+
+#: templates/crm-integrations.php:139
+msgid "First-response channel"
+msgstr ""
+
+#: templates/crm-integrations.php:140
+#: templates/crm-integrations.php:141
+msgid "Automatic"
+msgstr ""
+
+#: templates/crm-integrations.php:140
+msgid "Attribution: which page earns leads"
+msgstr ""
+
+#: templates/crm-integrations.php:141
+msgid "Channel reporting"
+msgstr ""
+
+#: templates/crm-integrations.php:142
+msgid "URL parameters"
+msgstr ""
+
+#: templates/crm-integrations.php:142
+msgid "Campaign and creative performance"
+msgstr ""
+
+#: templates/crm-integrations.php:143
+msgid "URL parameter"
+msgstr ""
+
+#: templates/crm-integrations.php:143
+msgid "Paid search reconciliation"
+msgstr ""
+
+#: templates/crm-integrations.php:144
+msgid "Automatic (UTC)"
+msgstr ""
+
+#: templates/crm-integrations.php:144
+msgid "Response-time measurement"
+msgstr ""
+
+#: templates/crm-integrations.php:145
+msgid "Checkbox + timestamp"
+msgstr ""
+
+#: templates/crm-integrations.php:145
+msgid "Proof of consent for contact"
+msgstr ""
+
+#: templates/crm-integrations.php:158
+msgid "Resilience"
+msgstr ""
+
+#: templates/crm-integrations.php:159
+msgid "A CRM outage should cost you nothing."
+msgstr ""
+
+#: templates/crm-integrations.php:160
+msgid "If the CRM is unreachable, the lead is written to a local queue with exponential-backoff retry. The visitor still sees a normal confirmation, and the enquiry replays automatically when the connection returns."
+msgstr ""
+
+#: templates/crm-integrations.php:161
+msgid "The admin screen shows connection status, the last successful sync, failed payloads and a manual replay button. A simulated outage in testing must lose zero leads."
+msgstr ""
+
+#: templates/crm-integrations.php:165
+msgid "Attempt 1"
+msgstr ""
+
+#: templates/crm-integrations.php:165
+msgid "failed"
+msgstr ""
+
+#: templates/crm-integrations.php:166
+msgid "Retry in 30s"
+msgstr ""
+
+#: templates/crm-integrations.php:166
+#: templates/crm-integrations.php:167
+#: templates/crm-integrations.php:168
+#: templates/home.php:193
+#: templates/service-smo4u.php:58
+msgid "queued"
+msgstr ""
+
+#: templates/crm-integrations.php:167
+msgid "Retry in 2m"
+msgstr ""
+
+#: templates/crm-integrations.php:168
+msgid "Retry in 8m"
+msgstr ""
+
+#: templates/crm-integrations.php:169
+msgid "Delivered"
+msgstr ""
+
+#: templates/crm-integrations.php:169
+#: templates/home.php:191
+#: templates/home.php:192
+msgid "sent"
+msgstr ""
+
+#: templates/crm-integrations.php:171
+msgid "Illustrative retry schedule. Intervals increase until the payload is accepted."
+msgstr ""
+
+#: templates/crm-integrations.php:182
+#: templates/privacy-policy.php:43
+#: templates/technology.php:124
+msgid "Security"
+msgstr ""
+
+#: templates/crm-integrations.php:183
+msgid "Nonce-verified requests, sanitised input, escaped output, per-IP rate limiting and prepared database queries throughout."
+msgstr ""
+
+#: templates/crm-integrations.php:187
+msgid "Admin visibility"
+msgstr ""
+
+#: templates/crm-integrations.php:188
+msgid "Connection state, last sync, failed payloads, manual replay and a field-mapping editor — inside your WordPress dashboard."
+msgstr ""
+
+#: templates/crm-integrations.php:192
+msgid "Any CRM with an API"
+msgstr ""
+
+#: templates/crm-integrations.php:193
+msgid "We integrate with the CRM you already run when it exposes an API — or set up a dedicated pipeline if it does not."
+msgstr ""
+
+#: templates/crm-integrations.php:201
+msgid "CRM integration questions"
+msgstr ""
+
+#: templates/crm-integrations.php:207
+msgid "Where do your enquiries live right now?"
+msgstr ""
+
+#: templates/crm-integrations.php:208
+msgid "Inbox, WhatsApp and a spreadsheet is a common answer. We will show what a single attributed record would change — and what it takes to connect yours."
+msgstr ""
+
+#: templates/custom-development.php:14
+msgid "Custom development"
+msgstr ""
+
+#: templates/custom-development.php:15
+msgid "No page builder. No plugin bloat. No WooCommerce for one payment button."
+msgstr ""
+
+#: templates/custom-development.php:16
+msgid "We build our own plugins, purpose-built and minimal, so pages stay fast and the attack surface stays small. This page is the engineering argument — including when a big plugin is genuinely the right answer."
+msgstr ""
+
+#: templates/custom-development.php:18
+msgid "Discuss a custom build"
+msgstr ""
+
+#: templates/custom-development.php:19
+#: templates/home.php:345
+msgid "Payments without WooCommerce"
+msgstr ""
+
+#: templates/custom-development.php:22
+msgid "First-party modules, audited code"
+msgstr ""
+
+#: templates/custom-development.php:23
+msgid "Standard WordPress — no ecosystem lock-in"
+msgstr ""
+
+#: templates/custom-development.php:24
+msgid "Performance budget written into scope"
+msgstr ""
+
+#: templates/custom-development.php:32
+msgid "Ten things we hear weekly"
+msgstr ""
+
+#: templates/custom-development.php:33
+msgid "In the customer’s own words."
+msgstr ""
+
+#: templates/custom-development.php:34
+msgid "These are recurring patterns from Indian SME sites, not quotations from named clients. If three or more sound familiar, the stack is the problem — not your hosting."
+msgstr ""
+
+#: templates/custom-development.php:51
+msgid "Two ways to run a site"
+msgstr ""
+
+#: templates/custom-development.php:52
+msgid "Typical setup vs Build4U setup."
+msgstr ""
+
+#: templates/custom-development.php:57
+msgid "Typical setup"
+msgstr ""
+
+#: templates/custom-development.php:59
+msgid "17 plugins"
+msgstr ""
+
+#: templates/custom-development.php:59
+msgid "3 features actually used"
+msgstr ""
+
+#: templates/custom-development.php:60
+msgid "Page builder licence"
+msgstr ""
+
+#: templates/custom-development.php:60
+msgid "Renewed forever"
+msgstr ""
+
+#: templates/custom-development.php:61
+msgid "WooCommerce for one payment"
+msgstr ""
+
+#: templates/custom-development.php:61
+msgid "A cart engine you never use"
+msgstr ""
+
+#: templates/custom-development.php:62
+msgid "Third-party CRM form"
+msgstr ""
+
+#: templates/custom-development.php:62
+msgid "Brand breaks at conversion"
+msgstr ""
+
+#: templates/custom-development.php:63
+msgid "Unwatched updates"
+msgstr ""
+
+#: templates/custom-development.php:63
+msgid "Forms fail silently"
+msgstr ""
+
+#: templates/custom-development.php:64
+msgid "Leads in three inboxes"
+msgstr ""
+
+#: templates/custom-development.php:64
+msgid "Follow-up by memory"
+msgstr ""
+
+#: templates/custom-development.php:69
+msgid "Build4U setup"
+msgstr ""
+
+#: templates/custom-development.php:71
+#: templates/home.php:369
+msgid "One lean module"
+msgstr ""
+
+#: templates/custom-development.php:71
+msgid "Only the features in scope"
+msgstr ""
+
+#: templates/custom-development.php:72
+msgid "Custom theme"
+msgstr ""
+
+#: templates/custom-development.php:72
+msgid "No builder, no licence"
+msgstr ""
+
+#: templates/custom-development.php:73
+#: templates/custom-development.php:164
+msgid "Direct gateway integration"
+msgstr ""
+
+#: templates/custom-development.php:73
+msgid "Razorpay, PayU, Stripe, Cashfree"
+msgstr ""
+
+#: templates/custom-development.php:74
+msgid "Site-styled lead forms"
+msgstr ""
+
+#: templates/custom-development.php:74
+msgid "Post to the CRM API invisibly"
+msgstr ""
+
+#: templates/custom-development.php:75
+msgid "Maintained stack + monitoring"
+msgstr ""
+
+#: templates/custom-development.php:75
+msgid "Delivery failures surface fast"
+msgstr ""
+
+#: templates/custom-development.php:76
+msgid "One attributed record"
+msgstr ""
+
+#: templates/custom-development.php:76
+msgid "Follow-up is a queue, not a memory"
+msgstr ""
+
+#: templates/custom-development.php:86
+msgid "The trade-offs, itemised"
+msgstr ""
+
+#: templates/custom-development.php:87
+msgid "Problem → cost → solution → benefit."
+msgstr ""
+
+#: templates/custom-development.php:88
+msgid "No claims about specific clients. These are the predictable consequences of each stack decision."
+msgstr ""
+
+#: templates/custom-development.php:95
+#: templates/service-seo4u.php:132
+msgid "Problem"
+msgstr ""
+
+#: templates/custom-development.php:96
+msgid "What it costs the business"
+msgstr ""
+
+#: templates/custom-development.php:97
+msgid "Build4U solution"
+msgstr ""
+
+#: templates/custom-development.php:98
+msgid "Business benefit"
+msgstr ""
+
+#: templates/custom-development.php:120
+msgid "Interactive demo"
+msgstr ""
+
+#: templates/custom-development.php:121
+msgid "What loads on your page?"
+msgstr ""
+
+#: templates/custom-development.php:122
+msgid "Tick the features your business actually uses. Watch the page-weight meter fall as a monolith is replaced by right-sized modules."
+msgstr ""
+
+#: templates/custom-development.php:123
+msgid "Illustrative model, not a measurement of your site."
+msgstr ""
+
+#: templates/custom-development.php:128
+msgid "Features you actually need"
+msgstr ""
+
+#: templates/custom-development.php:129
+msgid "Lead forms → CRM"
+msgstr ""
+
+#: templates/custom-development.php:129
+msgid "was a form plugin + CRM script"
+msgstr ""
+
+#: templates/custom-development.php:130
+msgid "WhatsApp click-to-chat"
+msgstr ""
+
+#: templates/custom-development.php:130
+msgid "was a chat widget"
+msgstr ""
+
+#: templates/custom-development.php:131
+msgid "Payment button"
+msgstr ""
+
+#: templates/custom-development.php:131
+msgid "was WooCommerce"
+msgstr ""
+
+#: templates/custom-development.php:132
+msgid "Content sliders"
+msgstr ""
+
+#: templates/custom-development.php:132
+msgid "was a slider plugin"
+msgstr ""
+
+#: templates/custom-development.php:133
+msgid "Popup campaigns"
+msgstr ""
+
+#: templates/custom-development.php:133
+msgid "was a popup plugin"
+msgstr ""
+
+#: templates/custom-development.php:136
+msgid "Illustrative page weight meter"
+msgstr ""
+
+#: templates/custom-development.php:138
+msgid "Page weight"
+msgstr ""
+
+#: templates/custom-development.php:142
+msgid "features selected · modules load only on pages that need them"
+msgstr ""
+
+#: templates/custom-development.php:155
+#: templates/technology.php:115
+msgid "Payments"
+msgstr ""
+
+#: templates/custom-development.php:156
+msgid "One payment button should not require an e-commerce engine."
+msgstr ""
+
+#: templates/custom-development.php:157
+msgid "WooCommerce is excellent when you need catalogues, variants, shipping rules, tax and order management. It is heavy when you need to take a deposit or sell one product."
+msgstr ""
+
+#: templates/custom-development.php:164
+msgid "Razorpay, PayU, Stripe or Cashfree wired into our own checkout module."
+msgstr ""
+
+#: templates/custom-development.php:165
+msgid "Server-side verification"
+msgstr ""
+
+#: templates/custom-development.php:165
+msgid "Signatures validated on the server; the browser is never trusted with payment state."
+msgstr ""
+
+#: templates/custom-development.php:166
+msgid "Nothing sensitive stored"
+msgstr ""
+
+#: templates/custom-development.php:166
+msgid "No card numbers touch your server. The gateway hosts the payment fields."
+msgstr ""
+
+#: templates/custom-development.php:167
+msgid "Honest boundary"
+msgstr ""
+
+#: templates/custom-development.php:167
+msgid "If you need inventory, coupons, shipping zones and partial refunds, we will recommend WooCommerce instead."
+msgstr ""
+
+#: templates/custom-development.php:173
+msgid "Checkout weight"
+msgstr ""
+
+#: templates/custom-development.php:174
+#: templates/service-marketing4u.php:55
+#: templates/service-whatsapp4u.php:55
+msgid "Illustrative"
+msgstr ""
+
+#: templates/custom-development.php:176
+msgid "Cart engine"
+msgstr ""
+
+#: templates/custom-development.php:176
+#: templates/custom-development.php:177
+msgid "not loaded"
+msgstr ""
+
+#: templates/custom-development.php:177
+msgid "Product, coupon and tax modules"
+msgstr ""
+
+#: templates/custom-development.php:178
+msgid "Checkout module"
+msgstr ""
+
+#: templates/custom-development.php:178
+msgid "~12 KB"
+msgstr ""
+
+#: templates/custom-development.php:179
+msgid "Gateway script"
+msgstr ""
+
+#: templates/custom-development.php:179
+msgid "loaded on checkout only"
+msgstr ""
+
+#: templates/custom-development.php:182
+msgid "Gateway fees are billed by the gateway, disclosed separately in the proposal."
+msgstr ""
+
+#: templates/custom-development.php:193
+msgid "Principles"
+msgstr ""
+
+#: templates/custom-development.php:194
+msgid "The rules we build by."
+msgstr ""
+
+#: templates/custom-development.php:199
+msgid "Security by design"
+msgstr ""
+
+#: templates/custom-development.php:200
+msgid "Escaped output, sanitised input, nonces, capability checks, rate limits and prepared queries. No abandoned third-party code in the critical path."
+msgstr ""
+
+#: templates/custom-development.php:204
+msgid "Performance as scope"
+msgstr ""
+
+#: templates/custom-development.php:205
+msgid "Budgets for JS, CSS, LCP and CLS are agreed before build. A feature that breaks the budget gets discussed, not quietly shipped."
+msgstr ""
+
+#: templates/custom-development.php:209
+msgid "Yours to keep"
+msgstr ""
+
+#: templates/custom-development.php:210
+msgid "Standard WordPress, your hosting, your code and content. Nothing forces you to stay for a licence renewal."
+msgstr ""
+
+#: templates/custom-development.php:218
+msgid "Want a second opinion on your stack?"
+msgstr ""
+
+#: templates/custom-development.php:219
+msgid "Send the plugin list and the URL. We will tell you what is costing you speed, what is a real risk, and what is fine as it is."
+msgstr ""
+
+#: templates/custom-development.php:220
+msgid "Request a stack review"
+msgstr ""
+
+#: templates/ecosystem.php:18
+msgid "This is a service ecosystem, not one software product. Five disciplines, run by one team, writing to one lead record — so you stop managing vendors and start following up on enquiries."
+msgstr ""
+
+#: templates/ecosystem.php:20
+#: templates/ecosystem.php:165
+msgid "Book a walkthrough"
+msgstr ""
+
+#: templates/ecosystem.php:21
+msgid "See the CRM model"
+msgstr ""
+
+#: templates/ecosystem.php:24
+msgid "Not a SaaS licence — a service relationship"
+msgstr ""
+
+#: templates/ecosystem.php:25
+msgid "Every part works on its own too"
+msgstr ""
+
+#: templates/ecosystem.php:26
+msgid "One report, one accountable contact"
+msgstr ""
+
+#: templates/ecosystem.php:35
+msgid "A clarification:"
+msgstr ""
+
+#: templates/ecosystem.php:35
+msgid "you do not log into a Build4U platform. There is no dashboard licence to renew. What connects here is the work and the data — your website, your messaging, your search presence, your campaigns and your CRM — under one accountable team."
+msgstr ""
+
+#: templates/ecosystem.php:42
+msgid "Interactive ecosystem map"
+msgstr ""
+
+#: templates/ecosystem.php:44
+msgid "Ecosystem services"
+msgstr ""
+
+#: templates/ecosystem.php:48
+#: templates/services.php:88
+msgid "One lead record"
+msgstr ""
+
+#: templates/ecosystem.php:49
+msgid "CRM"
+msgstr ""
+
+#: templates/ecosystem.php:110
+msgid "Automation"
+msgstr ""
+
+#: templates/ecosystem.php:111
+msgid "Automate the repetitive. Keep the judgement human."
+msgstr ""
+
+#: templates/ecosystem.php:112
+msgid "Our own queue and scheduler handle the boring parts: publishing, reminders, routing and sequences. Decisions about what to say, who to prioritise and how to price stay with people."
+msgstr ""
+
+#: templates/ecosystem.php:118
+msgid "Automation is not a growth hack. It is what keeps follow-up consistent on the week everyone is busy."
+msgstr ""
+
+#: templates/ecosystem.php:122
+msgid "Publishing queue"
+msgstr ""
+
+#: templates/ecosystem.php:122
+msgid "Approved posts and pages go out on schedule."
+msgstr ""
+
+#: templates/ecosystem.php:123
+msgid "WhatsApp templates"
+msgstr ""
+
+#: templates/ecosystem.php:123
+msgid "Acknowledgements, reminders and status updates."
+msgstr ""
+
+#: templates/ecosystem.php:124
+msgid "Email sequences"
+msgstr ""
+
+#: templates/ecosystem.php:124
+msgid "Nurture stops when a human replies."
+msgstr ""
+
+#: templates/ecosystem.php:125
+msgid "Lead routing"
+msgstr ""
+
+#: templates/ecosystem.php:125
+msgid "By service, location or availability."
+msgstr ""
+
+#: templates/ecosystem.php:126
+msgid "Reminders"
+msgstr ""
+
+#: templates/ecosystem.php:126
+msgid "Tasks appear before a lead goes cold."
+msgstr ""
+
+#: templates/ecosystem.php:127
+msgid "Retry queue"
+msgstr ""
+
+#: templates/ecosystem.php:127
+msgid "Delivery survives an outage."
+msgstr ""
+
+#: templates/ecosystem.php:137
+msgid "Why not five specialists"
+msgstr ""
+
+#: templates/ecosystem.php:138
+msgid "The hidden cost is coordination."
+msgstr ""
+
+#: templates/ecosystem.php:144
+msgid "Situation"
+msgstr ""
+
+#: templates/ecosystem.php:145
+msgid "Five vendors"
+msgstr ""
+
+#: templates/ecosystem.php:146
+msgid "Build4U ecosystem"
+msgstr ""
+
+#: templates/ecosystem.php:150
+msgid "A form stops sending leads"
+msgstr ""
+
+#: templates/ecosystem.php:150
+msgid "Four people say it is not their part"
+msgstr ""
+
+#: templates/ecosystem.php:150
+msgid "One team fixes it and reports back"
+msgstr ""
+
+#: templates/ecosystem.php:151
+msgid "WhatsApp enquiries are missed"
+msgstr ""
+
+#: templates/ecosystem.php:151
+msgid "Nobody owns the handset"
+msgstr ""
+
+#: templates/ecosystem.php:151
+msgid "Shared inbox with assignment and reminders"
+msgstr ""
+
+#: templates/ecosystem.php:152
+msgid "SEO and site work conflict"
+msgstr ""
+
+#: templates/ecosystem.php:152
+msgid "Two agencies blame each other"
+msgstr ""
+
+#: templates/ecosystem.php:152
+msgid "One roadmap, one set of priorities"
+msgstr ""
+
+#: templates/ecosystem.php:153
+msgid "Reporting"
+msgstr ""
+
+#: templates/ecosystem.php:153
+msgid "Four dashboards, no joined-up number"
+msgstr ""
+
+#: templates/ecosystem.php:153
+msgid "Enquiries attributed across every channel"
+msgstr ""
+
+#: templates/ecosystem.php:154
+msgid "Cost of switching"
+msgstr ""
+
+#: templates/ecosystem.php:154
+msgid "Rebuild the stack every time"
+msgstr ""
+
+#: templates/ecosystem.php:154
+msgid "Add or pause a discipline without rebuilding"
+msgstr ""
+
+#: templates/ecosystem.php:163
+msgid "See how it would fit your business."
+msgstr ""
+
+#: templates/ecosystem.php:164
+msgid "A 20-minute walkthrough of the ecosystem, mapped to what you already run — including what to keep and what to retire."
+msgstr ""
+
+#: templates/home.php:24
+msgid "Website · WhatsApp · SEO · Social · Email · CRM"
+msgstr ""
+
+#: templates/home.php:33
+msgid "Everything your business needs to build a stronger digital presence, connect with customers and accelerate growth — all under one roof."
+msgstr ""
+
+#: templates/home.php:38
+msgid "Let's Build Something"
+msgstr ""
+
+#: templates/home.php:39
+msgid "Explore Our Services"
+msgstr ""
+
+#: templates/home.php:44
+msgid "Kanpur, India — serving clients across India"
+msgstr ""
+
+#: templates/home.php:45
+msgid "Enquiries answered within one business day"
+msgstr ""
+
+#: templates/home.php:46
+#: templates/services.php:25
+msgid "No page builder, no jQuery, no plugin bloat"
+msgstr ""
+
+#: templates/home.php:47
+msgid "You own your domain, accounts and data"
+msgstr ""
+
+#: templates/home.php:51
+msgid "Prefer to talk now?"
+msgstr ""
+
+#: templates/home.php:59
+msgid "Illustrative CRM dashboard showing leads, conversations and campaign activity"
+msgstr ""
+
+#: templates/home.php:64
+msgid "Your workspace"
+msgstr ""
+
+#: templates/home.php:65
+msgid "Website · WhatsApp · SEO · Email"
+msgstr ""
+
+#: templates/home.php:70
+msgid "Live"
+msgstr ""
+
+#: templates/home.php:77
+msgid "New enquiries"
+msgstr ""
+
+#: templates/home.php:79
+msgid "7 days"
+msgstr ""
+
+#: templates/home.php:82
+msgid "WhatsApp replies"
+msgstr ""
+
+#: templates/home.php:84
+msgid "shared inbox"
+msgstr ""
+
+#: templates/home.php:87
+msgid "Search clicks"
+msgstr ""
+
+#: templates/home.php:89
+msgid "28 days"
+msgstr ""
+
+#: templates/home.php:96
+msgid "Enquiry trend"
+msgstr ""
+
+#: templates/home.php:97
+#: templates/home.php:119
+#: templates/home.php:132
+#: templates/home.php:188
+#: templates/service-smo4u.php:53
+msgid "Sample"
+msgstr ""
+
+#: templates/home.php:110
+#: templates/technology.php:114
+msgid "Forms"
+msgstr ""
+
+#: templates/home.php:112
+msgid "Calls"
+msgstr ""
+
+#: templates/home.php:118
+msgid "Pipeline"
+msgstr ""
+
+#: templates/home.php:122
+msgid "New"
+msgstr ""
+
+#: templates/home.php:123
+msgid "Contacted"
+msgstr ""
+
+#: templates/home.php:124
+msgid "Proposal"
+msgstr ""
+
+#: templates/home.php:125
+msgid "Won"
+msgstr ""
+
+#: templates/home.php:131
+msgid "Channel mix"
+msgstr ""
+
+#: templates/home.php:145
+msgid "Email"
+msgstr ""
+
+#: templates/home.php:151
+msgid "Live activity"
+msgstr ""
+
+#: templates/home.php:152
+msgid "updating"
+msgstr ""
+
+#: templates/home.php:157
+msgid "Website enquiry"
+msgstr ""
+
+#: templates/home.php:157
+msgid "Pricing page · Google / cpc"
+msgstr ""
+
+#: templates/home.php:158
+msgid "just now"
+msgstr ""
+
+#: templates/home.php:162
+msgid "WhatsApp reply"
+msgstr ""
+
+#: templates/home.php:162
+msgid "Manufacturer · Kanpur"
+msgstr ""
+
+#: templates/home.php:163
+msgid "3m ago"
+msgstr ""
+
+#: templates/home.php:167
+msgid "Call click"
+msgstr ""
+
+#: templates/home.php:167
+msgid "Mobile · Website4U page"
+msgstr ""
+
+#: templates/home.php:168
+msgid "6m ago"
+msgstr ""
+
+#: templates/home.php:176
+msgid "API"
+msgstr ""
+
+#: templates/home.php:179
+msgid "Do you build catalogues for exporters?"
+msgstr ""
+
+#: templates/home.php:180
+msgid "Yes — with enquiry capture per product. Sending two examples."
+msgstr ""
+
+#: templates/home.php:182
+msgid "Attached to lead #1042"
+msgstr ""
+
+#: templates/home.php:187
+msgid "Email nurture"
+msgstr ""
+
+#: templates/home.php:191
+msgid "Step 1 · Thank you"
+msgstr ""
+
+#: templates/home.php:192
+msgid "Step 2 · Relevant work"
+msgstr ""
+
+#: templates/home.php:193
+msgid "Step 3 · Checklist"
+msgstr ""
+
+#: templates/home.php:200
+msgid "Lead assigned"
+msgstr ""
+
+#: templates/home.php:200
+msgid "to the team · source recorded"
+msgstr ""
+
+#: templates/home.php:206
+msgid "Representative interface with sample figures. Your website visitors never see this screen — they only see your brand."
+msgstr ""
+
+#: templates/home.php:214
+msgid "What we connect"
+msgstr ""
+
+#: templates/home.php:240
+msgid "The pattern we keep seeing"
+msgstr ""
+
+#: templates/home.php:241
+msgid "Five vendors. Twelve plugins. Nobody owns the result."
+msgstr ""
+
+#: templates/home.php:242
+msgid "Most SME digital stacks were assembled one emergency at a time. Each piece works alone. Nothing connects. The business ends up paying for tools and managing hand-offs instead of talking to customers."
+msgstr ""
+
+#: templates/home.php:246
+msgid "We replace that with one accountable partner and one system: a fast site, connected messaging, honest search work and a CRM where every enquiry is attributed."
+msgstr ""
+
+#: templates/home.php:248
+msgid "How our engineering works"
+msgstr ""
+
+#: templates/home.php:266
+msgid "These are patterns we hear from businesses, not client quotations."
+msgstr ""
+
+#: templates/home.php:278
+msgid "Five disciplines, one team"
+msgstr ""
+
+#: templates/home.php:279
+msgid "Services that were designed to talk to each other."
+msgstr ""
+
+#: templates/home.php:280
+msgid "Start with one. Add the next when the first is producing enquiries. Nothing needs rebuilding, because every service writes to the same lead record."
+msgstr ""
+
+#: templates/home.php:284
+msgid "See all services"
+msgstr ""
+
+#: templates/home.php:308
+#: templates/service-whatsapp4u.php:35
+msgid "What changes"
+msgstr ""
+
+#: templates/home.php:309
+msgid "Outcomes we can be held to — described without invented numbers."
+msgstr ""
+
+#: templates/home.php:310
+msgid "We will not show you a screenshot of a dashboard we cannot verify. These are the working conditions we build for, and the things you can check yourself after launch."
+msgstr ""
+
+#: templates/home.php:341
+msgid "No plugin bloat"
+msgstr ""
+
+#: templates/home.php:342
+msgid "We build our own plugins. Only the features you need ship."
+msgstr ""
+
+#: templates/home.php:343
+msgid "A typical SME site runs 10–25 plugins. Each one is another update, another vulnerability and another few hundred kilobytes on every page. We write purpose-built modules instead: audited, minimal, and loaded only where they are used."
+msgstr ""
+
+#: templates/home.php:345
+msgid "Razorpay, PayU, Stripe or Cashfree wired directly — no cart engine for a single payment button."
+msgstr ""
+
+#: templates/home.php:346
+msgid "Right-sized features"
+msgstr ""
+
+#: templates/home.php:346
+msgid "Need three functions? You get three, not a twenty-feature monolith loading on every page."
+msgstr ""
+
+#: templates/home.php:347
+msgid "No builder licence, no lock-in"
+msgstr ""
+
+#: templates/home.php:347
+msgid "Standard WordPress. Your theme and content stay yours, on hosting you choose."
+msgstr ""
+
+#: templates/home.php:351
+msgid "Read the engineering argument"
+msgstr ""
+
+#: templates/home.php:352
+msgid "See the technology"
+msgstr ""
+
+#: templates/home.php:359
+msgid "Slider plugin"
+msgstr ""
+
+#: templates/home.php:360
+msgid "Form plugin"
+msgstr ""
+
+#: templates/home.php:361
+msgid "SEO plugin"
+msgstr ""
+
+#: templates/home.php:362
+msgid "Popup plugin"
+msgstr ""
+
+#: templates/home.php:363
+msgid "Builder add-on"
+msgstr ""
+
+#: templates/home.php:364
+msgid "Security plugin"
+msgstr ""
+
+#: templates/home.php:365
+msgid "+ 11 more"
+msgstr ""
+
+#: templates/home.php:370
+msgid "loads only where needed"
+msgstr ""
+
+#: templates/home.php:373
+msgid "Illustrative of a typical stack, not a specific client site."
+msgstr ""
+
+#: templates/home.php:385
+msgid "CRM, without the branded form"
+msgstr ""
+
+#: templates/home.php:387
+msgid "Visitors never see a CRM login, an embedded vendor form or a “powered by” badge. They see your design. Behind it, every enquiry is routed, attributed and queued for follow-up."
+msgstr ""
+
+#: templates/home.php:394
+msgid "Native forms, buttons and call links — styled by your site, not by a vendor."
+msgstr ""
+
+#: templates/home.php:395
+msgid "No redirect to a CRM page, no iframe, no vendor badge anywhere."
+msgstr ""
+
+#: templates/home.php:396
+msgid "Queue and retry: a CRM outage never loses an enquiry."
+msgstr ""
+
+#: templates/home.php:398
+#: templates/service-website4u.php:106
+msgid "How the connection works"
+msgstr ""
+
+#: templates/home.php:401
+msgid "Lead flow from website to CRM"
+msgstr ""
+
+#: templates/home.php:427
+msgid "How a project runs"
+msgstr ""
+
+#: templates/home.php:428
+msgid "Four steps. No mystery, no monthly surprise."
+msgstr ""
+
+#: templates/home.php:429
+msgid "Every engagement starts with diagnosis, because the right fix depends on what is actually broken. You approve scope and cost before build begins."
+msgstr ""
+
+#: templates/home.php:461
+msgid "Ways to work together"
+msgstr ""
+
+#: templates/home.php:462
+msgid "Custom-quoted, because honest scopes are not one-size-fits-all."
+msgstr ""
+
+#: templates/home.php:463
+msgid "We publish the shape of each plan rather than a fake price. After a short call you get a proposal that separates one-time build costs from recurring work and third-party charges."
+msgstr ""
+
+#: templates/home.php:467
+msgid "Compare plans"
+msgstr ""
+
+#: templates/home.php:475
+#: templates/pricing.php:32
+msgid "Most chosen starting point"
+msgstr ""
+
+#: templates/home.php:487
+#: templates/pricing.php:49
+msgid "Discuss this scope"
+msgstr ""
+
+#: templates/home.php:499
+msgid "Proof, honestly"
+msgstr ""
+
+#: templates/home.php:500
+msgid "We would rather show you nothing than show you something invented."
+msgstr ""
+
+#: templates/home.php:501
+msgid "Client names, quotes and metrics appear on this site only with written permission, with the starting point and method explained. Until a client approves a story, this page stays a standard — not a gallery of borrowed logos."
+msgstr ""
+
+#: templates/home.php:502
+msgid "Read our reporting standard"
+msgstr ""
+
+#: templates/home.php:505
+msgid "No invented logos, awards or certification badges"
+msgstr ""
+
+#: templates/home.php:506
+msgid "No “#1 ranking in 15 days” claims"
+msgstr ""
+
+#: templates/home.php:507
+msgid "No sample dashboards presented as client results"
+msgstr ""
+
+#: templates/home.php:508
+msgid "Challenge, approach, evidence and approval — in that order"
+msgstr ""
+
+#: templates/home.php:520
+msgid "Questions we get asked"
+msgstr ""
+
+#: templates/home.php:521
+msgid "Straight answers before you spend anything."
+msgstr ""
+
+#: templates/home.php:522
+msgid "If your question is not here, WhatsApp us. A real person replies — usually the same person who would scope your work."
+msgstr ""
+
+#: templates/home.php:531
+#: templates/pricing.php:21
+msgid "Ask on WhatsApp"
+msgstr ""
+
+#: templates/home.php:531
+msgid "Usually answered within the hour, Mon–Sat"
+msgstr ""
+
+#: templates/home.php:535
+msgid "10:00–19:00 IST"
+msgstr ""
+
+#: templates/pricing.php:17
+msgid "Custom-quoted, and clear about what is one-time."
+msgstr ""
+
+#: templates/pricing.php:18
+msgid "We publish the shape of each plan instead of a number that hides assumptions. After a short call you get a proposal separating one-time build costs, recurring work and third-party platform charges."
+msgstr ""
+
+#: templates/pricing.php:45
+msgid "One-time"
+msgstr ""
+
+#: templates/pricing.php:46
+msgid "Recurring"
+msgstr ""
+
+#: templates/pricing.php:63
+msgid "Be clear about this"
+msgstr ""
+
+#: templates/pricing.php:64
+msgid "Some costs are not ours."
+msgstr ""
+
+#: templates/pricing.php:65
+msgid "We never bury platform fees inside a quote. These are billed by the provider, often directly to you, so you can see exactly what you are buying from whom."
+msgstr ""
+
+#: templates/pricing.php:71
+msgid "Where a provider offers several tiers, we will recommend the smallest one that fits rather than the one with the best margin."
+msgstr ""
+
+#: templates/pricing.php:75
+msgid "Domain and hosting"
+msgstr ""
+
+#: templates/pricing.php:75
+msgid "Paid to your hosting provider, in your account."
+msgstr ""
+
+#: templates/pricing.php:76
+msgid "WhatsApp conversation charges"
+msgstr ""
+
+#: templates/pricing.php:76
+msgid "Billed by Meta per conversation category and volume."
+msgstr ""
+
+#: templates/pricing.php:77
+msgid "Email sending infrastructure"
+msgstr ""
+
+#: templates/pricing.php:77
+msgid "Paid to the sending provider, usually by volume."
+msgstr ""
+
+#: templates/pricing.php:78
+msgid "Payment gateway fees"
+msgstr ""
+
+#: templates/pricing.php:78
+msgid "Per transaction, charged by Razorpay, PayU, Stripe or Cashfree."
+msgstr ""
+
+#: templates/pricing.php:79
+msgid "Paid advertising"
+msgstr ""
+
+#: templates/pricing.php:79
+msgid "Spent directly with the ad platform, never marked up by us."
+msgstr ""
+
+#: templates/pricing.php:88
+msgid "Pricing questions"
+msgstr ""
+
+#: templates/pricing.php:94
+msgid "Get a proposal you can compare."
+msgstr ""
+
+#: templates/pricing.php:95
+msgid "A written scope, a timeline, a one-time and recurring split, and the third-party costs listed separately. No pressure to sign on the call."
+msgstr ""
+
+#: templates/pricing.php:96
+msgid "Request a quote"
+msgstr ""
+
+#: templates/privacy-policy.php:20
+#: templates/terms.php:20
+msgid "Legal"
+msgstr ""
+
+#: templates/privacy-policy.php:22
+msgid "What we collect when you contact us, why we collect it, where it goes and how to have it removed. Written to be read, not to be survived."
+msgstr ""
+
+#: templates/privacy-policy.php:24
+#: templates/terms.php:24
+msgid "Last updated %s"
+msgstr ""
+
+#: templates/privacy-policy.php:25
+msgid "Applies to build4u.in"
+msgstr ""
+
+#: templates/privacy-policy.php:33
+#: templates/privacy-policy.php:34
+#: templates/terms.php:33
+#: templates/terms.php:34
+msgid "On this page"
+msgstr ""
+
+#: templates/privacy-policy.php:36
+msgid "Who we are"
+msgstr ""
+
+#: templates/privacy-policy.php:37
+msgid "What we collect"
+msgstr ""
+
+#: templates/privacy-policy.php:38
+msgid "Why we collect it"
+msgstr ""
+
+#: templates/privacy-policy.php:39
+msgid "CRM and processors"
+msgstr ""
+
+#: templates/privacy-policy.php:40
+msgid "Cookies and analytics"
+msgstr ""
+
+#: templates/privacy-policy.php:41
+msgid "How long we keep it"
+msgstr ""
+
+#: templates/privacy-policy.php:42
+msgid "Your choices and rights"
+msgstr ""
+
+#: templates/privacy-policy.php:51
+msgid "This policy describes how the Build4U website actually behaves. It is written for review by your legal counsel — it is not legal advice, and it should be checked against your own obligations before publication."
+msgstr ""
+
+#: templates/privacy-policy.php:54
+msgid "1. Who we are"
+msgstr ""
+
+#: templates/privacy-policy.php:55
+msgid "Build4U.in is owned and operated by ASRSBot Technology, with its office at MIG-49, Barra-6, Kanpur (UP) 208027, India. For the purposes of applicable data protection law, ASRSBot Technology is the controller of the personal data described here."
+msgstr ""
+
+#: templates/privacy-policy.php:56
+msgid "You can reach us at <a href=\"mailto:%1$s\">%1$s</a> or <a href=\"tel:%2$s\">%3$s</a>."
+msgstr ""
+
+#: templates/privacy-policy.php:58
+msgid "2. What we collect"
+msgstr ""
+
+#: templates/privacy-policy.php:59
+msgid "We only collect what the enquiry needs. When you submit a form on this site, we receive:"
+msgstr ""
+
+#: templates/privacy-policy.php:61
+msgid "Your name, business name, email address and phone number."
+msgstr ""
+
+#: templates/privacy-policy.php:62
+msgid "Your current website address, if you choose to give it."
+msgstr ""
+
+#: templates/privacy-policy.php:63
+msgid "The service you are interested in, your message and your preferred reply channel."
+msgstr ""
+
+#: templates/privacy-policy.php:64
+msgid "The page you submitted from, the referring URL, campaign parameters (UTM), a click identifier if you arrived from an ad, and the submission time."
+msgstr ""
+
+#: templates/privacy-policy.php:65
+msgid "A record that you ticked the consent box, and when."
+msgstr ""
+
+#: templates/privacy-policy.php:67
+msgid "We do not ask for and do not want sensitive personal data (health, biometric, financial account numbers, identity documents) through this website. If a project requires documents, we agree a secure method separately."
+msgstr ""
+
+#: templates/privacy-policy.php:68
+msgid "If you contact us on WhatsApp, your message and phone number are processed through the WhatsApp Business Platform and are subject to WhatsApp’s own terms in addition to this policy."
+msgstr ""
+
+#: templates/privacy-policy.php:70
+msgid "3. Why we collect it"
+msgstr ""
+
+#: templates/privacy-policy.php:72
+msgid "To answer you."
+msgstr ""
+
+#: templates/privacy-policy.php:72
+msgid "The enquiry cannot be handled without a way to reply."
+msgstr ""
+
+#: templates/privacy-policy.php:73
+msgid "To prepare a useful response."
+msgstr ""
+
+#: templates/privacy-policy.php:73
+msgid "Knowing the page and service helps us not ask you to repeat yourself."
+msgstr ""
+
+#: templates/privacy-policy.php:74
+msgid "To keep a record of consent."
+msgstr ""
+
+#: templates/privacy-policy.php:74
+msgid "So we can show that you agreed to be contacted."
+msgstr ""
+
+#: templates/privacy-policy.php:75
+msgid "To improve the site."
+msgstr ""
+
+#: templates/privacy-policy.php:75
+msgid "Aggregated page performance and enquiry sources, not individual profiling."
+msgstr ""
+
+#: templates/privacy-policy.php:77
+msgid "We do not sell personal data. We do not add you to a marketing list because you asked a question — marketing email requires a separate, explicit opt-in."
+msgstr ""
+
+#: templates/privacy-policy.php:79
+msgid "4. CRM and processors"
+msgstr ""
+
+#: templates/privacy-policy.php:80
+msgid "Enquiries from this website are delivered to our customer relationship management system so that follow-up is not lost. The website sends your details to that system through a secure, token-authenticated server connection. Visitors never see the CRM interface on this site."
+msgstr ""
+
+#: templates/privacy-policy.php:81
+msgid "Depending on the services you use, your data may also be processed by:"
+msgstr ""
+
+#: templates/privacy-policy.php:83
+msgid "Our hosting and email providers, for delivery and storage."
+msgstr ""
+
+#: templates/privacy-policy.php:84
+msgid "Meta, if you contact us through WhatsApp Business."
+msgstr ""
+
+#: templates/privacy-policy.php:85
+msgid "Our email sending provider, if you opt in to occasional notes."
+msgstr ""
+
+#: templates/privacy-policy.php:86
+msgid "Payment gateways, if you become a client and pay online — those pages are hosted by the gateway."
+msgstr ""
+
+#: templates/privacy-policy.php:88
+msgid "Each of these processes data under its own terms. We choose providers that process data lawfully and limit what we send them to what the task requires."
+msgstr ""
+
+#: templates/privacy-policy.php:90
+msgid "5. Cookies and analytics"
+msgstr ""
+
+#: templates/privacy-policy.php:91
+msgid "This website sets no advertising cookies and loads no third-party tracking scripts by default. Fonts, icons and styles are served from this domain, so visiting a page does not send your IP address to a font or icon CDN."
+msgstr ""
+
+#: templates/privacy-policy.php:92
+msgid "If analytics is enabled on the live site, it is configured to measure page performance and enquiry sources in aggregate. Where required, a consent banner will gate any non-essential measurement, and you can decline without losing access to the site."
+msgstr ""
+
+#: templates/privacy-policy.php:93
+msgid "A strictly necessary cookie may be set to remember a form’s state or to protect against cross-site request forgery. These are not used for tracking."
+msgstr ""
+
+#: templates/privacy-policy.php:95
+msgid "6. How long we keep it"
+msgstr ""
+
+#: templates/privacy-policy.php:97
+msgid "Enquiries that do not become projects: retained for up to 24 months, then deleted."
+msgstr ""
+
+#: templates/privacy-policy.php:98
+msgid "Client project records: retained for the duration of the engagement and for the period required by tax and contract law afterwards."
+msgstr ""
+
+#: templates/privacy-policy.php:99
+msgid "Marketing subscriptions: retained until you unsubscribe, plus a suppression record so we do not email you again by mistake."
+msgstr ""
+
+#: templates/privacy-policy.php:100
+msgid "Consent records: retained for as long as we rely on that consent."
+msgstr ""
+
+#: templates/privacy-policy.php:103
+msgid "7. Your choices and rights"
+msgstr ""
+
+#: templates/privacy-policy.php:104
+msgid "You can ask us to:"
+msgstr ""
+
+#: templates/privacy-policy.php:106
+msgid "Tell you what personal data we hold about you."
+msgstr ""
+
+#: templates/privacy-policy.php:107
+msgid "Correct anything inaccurate."
+msgstr ""
+
+#: templates/privacy-policy.php:108
+msgid "Delete your enquiry and contact record."
+msgstr ""
+
+#: templates/privacy-policy.php:109
+msgid "Withdraw consent for future contact."
+msgstr ""
+
+#: templates/privacy-policy.php:110
+msgid "Stop marketing email — every email includes an unsubscribe link."
+msgstr ""
+
+#: templates/privacy-policy.php:112
+msgid "Email <a href=\"mailto:%s\">%s</a> with the request. We respond within 30 days and may ask a question to confirm the request is genuinely yours. Erasure requests are honoured unless we are legally required to retain a record."
+msgstr ""
+
+#: templates/privacy-policy.php:114
+msgid "8. Security"
+msgstr ""
+
+#: templates/privacy-policy.php:115
+msgid "Form submissions are validated on the server, protected by a nonce, a honeypot and a time check, and rate limited. Data in transit is encrypted. Access to the CRM is limited to the people who need it to reply to you. No system is perfectly secure, but we minimise the surface deliberately: no third-party form embeds, no unnecessary scripts and no marketing pixels on the site."
+msgstr ""
+
+#: templates/privacy-policy.php:117
+msgid "9. Contact and changes"
+msgstr ""
+
+#: templates/privacy-policy.php:118
+msgid "Write to us at %1$s, or email <a href=\"mailto:%2$s\">%2$s</a>. If we change this policy materially, we will update the date at the top of this page and, where the change affects existing enquiries, tell affected contacts directly."
+msgstr ""
+
+#: templates/service-marketing4u.php:14
+msgid "Marketing4U · Email marketing"
+msgstr ""
+
+#: templates/service-marketing4u.php:15
+msgid "Follow-up that keeps working after hours."
+msgstr ""
+
+#: templates/service-marketing4u.php:16
+msgid "Consent-based lists, segmented newsletters and automated nurture sequences — with every open, click and reply written back to the lead record in your CRM. No purchased lists, no daily blasts."
+msgstr ""
+
+#: templates/service-marketing4u.php:18
+msgid "Plan a nurture sequence"
+msgstr ""
+
+#: templates/service-marketing4u.php:19
+msgid "See CRM sync"
+msgstr ""
+
+#: templates/service-marketing4u.php:22
+msgid "Explicit consent recorded per contact"
+msgstr ""
+
+#: templates/service-marketing4u.php:23
+msgid "SPF, DKIM and DMARC configured"
+msgstr ""
+
+#: templates/service-marketing4u.php:24
+msgid "Campaign activity on the CRM record"
+msgstr ""
+
+#: templates/service-marketing4u.php:35
+msgid "Where enquiries leak"
+msgstr ""
+
+#: templates/service-marketing4u.php:36
+msgid "Most leads are not lost. They are simply never followed up."
+msgstr ""
+
+#: templates/service-marketing4u.php:37
+msgid "A visitor reads three pages, downloads a checklist and disappears. Two weeks later they buy from whoever remembered to stay in touch. That is not a marketing budget problem — it is a follow-up system problem."
+msgstr ""
+
+#: templates/service-marketing4u.php:44
+msgid "Consent captured properly"
+msgstr ""
+
+#: templates/service-marketing4u.php:44
+msgid "A checkbox with a timestamp, on a form you control, stored with the contact."
+msgstr ""
+
+#: templates/service-marketing4u.php:45
+msgid "Segments that mean something"
+msgstr ""
+
+#: templates/service-marketing4u.php:45
+msgid "By service interest and stage, not one giant list that gets the same email."
+msgstr ""
+
+#: templates/service-marketing4u.php:46
+msgid "Sequences, not one-offs"
+msgstr ""
+
+#: templates/service-marketing4u.php:46
+msgid "Three to five relevant emails, then stop. Nobody enjoys a forever drip."
+msgstr ""
+
+#: templates/service-marketing4u.php:47
+msgid "Replies go to a human"
+msgstr ""
+
+#: templates/service-marketing4u.php:47
+msgid "A real reply address that creates a CRM task instead of an unread inbox."
+msgstr ""
+
+#: templates/service-marketing4u.php:52
+msgid "Example nurture sequence"
+msgstr ""
+
+#: templates/service-marketing4u.php:54
+msgid "Welcome sequence"
+msgstr ""
+
+#: templates/service-marketing4u.php:59
+msgid "Immediately"
+msgstr ""
+
+#: templates/service-marketing4u.php:60
+msgid "Confirm and set expectations"
+msgstr ""
+
+#: templates/service-marketing4u.php:60
+msgid "What you will send, how often, and how to stop it."
+msgstr ""
+
+#: templates/service-marketing4u.php:63
+msgid "Day 2"
+msgstr ""
+
+#: templates/service-marketing4u.php:64
+msgid "The most useful thing you know"
+msgstr ""
+
+#: templates/service-marketing4u.php:64
+msgid "A practical answer to the question behind their enquiry."
+msgstr ""
+
+#: templates/service-marketing4u.php:67
+msgid "Day 5"
+msgstr ""
+
+#: templates/service-marketing4u.php:68
+msgid "How the work runs"
+msgstr ""
+
+#: templates/service-marketing4u.php:68
+msgid "Timeline, responsibilities and what you need from them."
+msgstr ""
+
+#: templates/service-marketing4u.php:71
+msgid "Day 9"
+msgstr ""
+
+#: templates/service-marketing4u.php:72
+msgid "A direct question"
+msgstr ""
+
+#: templates/service-marketing4u.php:72
+msgid "Reply-based, routed to the lead owner. Then the sequence ends."
+msgstr ""
+
+#: templates/service-marketing4u.php:77
+msgid "Opens, clicks and replies sync to the CRM record automatically."
+msgstr ""
+
+#: templates/service-marketing4u.php:89
+msgid "Deliverability"
+msgstr ""
+
+#: templates/service-marketing4u.php:90
+msgid "Landing in the inbox is engineering, not luck."
+msgstr ""
+
+#: templates/service-marketing4u.php:91
+msgid "We authenticate your sending domain, warm it up carefully, clean bounces and watch complaints. No tool can guarantee inbox placement — anyone who says otherwise is selling you something."
+msgstr ""
+
+#: templates/service-marketing4u.php:94
+msgid "SPF, DKIM and DMARC configured on your domain"
+msgstr ""
+
+#: templates/service-marketing4u.php:95
+msgid "Double opt-in where appropriate, with records"
+msgstr ""
+
+#: templates/service-marketing4u.php:96
+msgid "Bounce and complaint monitoring"
+msgstr ""
+
+#: templates/service-marketing4u.php:97
+msgid "Plain-text alternative and accessible HTML templates"
+msgstr ""
+
+#: templates/service-marketing4u.php:108
+msgid "Newsletters"
+msgstr ""
+
+#: templates/service-marketing4u.php:109
+msgid "A monthly note with one useful idea, one proof point and one clear action — not a catalogue of offers."
+msgstr ""
+
+#: templates/service-marketing4u.php:113
+msgid "Nurture sequences"
+msgstr ""
+
+#: templates/service-marketing4u.php:114
+msgid "Built per service interest, written for people who are not ready to buy today."
+msgstr ""
+
+#: templates/service-marketing4u.php:118
+msgid "CRM sync"
+msgstr ""
+
+#: templates/service-marketing4u.php:119
+msgid "Every open, click and reply visible to sales before the call — no “remind me what we sent you?”"
+msgstr ""
+
+#: templates/service-marketing4u.php:127
+msgid "Email questions"
+msgstr ""
+
+#: templates/service-marketing4u.php:134
+msgid "Have a list you are not emailing?"
+msgstr ""
+
+#: templates/service-marketing4u.php:135
+msgid "We will check how it was collected, set up authentication properly and write the first three emails worth sending."
+msgstr ""
+
+#: templates/service-marketing4u.php:136
+msgid "Review my email setup"
+msgstr ""
+
+#: templates/service-seo4u.php:14
+msgid "SEO4U · Search engine optimisation"
+msgstr ""
+
+#: templates/service-seo4u.php:15
+msgid "SEO is research, not a switch."
+msgstr ""
+
+#: templates/service-seo4u.php:16
+msgid "We do not promise page one in fifteen days. We study how your customers actually search, map the queries that matter, then build the pages, content and technical foundations that earn rankings — over months, not days."
+msgstr ""
+
+#: templates/service-seo4u.php:18
+#: templates/service-seo4u.php:183
+msgid "Request a search review"
+msgstr ""
+
+#: templates/service-seo4u.php:19
+msgid "Read the honest timeline"
+msgstr ""
+
+#: templates/service-seo4u.php:22
+msgid "Query research before any content"
+msgstr ""
+
+#: templates/service-seo4u.php:23
+msgid "Meaningful movement expected in 3–6 months"
+msgstr ""
+
+#: templates/service-seo4u.php:24
+msgid "No guaranteed positions, ever"
+msgstr ""
+
+#: templates/service-seo4u.php:34
+msgid "The five stages"
+msgstr ""
+
+#: templates/service-seo4u.php:35
+msgid "What we actually do, in order."
+msgstr ""
+
+#: templates/service-seo4u.php:36
+msgid "Each stage produces something you can read. If we cannot show the research, we should not be writing the page."
+msgstr ""
+
+#: templates/service-seo4u.php:64
+msgid "Timeline honesty"
+msgstr ""
+
+#: templates/service-seo4u.php:65
+msgid "What a realistic first year looks like."
+msgstr ""
+
+#: templates/service-seo4u.php:66
+msgid "Anyone promising faster is guessing, or buying traffic and calling it SEO. Here is what we plan for, and what we report against."
+msgstr ""
+
+#: templates/service-seo4u.php:72
+msgid "Timelines vary with competition, site history, technical health and how quickly content can be approved. We agree a review cadence instead of a magic date."
+msgstr ""
+
+#: templates/service-seo4u.php:73
+msgid "Book a search review"
+msgstr ""
+
+#: templates/service-seo4u.php:76
+msgid "Illustrative SEO timeline by month"
+msgstr ""
+
+#: templates/service-seo4u.php:92
+msgid "Illustrative shape, not a promise of results"
+msgstr ""
+
+#: templates/service-seo4u.php:102
+msgid "Query mapping"
+msgstr ""
+
+#: templates/service-seo4u.php:103
+msgid "The searches that actually decide a purchase."
+msgstr ""
+
+#: templates/service-seo4u.php:104
+msgid "An example of how we group intent for a manufacturer. Your map is built from your market — this shows the shape, not a template we paste onto every client."
+msgstr ""
+
+#: templates/service-seo4u.php:109
+msgid "Illustrative query map"
+msgstr ""
+
+#: templates/service-seo4u.php:112
+msgid "Intent"
+msgstr ""
+
+#: templates/service-seo4u.php:113
+msgid "Example query"
+msgstr ""
+
+#: templates/service-seo4u.php:114
+msgid "Page that should answer it"
+msgstr ""
+
+#: templates/service-seo4u.php:115
+msgid "Why it matters"
+msgstr ""
+
+#: templates/service-seo4u.php:120
+msgid "Ready to buy"
+msgstr ""
+
+#: templates/service-seo4u.php:121
+msgid "industrial valve manufacturer kanpur"
+msgstr ""
+
+#: templates/service-seo4u.php:122
+msgid "Home + location page"
+msgstr ""
+
+#: templates/service-seo4u.php:123
+msgid "High intent, low volume — the enquiry is close."
+msgstr ""
+
+#: templates/service-seo4u.php:126
+msgid "Comparing"
+msgstr ""
+
+#: templates/service-seo4u.php:127
+msgid "butterfly valve vs gate valve for steam line"
+msgstr ""
+
+#: templates/service-seo4u.php:128
+msgid "Technical comparison article"
+msgstr ""
+
+#: templates/service-seo4u.php:129
+msgid "Builds credibility with the engineer who signs off."
+msgstr ""
+
+#: templates/service-seo4u.php:133
+msgid "why is my steam valve leaking"
+msgstr ""
+
+#: templates/service-seo4u.php:134
+msgid "Troubleshooting guide"
+msgstr ""
+
+#: templates/service-seo4u.php:135
+msgid "Earns the visit that a competitor’s homepage cannot."
+msgstr ""
+
+#: templates/service-seo4u.php:138
+msgid "Local"
+msgstr ""
+
+#: templates/service-seo4u.php:139
+msgid "valve supplier near barra kanpur"
+msgstr ""
+
+#: templates/service-seo4u.php:140
+msgid "Local business page + Google profile"
+msgstr ""
+
+#: templates/service-seo4u.php:141
+msgid "Consistent name, address and phone build local trust."
+msgstr ""
+
+#: templates/service-seo4u.php:153
+msgid "Technical foundations"
+msgstr ""
+
+#: templates/service-seo4u.php:154
+msgid "Content cannot outrun a broken site."
+msgstr ""
+
+#: templates/service-seo4u.php:155
+msgid "Before writing anything new, we check that search engines can crawl, render and understand what already exists. On plugin-heavy sites this is usually where the biggest gains are hiding."
+msgstr ""
+
+#: templates/service-seo4u.php:156
+msgid "See how we build"
+msgstr ""
+
+#: templates/service-seo4u.php:160
+msgid "One H1 per page, logical heading order"
+msgstr ""
+
+#: templates/service-seo4u.php:161
+msgid "Clean, stable URLs with redirects for old ones"
+msgstr ""
+
+#: templates/service-seo4u.php:162
+msgid "Schema for Organization, Service, FAQ and LocalBusiness"
+msgstr ""
+
+#: templates/service-seo4u.php:163
+msgid "XML sitemap, robots rules and canonical URLs"
+msgstr ""
+
+#: templates/service-seo4u.php:164
+msgid "Core Web Vitals: LCP, CLS and INP budgets"
+msgstr ""
+
+#: templates/service-seo4u.php:165
+msgid "Internal linking planned per cluster"
+msgstr ""
+
+#: templates/service-seo4u.php:174
+msgid "SEO questions, answered plainly"
+msgstr ""
+
+#: templates/service-seo4u.php:181
+msgid "Want to know why you are not ranking?"
+msgstr ""
+
+#: templates/service-seo4u.php:182
+msgid "We will look at your actual queries, competitors and technical health, then tell you the first three things worth fixing."
+msgstr ""
+
+#: templates/service-smo4u.php:14
+msgid "SMO4U · Social media optimisation"
+msgstr ""
+
+#: templates/service-smo4u.php:15
+msgid "Consistent presence, without hiring a content team."
+msgstr ""
+
+#: templates/service-smo4u.php:16
+msgid "Profiles that look active, content planned around what your buyers ask, and assisted scheduling so posting does not stop the week you get busy. Automation here means publishing and reporting — never purchased followers or fake engagement."
+msgstr ""
+
+#: templates/service-smo4u.php:18
+#: templates/service-smo4u.php:143
+msgid "Plan my content"
+msgstr ""
+
+#: templates/service-smo4u.php:19
+msgid "See the ecosystem"
+msgstr ""
+
+#: templates/service-smo4u.php:22
+msgid "Human approval before anything publishes"
+msgstr ""
+
+#: templates/service-smo4u.php:23
+msgid "No bots, no follower purchases"
+msgstr ""
+
+#: templates/service-smo4u.php:24
+msgid "Leads from social land in the same CRM"
+msgstr ""
+
+#: templates/service-smo4u.php:35
+msgid "The real problem"
+msgstr ""
+
+#: templates/service-smo4u.php:36
+msgid "Most SME profiles are not bad. They are abandoned."
+msgstr ""
+
+#: templates/service-smo4u.php:37
+msgid "Posting starts with energy, then a busy month ends it. Three months later the profile looks closed, and a prospect quietly assumes the business is too. Consistency beats brilliance here — and consistency needs a system, not willpower."
+msgstr ""
+
+#: templates/service-smo4u.php:44
+msgid "No plan, so every post is a decision"
+msgstr ""
+
+#: templates/service-smo4u.php:44
+msgid "Deciding daily what to post is why posting stops."
+msgstr ""
+
+#: templates/service-smo4u.php:45
+msgid "One person owns it informally"
+msgstr ""
+
+#: templates/service-smo4u.php:45
+msgid "When they are on leave, the brand goes quiet."
+msgstr ""
+
+#: templates/service-smo4u.php:46
+msgid "No link to business outcomes"
+msgstr ""
+
+#: templates/service-smo4u.php:46
+msgid "Likes are reported, enquiries are not — because nothing is tracked."
+msgstr ""
+
+#: templates/service-smo4u.php:50
+msgid "Example content calendar"
+msgstr ""
+
+#: templates/service-smo4u.php:52
+msgid "A planned week"
+msgstr ""
+
+#: templates/service-smo4u.php:56
+msgid "Mon"
+msgstr ""
+
+#: templates/service-smo4u.php:56
+msgid "Teach"
+msgstr ""
+
+#: templates/service-smo4u.php:56
+msgid "One technical question customers always ask."
+msgstr ""
+
+#: templates/service-smo4u.php:56
+#: templates/service-smo4u.php:57
+msgid "approved"
+msgstr ""
+
+#: templates/service-smo4u.php:57
+msgid "Tue"
+msgstr ""
+
+#: templates/service-smo4u.php:57
+msgid "Show"
+msgstr ""
+
+#: templates/service-smo4u.php:57
+msgid "A process photo from the workshop floor."
+msgstr ""
+
+#: templates/service-smo4u.php:58
+msgid "Thu"
+msgstr ""
+
+#: templates/service-smo4u.php:58
+msgid "Prove"
+msgstr ""
+
+#: templates/service-smo4u.php:58
+msgid "A delivery note with the client name removed."
+msgstr ""
+
+#: templates/service-smo4u.php:59
+msgid "Fri"
+msgstr ""
+
+#: templates/service-smo4u.php:59
+msgid "Ask"
+msgstr ""
+
+#: templates/service-smo4u.php:59
+msgid "A direct question with a WhatsApp link."
+msgstr ""
+
+#: templates/service-smo4u.php:59
+msgid "needs approval"
+msgstr ""
+
+#: templates/service-smo4u.php:61
+msgid "Illustrative schedule showing the approval flow."
+msgstr ""
+
+#: templates/service-smo4u.php:72
+msgid "What is included"
+msgstr ""
+
+#: templates/service-smo4u.php:73
+msgid "A system, not a content dump."
+msgstr ""
+
+#: templates/service-smo4u.php:74
+msgid "We set the profile foundations, agree the themes, then run a calendar you approve. Everything is scheduled through our own queue."
+msgstr ""
+
+#: templates/service-smo4u.php:83
+msgid "Profile foundations"
+msgstr ""
+
+#: templates/service-smo4u.php:84
+msgid "Bio, categories, links, cover assets and contact buttons consistent across platforms — and consistent with your website."
+msgstr ""
+
+#: templates/service-smo4u.php:88
+msgid "Monthly content plan"
+msgstr ""
+
+#: templates/service-smo4u.php:89
+msgid "Teach, show, prove, ask — a balance that builds trust rather than a feed of offers."
+msgstr ""
+
+#: templates/service-smo4u.php:93
+msgid "Assisted scheduling"
+msgstr ""
+
+#: templates/service-smo4u.php:94
+msgid "You approve in a review queue; the queue publishes. If you are travelling, the calendar still runs."
+msgstr ""
+
+#: templates/service-smo4u.php:98
+msgid "Reply guidance"
+msgstr ""
+
+#: templates/service-smo4u.php:99
+msgid "Saved responses and routing so a DM or comment becomes a CRM lead instead of a forgotten notification."
+msgstr ""
+
+#: templates/service-smo4u.php:103
+msgid "Reporting that connects"
+msgstr ""
+
+#: templates/service-smo4u.php:104
+msgid "Reach and engagement beside website enquiries from social, so you can see whether the work produced conversations."
+msgstr ""
+
+#: templates/service-smo4u.php:108
+msgid "Clear anti-practice"
+msgstr ""
+
+#: templates/service-smo4u.php:109
+msgid "No bought followers, no engagement pods, no automated DMs pretending to be a person. Ever."
+msgstr ""
+
+#: templates/service-smo4u.php:119
+msgid "How approval actually works"
+msgstr ""
+
+#: templates/service-smo4u.php:120
+msgid "Automation is only useful when a human stays in charge of what gets said. This is the loop we run every month."
+msgstr ""
+
+#: templates/service-smo4u.php:123
+msgid "Plan"
+msgstr ""
+
+#: templates/service-smo4u.php:123
+msgid "Content themes and dates proposed against what customers ask."
+msgstr ""
+
+#: templates/service-smo4u.php:124
+msgid "Draft"
+msgstr ""
+
+#: templates/service-smo4u.php:124
+msgid "Copy, visuals and links prepared for your review."
+msgstr ""
+
+#: templates/service-smo4u.php:125
+msgid "Approve"
+msgstr ""
+
+#: templates/service-smo4u.php:125
+msgid "You edit or approve; nothing publishes without that step."
+msgstr ""
+
+#: templates/service-smo4u.php:126
+msgid "Publish & measure"
+msgstr ""
+
+#: templates/service-smo4u.php:126
+msgid "The queue posts on schedule and the report ties back to enquiries."
+msgstr ""
+
+#: templates/service-smo4u.php:134
+msgid "Social media questions"
+msgstr ""
+
+#: templates/service-smo4u.php:141
+msgid "Is your last post older than your last invoice?"
+msgstr ""
+
+#: templates/service-smo4u.php:142
+msgid "We will build a four-week calendar around questions your customers already ask, and set up an approval flow that survives a busy month."
+msgstr ""
+
+#: templates/service-website4u.php:16
+msgid "Website4U · Website development"
+msgstr ""
+
+#: templates/service-website4u.php:17
+msgid "A website that earns enquiries, not just compliments."
+msgstr ""
+
+#: templates/service-website4u.php:18
+msgid "Fast, mobile-first websites for Indian SMEs: clear about what you do, easy to trust and impossible to misunderstand. Lead capture, WhatsApp and CRM are part of the build — not a plugin you add later."
+msgstr ""
+
+#: templates/service-website4u.php:20
+msgid "Discuss your site"
+msgstr ""
+
+#: templates/service-website4u.php:21
+msgid "See our engineering"
+msgstr ""
+
+#: templates/service-website4u.php:24
+msgid "Sub-2s LCP target on 4G"
+msgstr ""
+
+#: templates/service-website4u.php:25
+msgid "Under 90 KB initial JS (gzipped)"
+msgstr ""
+
+#: templates/service-website4u.php:26
+msgid "Your accounts, your content, your code"
+msgstr ""
+
+#: templates/service-website4u.php:29
+msgid "Build budget, agreed before design"
+msgstr ""
+
+#: templates/service-website4u.php:31
+#: templates/service-website4u.php:92
+#: templates/technology.php:44
+msgid "Initial JS"
+msgstr ""
+
+#: templates/service-website4u.php:32
+#: templates/technology.php:49
+msgid "Initial CSS"
+msgstr ""
+
+#: templates/service-website4u.php:33
+#: templates/technology.php:54
+msgid "LCP on 4G"
+msgstr ""
+
+#: templates/service-website4u.php:34
+msgid "Layout shift"
+msgstr ""
+
+#: templates/service-website4u.php:35
+msgid "Plugins required"
+msgstr ""
+
+#: templates/service-website4u.php:35
+msgid "none"
+msgstr ""
+
+#: templates/service-website4u.php:37
+msgid "These are engineering targets we build to and measure. They are not a guarantee of a third-party lab score."
+msgstr ""
+
+#: templates/service-website4u.php:48
+msgid "The problem"
+msgstr ""
+
+#: templates/service-website4u.php:49
+msgid "Visitors do not leave because your business is wrong. They leave because the page is slow, vague or hard to act on."
+msgstr ""
+
+#: templates/service-website4u.php:50
+msgid "Almost every slow SME site we audit has the same profile: a page builder, sixteen plugins, uncompressed images and no clear next step above the fold."
+msgstr ""
+
+#: templates/service-website4u.php:57
+msgid "Slow first paint"
+msgstr ""
+
+#: templates/service-website4u.php:57
+msgid "A phone on 4G waits four or five seconds. Half of those visitors never come back."
+msgstr ""
+
+#: templates/service-website4u.php:58
+msgid "Nobody can tell what you sell"
+msgstr ""
+
+#: templates/service-website4u.php:58
+msgid "The first screen talks about “solutions”. The buyer wanted to know if you make the thing they need."
+msgstr ""
+
+#: templates/service-website4u.php:59
+msgid "Contact is buried"
+msgstr ""
+
+#: templates/service-website4u.php:59
+msgid "One email link in the footer, no WhatsApp, no form that actually reaches a person."
+msgstr ""
+
+#: templates/service-website4u.php:64
+msgid "What you receive"
+msgstr ""
+
+#: templates/service-website4u.php:66
+msgid "Page architecture"
+msgstr ""
+
+#: templates/service-website4u.php:66
+msgid "A sitemap and page-by-page purpose: what each page must answer, and the one action it asks for."
+msgstr ""
+
+#: templates/service-website4u.php:67
+msgid "Custom theme build"
+msgstr ""
+
+#: templates/service-website4u.php:67
+msgid "A hand-built theme with reusable block patterns. Editable in WordPress, no builder licence, no lock-in."
+msgstr ""
+
+#: templates/service-website4u.php:68
+msgid "Mobile-first implementation"
+msgstr ""
+
+#: templates/service-website4u.php:68
+msgid "Designed at 360px first, then expanded. Tap targets at least 44px, forms that do not fight the keyboard."
+msgstr ""
+
+#: templates/service-website4u.php:69
+msgid "Lead capture and CRM wire-up"
+msgstr ""
+
+#: templates/service-website4u.php:69
+msgid "Native form, WhatsApp click tracking and call tracking, all posting to the CRM with source attribution."
+msgstr ""
+
+#: templates/service-website4u.php:70
+msgid "SEO-ready foundations"
+msgstr ""
+
+#: templates/service-website4u.php:70
+msgid "One H1 per page, clean URLs, schema, sitemap, redirects and a title/description pass on every template."
+msgstr ""
+
+#: templates/service-website4u.php:71
+msgid "Handover and training"
+msgstr ""
+
+#: templates/service-website4u.php:71
+msgid "A walkthrough recording for your team, plus 30 days of post-launch support for real bugs."
+msgstr ""
+
+#: templates/service-website4u.php:83
+msgid "Performance as a feature"
+msgstr ""
+
+#: templates/service-website4u.php:84
+msgid "Speed is a conversion decision, not a vanity score."
+msgstr ""
+
+#: templates/service-website4u.php:85
+msgid "Every page is built against a budget and measured on a throttled 4G profile, not a developer laptop on fibre. Images are WebP or AVIF with srcset, fonts are self-hosted WOFF2 subsets, and nothing third-party blocks the first paint."
+msgstr ""
+
+#: templates/service-website4u.php:88
+msgid "Third-party scripts"
+msgstr ""
+
+#: templates/service-website4u.php:89
+msgid "jQuery"
+msgstr ""
+
+#: templates/service-website4u.php:90
+msgid "Font requests"
+msgstr ""
+
+#: templates/service-website4u.php:91
+msgid "Hero image weight"
+msgstr ""
+
+#: templates/service-website4u.php:103
+msgid "Capture is built in, and it does not look like a CRM."
+msgstr ""
+
+#: templates/service-website4u.php:104
+msgid "Forms, the WhatsApp button and the call link are part of your design. They post to our lead API behind the scenes, so an enquiry arrives with the page, campaign and device attached — and the visitor never sees a vendor interface."
+msgstr ""
+
+#: templates/service-website4u.php:115
+msgid "How the build runs"
+msgstr ""
+
+#: templates/service-website4u.php:116
+msgid "Four stages, each with something you can review."
+msgstr ""
+
+#: templates/service-website4u.php:117
+msgid "You are never waiting three weeks to see progress. Each stage ends with a document or a link you approve before the next begins."
+msgstr ""
+
+#: templates/service-website4u.php:124
+msgid "Diagnose and scope"
+msgstr ""
+
+#: templates/service-website4u.php:124
+msgid "Audit of the current site (if any), a short call about customers and competitors, and a written scope with page list and timeline."
+msgstr ""
+
+#: templates/service-website4u.php:125
+msgid "Structure and design"
+msgstr ""
+
+#: templates/service-website4u.php:125
+msgid "Wireframe-level page structure for approval, then visual design for two or three key templates before the rest are built."
+msgstr ""
+
+#: templates/service-website4u.php:126
+msgid "Build and integrate"
+msgstr ""
+
+#: templates/service-website4u.php:126
+msgid "Theme, patterns, content load, CRM wiring, WhatsApp and analytics. Tested on real Android and iOS devices."
+msgstr ""
+
+#: templates/service-website4u.php:127
+msgid "Launch and verify"
+msgstr ""
+
+#: templates/service-website4u.php:127
+msgid "Redirects, sitemap, schema, form delivery and CRM sync all checked live. Then a handover walkthrough for your team."
+msgstr ""
+
+#: templates/service-website4u.php:134
+msgid "Website questions"
+msgstr ""
+
+#: templates/service-website4u.php:141
+msgid "Send us your current site."
+msgstr ""
+
+#: templates/service-website4u.php:142
+msgid "We will tell you what we would change first — speed, structure or capture — and whether a rebuild is actually necessary."
+msgstr ""
+
+#: templates/service-website4u.php:143
+msgid "Request a site review"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:14
+msgid "WhatsApp4U · WhatsApp Business Platform"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:15
+msgid "Meet customers where they already reply."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:16
+msgid "Official WhatsApp Business Platform setup with a verified number, approved template messages, automation and a shared inbox connected to your CRM. No personal phones, no screenshots, no “who replied to this?”"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:18
+msgid "Set up WhatsApp properly"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:19
+msgid "Message us now"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:22
+msgid "Official API — not a grey-market tool"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:23
+msgid "Conversations attached to the lead record"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:24
+msgid "Opt-in only, policy-compliant templates"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:36
+msgid "Enquiries stop living on one person’s phone."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:37
+msgid "When WhatsApp runs on a personal handset, the business loses visibility: nobody knows what was promised, nothing is measured, and enquiries die when someone is on leave."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:44
+msgid "Shared inbox"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:44
+msgid "Two or three people can answer without stepping on each other. Assignment and status live in the CRM."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:45
+msgid "Approved templates"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:45
+msgid "Order updates, appointment reminders and follow-ups sent in your business name, within policy."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:46
+msgid "Automation that helps"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:46
+msgid "Instant acknowledgement, qualification questions and routing — then a human takes over."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:47
+msgid "Actual measurement"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:47
+msgid "Response time, resolution and conversion by source, because the conversation is on the record."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:51
+msgid "Example WhatsApp conversation, illustrative"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:54
+msgid "Your business"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:54
+msgid "Official business account · verified"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:58
+msgid "Hi, do you handle export catalogues with enquiry forms?"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:59
+msgid "Yes. Catalogue pages, product-level enquiry capture, and every enquiry goes to your CRM with the product attached."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:60
+msgid "Rough timeline and what do you need from us?"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:61
+msgid "Product list, photos and your brand details. First version in about three weeks. Shall I book a 20-minute call?"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:62
+msgid "Lead created · source: WhatsApp · assigned to Sales"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:64
+msgid "Sample conversation to show the flow — not a real customer."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:74
+msgid "What we set up"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:75
+msgid "Five pieces, in order."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:76
+msgid "The platform work is unglamorous and specific. Here is exactly what happens between “yes” and your first automated follow-up."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:85
+msgid "1 · Verification"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:86
+msgid "Business profile, number ownership and Meta business verification in your name — not ours."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:90
+msgid "2 · Templates"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:91
+msgid "Approved message templates written to policy: acknowledgement, follow-up, reminder, status update."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:95
+msgid "3 · Flows"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:96
+msgid "Qualification questions, routing rules and handover to a human — with a stop-anything escape."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:100
+msgid "4 · CRM link"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:101
+msgid "Every conversation attached to the lead, including the page the visitor was reading before they clicked."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:105
+msgid "5 · Team training"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:106
+msgid "Who answers what, response-time expectations and what never to send. Recorded for new joiners."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:110
+msgid "Platform costs"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:111
+msgid "Meta charges per conversation category, billed by Meta. We quote setup and automation separately and never hide those fees."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:123
+msgid "Boundaries"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:124
+msgid "What we will not do with WhatsApp."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:125
+msgid "The platform is powerful precisely because people trust it. These limits protect your number and your reputation."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:132
+msgid "No purchased or scraped contact lists"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:133
+msgid "No bulk blasts outside opt-in and template policy"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:134
+msgid "No pretending a bot is a human"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:135
+msgid "No unofficial tools that risk a ban"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:141
+msgid "Where WhatsApp fits your funnel"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:142
+msgid "Stage"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:142
+msgid "How it is used"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:144
+msgid "Enquiry"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:144
+msgid "Click-to-chat from product and service pages, pre-filled with the page context."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:145
+msgid "Two or three questions, then routed to the right person."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:146
+msgid "Follow-up"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:146
+msgid "Reminder after a quote, with a clear opt-out."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:147
+msgid "Support"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:147
+msgid "Order status and appointment updates inside the 24-hour window or by template."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:158
+msgid "WhatsApp questions"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:165
+msgid "Still answering enquiries from a personal phone?"
+msgstr ""
+
+#: templates/service-whatsapp4u.php:166
+msgid "We will map your current WhatsApp flow and show what the official platform would change — including the honest cost of conversation charges."
+msgstr ""
+
+#: templates/service-whatsapp4u.php:167
+msgid "Review my WhatsApp setup"
+msgstr ""
+
+#: templates/services.php:17
+msgid "Five disciplines. One accountable team."
+msgstr ""
+
+#: templates/services.php:18
+msgid "Website, WhatsApp, search, social and email — built as one system rather than five disconnected projects. Start where the problem hurts most; the rest connects later without a rebuild."
+msgstr ""
+
+#: templates/services.php:20
+msgid "Get a free presence review"
+msgstr ""
+
+#: templates/services.php:21
+msgid "See how it connects"
+msgstr ""
+
+#: templates/services.php:24
+msgid "Custom-quoted after a diagnosis, never a template price"
+msgstr ""
+
+#: templates/services.php:26
+msgid "Every enquiry attributed to its source page"
+msgstr ""
+
+#: templates/services.php:34
+msgid "What we do"
+msgstr ""
+
+#: templates/services.php:35
+msgid "Pick the problem, not the package."
+msgstr ""
+
+#: templates/services.php:36
+msgid "Each service page explains the problem it solves, what you actually receive, how it runs and how to start. No jargon, no invented proof."
+msgstr ""
+
+#: templates/services.php:52
+msgid "Most requested"
+msgstr ""
+
+#: templates/services.php:79
+msgid "Why together"
+msgstr ""
+
+#: templates/services.php:80
+msgid "The difference is the hand-offs."
+msgstr ""
+
+#: templates/services.php:81
+msgid "Buy five services separately and you own five hand-offs. Buy them together and the hand-offs disappear: the same enquiry, the same attribution and the same monthly number."
+msgstr ""
+
+#: templates/services.php:88
+msgid "A WhatsApp reply, a form and a call click all attach to the same person, with the page they came from."
+msgstr ""
+
+#: templates/services.php:89
+msgid "One measurement model"
+msgstr ""
+
+#: templates/services.php:89
+msgid "Search impressions, social engagement and email activity reported beside enquiries — not in four disconnected dashboards."
+msgstr ""
+
+#: templates/services.php:90
+msgid "One person accountable"
+msgstr ""
+
+#: templates/services.php:90
+msgid "If something breaks, there is no vendor chain to negotiate. You call us."
+msgstr ""
+
+#: templates/services.php:91
+msgid "Add later without rebuilding"
+msgstr ""
+
+#: templates/services.php:91
+msgid "The architecture is the same whether you start with a site or with search work."
+msgstr ""
+
+#: templates/services.php:95
+msgid "How the services share one lead record"
+msgstr ""
+
+#: templates/services.php:96
+msgid "Shared lead record"
+msgstr ""
+
+#: templates/services.php:98
+msgid "Page, form, source URL"
+msgstr ""
+
+#: templates/services.php:99
+msgid "Conversation history"
+msgstr ""
+
+#: templates/services.php:100
+msgid "Query and landing page"
+msgstr ""
+
+#: templates/services.php:101
+msgid "Campaign and creative"
+msgstr ""
+
+#: templates/services.php:102
+msgid "Opens, clicks, replies"
+msgstr ""
+
+#: templates/services.php:106
+msgid "CRM — attributed, assigned, followed up"
+msgstr ""
+
+#: templates/services.php:117
+msgid "How engagements start"
+msgstr ""
+
+#: templates/services.php:118
+msgid "Three honest ways in."
+msgstr ""
+
+#: templates/services.php:123
+msgid "A review"
+msgstr ""
+
+#: templates/services.php:124
+msgid "We look at speed, plugin load, search visibility and where enquiries are being lost, then tell you what we would fix first — even if that is nothing we sell."
+msgstr ""
+
+#: templates/services.php:125
+msgid "Book a review"
+msgstr ""
+
+#: templates/services.php:129
+msgid "A single fix"
+msgstr ""
+
+#: templates/services.php:130
+msgid "One landing page, one integration, one speed problem. Fixed-scope work with a fixed price, so you can judge us on a small job first."
+msgstr ""
+
+#: templates/services.php:131
+msgid "See custom work"
+msgstr ""
+
+#: templates/services.php:135
+msgid "A connected programme"
+msgstr ""
+
+#: templates/services.php:136
+msgid "Site, messaging, search and nurture running together with monthly reporting. A roadmap you approve, not a retainer you forget."
+msgstr ""
+
+#: templates/services.php:137
+msgid "See plan shapes"
+msgstr ""
+
+#: templates/services.php:145
+msgid "Questions about working with us"
+msgstr ""
+
+#: templates/services.php:151
+msgid "Not sure which service you need?"
+msgstr ""
+
+#: templates/services.php:152
+msgid "Describe the symptom — slow pages, leads going cold, invisible on search. We will name the cause and the cheapest honest fix."
+msgstr ""
+
+#: templates/technology.php:15
+msgid "Boring stack. Deliberate engineering. Fast pages."
+msgstr ""
+
+#: templates/technology.php:16
+msgid "WordPress, custom themes, first-party plugins, self-hosted fonts and no third-party CDN. Every figure on this page is labelled illustrative because it shows the engineering model, not a client’s analytics."
+msgstr ""
+
+#: templates/technology.php:19
+#: templates/technology.php:159
+msgid "Talk to an engineer"
+msgstr ""
+
+#: templates/technology.php:20
+msgid "Read the no-plugin argument"
+msgstr ""
+
+#: templates/technology.php:23
+msgid "PHP 8.2+, WordPress 6.5+"
+msgstr ""
+
+#: templates/technology.php:24
+msgid "No page builder, no jQuery, no icon CDN"
+msgstr ""
+
+#: templates/technology.php:25
+msgid "Budgets measured, not estimated"
+msgstr ""
+
+#: templates/technology.php:36
+msgid "The model"
+msgstr ""
+
+#: templates/technology.php:37
+msgid "Everything is measured against the same budget."
+msgstr ""
+
+#: templates/technology.php:39
+msgid "All figures on this page are illustrative"
+msgstr ""
+
+#: templates/technology.php:46
+#: templates/technology.php:51
+msgid "gzipped, budget"
+msgstr ""
+
+#: templates/technology.php:56
+msgid "target, mobile"
+msgstr ""
+
+#: templates/technology.php:59
+msgid "CLS"
+msgstr ""
+
+#: templates/technology.php:61
+msgid "no layout shift"
+msgstr ""
+
+#: templates/technology.php:67
+msgid "Illustrative page weight by template"
+msgstr ""
+
+#: templates/technology.php:68
+msgid "KB, first load"
+msgstr ""
+
+#: templates/technology.php:89
+msgid "Representative weight for a custom build of this theme, measured with caching enabled. Your content will differ."
+msgstr ""
+
+#: templates/technology.php:97
+msgid "The stack"
+msgstr ""
+
+#: templates/technology.php:98
+msgid "Chosen for longevity, not novelty."
+msgstr ""
+
+#: templates/technology.php:99
+msgid "Every choice below has a maintenance cost. We only take it on when the benefit outlives the trend."
+msgstr ""
+
+#: templates/technology.php:104
+msgid "Layer"
+msgstr ""
+
+#: templates/technology.php:105
+msgid "What we use"
+msgstr ""
+
+#: templates/technology.php:106
+msgid "Why"
+msgstr ""
+
+#: templates/technology.php:108
+msgid "CMS"
+msgstr ""
+
+#: templates/technology.php:108
+msgid "WordPress 6.5+"
+msgstr ""
+
+#: templates/technology.php:108
+msgid "Your team already knows it; hiring is easy; no licence."
+msgstr ""
+
+#: templates/technology.php:109
+msgid "Theme"
+msgstr ""
+
+#: templates/technology.php:109
+msgid "Custom, theme.json + PHP templates"
+msgstr ""
+
+#: templates/technology.php:109
+msgid "Design tokens in one file, no builder markup to fight."
+msgstr ""
+
+#: templates/technology.php:110
+msgid "Features"
+msgstr ""
+
+#: templates/technology.php:110
+msgid "First-party plugin (build4u-core)"
+msgstr ""
+
+#: templates/technology.php:110
+msgid "Only the modules in scope; no third-party update roulette."
+msgstr ""
+
+#: templates/technology.php:111
+msgid "JavaScript"
+msgstr ""
+
+#: templates/technology.php:111
+msgid "Vanilla ES modules"
+msgstr ""
+
+#: templates/technology.php:111
+msgid "No jQuery, no framework runtime, no build step required."
+msgstr ""
+
+#: templates/technology.php:112
+msgid "Fonts"
+msgstr ""
+
+#: templates/technology.php:112
+msgid "Self-hosted WOFF2 subsets"
+msgstr ""
+
+#: templates/technology.php:112
+msgid "Two families, four weights, no Google Fonts request."
+msgstr ""
+
+#: templates/technology.php:113
+msgid "Images"
+msgstr ""
+
+#: templates/technology.php:113
+msgid "WebP / AVIF with srcset"
+msgstr ""
+
+#: templates/technology.php:113
+msgid "Right-sized per viewport, dimensions always declared."
+msgstr ""
+
+#: templates/technology.php:114
+msgid "Native + REST lead API"
+msgstr ""
+
+#: templates/technology.php:114
+msgid "No third-party form script on your page."
+msgstr ""
+
+#: templates/technology.php:115
+msgid "Direct gateway modules"
+msgstr ""
+
+#: templates/technology.php:115
+msgid "Razorpay, PayU, Stripe, Cashfree — no cart engine."
+msgstr ""
+
+#: templates/technology.php:125
+msgid "Fewer doors. Fewer keys."
+msgstr ""
+
+#: templates/technology.php:126
+msgid "Most compromised SME sites are not targeted — they are scanned. A site with twenty plugins has twenty update streams and twenty chances to be running something abandoned. Reducing that surface is the single highest-value security decision most businesses can make."
+msgstr ""
+
+#: templates/technology.php:127
+msgid "We also do the unglamorous things: escaped output everywhere, nonce-checked forms, prepared queries, capability checks, rate limits and no secrets in the repository."
+msgstr ""
+
+#: templates/technology.php:131
+msgid "Zero third-party plugin dependency for core features"
+msgstr ""
+
+#: templates/technology.php:132
+msgid "Nonce + honeypot + time trap on every form"
+msgstr ""
+
+#: templates/technology.php:133
+msgid "Rate-limited lead endpoint"
+msgstr ""
+
+#: templates/technology.php:134
+msgid "Sanitised input, escaped output, prepared SQL"
+msgstr ""
+
+#: templates/technology.php:135
+msgid "Consent recorded with a timestamp"
+msgstr ""
+
+#: templates/technology.php:136
+msgid "No external CDN or font request on any page"
+msgstr ""
+
+#: templates/technology.php:148
+msgid "What we do not claim."
+msgstr ""
+
+#: templates/technology.php:149
+msgid "We do not claim a Lighthouse score is guaranteed on your hosting, because third-party scripts, hosting configuration and content all affect it. We do commit to the budget, measure the templates we build, and tell you what changed the number. Performance reports are shared with the monthly summary."
+msgstr ""
+
+#: templates/technology.php:157
+msgid "Want the technical detail before you commit?"
+msgstr ""
+
+#: templates/technology.php:158
+msgid "Ask us for the architecture, the budget and the security notes. We would rather answer hard questions now than during a rebuild."
+msgstr ""
+
+#: templates/terms.php:21
+msgid "Terms of Use"
+msgstr ""
+
+#: templates/terms.php:22
+msgid "The terms for using this website, and the basis on which we quote and deliver work. Plain language, with the boundaries stated up front."
+msgstr ""
+
+#: templates/terms.php:25
+msgid "Governed by Indian law"
+msgstr ""
+
+#: templates/terms.php:36
+msgid "Using this site"
+msgstr ""
+
+#: templates/terms.php:37
+msgid "Content and intellectual property"
+msgstr ""
+
+#: templates/terms.php:38
+msgid "Quotes and proposals"
+msgstr ""
+
+#: templates/terms.php:39
+msgid "Delivery and responsibilities"
+msgstr ""
+
+#: templates/terms.php:40
+msgid "Third-party platforms"
+msgstr ""
+
+#: templates/terms.php:41
+msgid "No ranking guarantees"
+msgstr ""
+
+#: templates/terms.php:42
+msgid "Liability and termination"
+msgstr ""
+
+#: templates/terms.php:43
+msgid "Governing law"
+msgstr ""
+
+#: templates/terms.php:50
+msgid "These terms are a working draft prepared for review by legal counsel. Signed project proposals and agreements take precedence over this page where they differ."
+msgstr ""
+
+#: templates/terms.php:53
+msgid "1. Using this site"
+msgstr ""
+
+#: templates/terms.php:54
+msgid "This website is operated by ASRSBot Technology, trading as Build4U. By using it you accept these terms. If you do not accept them, please do not use the site."
+msgstr ""
+
+#: templates/terms.php:55
+msgid "You agree not to attempt to disrupt the site, submit false enquiries, scrape content at volume, or use the site to distribute unlawful material."
+msgstr ""
+
+#: templates/terms.php:57
+msgid "2. Content and intellectual property"
+msgstr ""
+
+#: templates/terms.php:58
+msgid "The text, layout, code and graphics on this site are the property of ASRSBot Technology unless stated otherwise. You may read, quote briefly with attribution and link to pages. You may not republish substantial portions commercially without written permission."
+msgstr ""
+
+#: templates/terms.php:59
+msgid "Client work is shown only with permission. Where a project is described without a client name, it is an illustrative pattern rather than a claim about a specific client."
+msgstr ""
+
+#: templates/terms.php:60
+msgid "On payment in full for a project, ownership of the custom theme, custom plugin code and content we produced for you transfers to you, except for pre-existing tools, libraries and general techniques we reuse across projects, which remain ours and are licensed to you for use on the delivered site."
+msgstr ""
+
+#: templates/terms.php:62
+msgid "3. Quotes and proposals"
+msgstr ""
+
+#: templates/terms.php:64
+msgid "Prices on this site are not published because scope varies. A written proposal states the scope, the deliverables, the timeline and the price."
+msgstr ""
+
+#: templates/terms.php:65
+msgid "Proposals are valid for 30 days unless stated otherwise."
+msgstr ""
+
+#: templates/terms.php:66
+msgid "Third-party charges — hosting, WhatsApp conversation fees, email sending, payment gateway fees and advertising — are billed by those providers and are not included unless the proposal says so."
+msgstr ""
+
+#: templates/terms.php:67
+msgid "Work outside the agreed scope is quoted separately before it starts. We will not surprise you with an invoice for work you did not approve."
+msgstr ""
+
+#: templates/terms.php:70
+msgid "4. Delivery and responsibilities"
+msgstr ""
+
+#: templates/terms.php:71
+msgid "We commit to the deliverables and dates in the proposal, provided you supply content, approvals and access when needed. Timelines assume feedback within five working days at each review stage."
+msgstr ""
+
+#: templates/terms.php:73
+msgid "You are responsible for the accuracy of the content you supply and for holding the rights to images, logos and text you give us."
+msgstr ""
+
+#: templates/terms.php:74
+msgid "You are responsible for keeping your hosting, domain and platform accounts active and paid."
+msgstr ""
+
+#: templates/terms.php:75
+msgid "You are responsible for the legality of your own business claims, offers and disclaimers."
+msgstr ""
+
+#: templates/terms.php:76
+msgid "Post-launch support covers defects in what we built. New features and content changes are quoted separately."
+msgstr ""
+
+#: templates/terms.php:79
+msgid "5. Third-party platforms"
+msgstr ""
+
+#: templates/terms.php:80
+msgid "Some services depend on platforms we do not control — Meta for WhatsApp, hosting providers, payment gateways, search engines and email providers. Their policies, pricing, approval processes and outages are outside our control. We will tell you what is required and help you meet it, but we cannot guarantee a platform’s approval decision, uptime or pricing."
+msgstr ""
+
+#: templates/terms.php:82
+msgid "6. No ranking guarantees"
+msgstr ""
+
+#: templates/terms.php:83
+msgid "We do not guarantee search rankings, traffic volumes, conversion rates or revenue. Search results depend on competition, search-engine behaviour and factors outside any agency’s control. We commit to research, implementation quality and honest monthly reporting, and we will tell you when a target is unrealistic before you commit budget."
+msgstr ""
+
+#: templates/terms.php:84
+msgid "Similarly, we do not guarantee specific performance scores on third-party testing tools. We build to a stated performance budget and report what we measure."
+msgstr ""
+
+#: templates/terms.php:86
+msgid "7. Liability and termination"
+msgstr ""
+
+#: templates/terms.php:87
+msgid "Services are provided with reasonable skill and care. To the extent permitted by law, our total liability for any claim arising from a project is limited to the fees paid for the specific service giving rise to the claim. We are not liable for indirect or consequential loss, including lost profit or lost data, except where the law does not allow that exclusion."
+msgstr ""
+
+#: templates/terms.php:88
+msgid "Either party may end an engagement with 30 days’ written notice. Fees for work completed up to that date remain payable, and we will hand over credentials, files and documentation for what has been delivered."
+msgstr ""
+
+#: templates/terms.php:90
+msgid "8. Governing law and contact"
+msgstr ""
+
+#: templates/terms.php:91
+msgid "These terms are governed by the laws of India, and disputes are subject to the jurisdiction of the courts at Kanpur, Uttar Pradesh."
+msgstr ""
+
+#: templates/terms.php:92
+msgid "Questions about these terms: %1$s, or email <a href=\"mailto:%2$s\">%2$s</a>."
+msgstr ""
+
+#: templates/thank-you.php:23
+msgid "Thank you — your enquiry is with us."
+msgstr ""
+
+#: templates/thank-you.php:23
+msgid "That did not go through."
+msgstr ""
+
+#: templates/thank-you.php:28
+msgid "What happens next"
+msgstr ""
+
+#: templates/thank-you.php:30
+msgid "A person reads it"
+msgstr ""
+
+#: templates/thank-you.php:30
+msgid "Not a queue, not a bot. Usually within one business day."
+msgstr ""
+
+#: templates/thank-you.php:31
+msgid "We reply on your preferred channel"
+msgstr ""
+
+#: templates/thank-you.php:31
+msgid "Email, call or WhatsApp — whichever you selected."
+msgstr ""
+
+#: templates/thank-you.php:32
+msgid "You get a straight answer"
+msgstr ""
+
+#: templates/thank-you.php:32
+msgid "What we would fix first, what it involves, and whether we are the right fit."
+msgstr ""
+
+#: templates/thank-you.php:39
+msgid "WhatsApp us now"
+msgstr ""
+
+#: templates/thank-you.php:40
+msgid "Back to services"
+msgstr ""
+
+#: templates/thank-you.php:45
+msgid "Or call"
+msgstr ""
+
+#: templates/thank-you.php:47
+msgid "during 10:00–19:00 IST, Mon–Sat."
+msgstr ""
+
+#: templates/work.php:15
+msgid "We will not invent a case study. Here is our standard instead."
+msgstr ""
+
+#: templates/work.php:16
+msgid "Client names, quotations and results appear here only with written permission, with the starting point and the method explained. Until then this page documents how we report work — and the engagement patterns we are built for."
+msgstr ""
+
+#: templates/work.php:18
+#: templates/work.php:130
+msgid "Discuss your project"
+msgstr ""
+
+#: templates/work.php:19
+msgid "See our services"
+msgstr ""
+
+#: templates/work.php:28
+msgid "The story standard"
+msgstr ""
+
+#: templates/work.php:29
+msgid "Four things every published story must contain."
+msgstr ""
+
+#: templates/work.php:30
+msgid "If we cannot fill these in honestly, the story does not go on the site. A number without its starting point is marketing, not evidence."
+msgstr ""
+
+#: templates/work.php:33
+msgid "Challenge"
+msgstr ""
+
+#: templates/work.php:33
+msgid "What was actually getting in the way, in the client’s words."
+msgstr ""
+
+#: templates/work.php:34
+msgid "Approach"
+msgstr ""
+
+#: templates/work.php:34
+msgid "What we changed and why — including what we deliberately did not do."
+msgstr ""
+
+#: templates/work.php:35
+msgid "Evidence"
+msgstr ""
+
+#: templates/work.php:35
+msgid "What can be measured, over what period, from which tool."
+msgstr ""
+
+#: templates/work.php:36
+msgid "Approval"
+msgstr ""
+
+#: templates/work.php:36
+msgid "Written permission for the name, the quote and any figure published."
+msgstr ""
+
+#: templates/work.php:45
+msgid "Engagement patterns"
+msgstr ""
+
+#: templates/work.php:46
+msgid "The situations we are usually called into."
+msgstr ""
+
+#: templates/work.php:47
+msgid "These are illustrative patterns based on the kinds of businesses we work with — not client case studies, and not results. When approved stories exist, they will sit above this section with the client’s name."
+msgstr ""
+
+#: templates/work.php:52
+msgid "Manufacturer"
+msgstr ""
+
+#: templates/work.php:53
+msgid "A catalogue site that stopped converting"
+msgstr ""
+
+#: templates/work.php:55
+#: templates/work.php:68
+#: templates/work.php:81
+msgid "Typical starting point"
+msgstr ""
+
+#: templates/work.php:56
+msgid "Product pages that look like a PDF, no enquiry capture per product, forms going to a shared inbox."
+msgstr ""
+
+#: templates/work.php:57
+#: templates/work.php:70
+#: templates/work.php:83
+msgid "What we would build"
+msgstr ""
+
+#: templates/work.php:58
+msgid "Catalogue templates with per-product enquiry, spec tables, WhatsApp click and a lead record that names the product."
+msgstr ""
+
+#: templates/work.php:59
+#: templates/work.php:72
+#: templates/work.php:85
+msgid "How it is judged"
+msgstr ""
+
+#: templates/work.php:60
+msgid "Product-level enquiries per month and first-response time — not page views."
+msgstr ""
+
+#: templates/work.php:65
+msgid "Professional firm"
+msgstr ""
+
+#: templates/work.php:66
+msgid "Expertise nobody can find"
+msgstr ""
+
+#: templates/work.php:69
+msgid "A five-page site, no writing, rankings only for the firm’s own name."
+msgstr ""
+
+#: templates/work.php:71
+msgid "Query research, service pages per intent, and a content cadence the partners can sustain."
+msgstr ""
+
+#: templates/work.php:73
+msgid "Impressions and enquiries on non-brand queries over 6–12 months."
+msgstr ""
+
+#: templates/work.php:78
+msgid "Trader / e-commerce"
+msgstr ""
+
+#: templates/work.php:79
+msgid "A heavy store for a simple catalogue"
+msgstr ""
+
+#: templates/work.php:82
+msgid "WooCommerce installed for a catalogue with a handful of orders a week."
+msgstr ""
+
+#: templates/work.php:84
+msgid "A catalogue with WhatsApp ordering where card checkout is not essential — or a lean store if it is."
+msgstr ""
+
+#: templates/work.php:86
+msgid "Completed orders and time-to-first-response on WhatsApp."
+msgstr ""
+
+#: templates/work.php:99
+msgid "What we will not publish"
+msgstr ""
+
+#: templates/work.php:100
+msgid "Short list. Non-negotiable."
+msgstr ""
+
+#: templates/work.php:101
+msgid "It is easy to look impressive with borrowed proof. It is harder — and more useful — to be trusted."
+msgstr ""
+
+#: templates/work.php:108
+msgid "Client logos without written permission"
+msgstr ""
+
+#: templates/work.php:109
+msgid "Metrics without a starting point or period"
+msgstr ""
+
+#: templates/work.php:110
+msgid "“Up by 300%” claims with no measurement basis"
+msgstr ""
+
+#: templates/work.php:111
+msgid "Testimonials written by us and attributed to a client"
+msgstr ""
+
+#: templates/work.php:112
+msgid "Awards or certifications we have not received"
+msgstr ""
+
+#: templates/work.php:118
+msgid "“Ask any agency for the starting number. If they only show the ending one, the story is decoration.”"
+msgstr ""
+
+#: templates/work.php:119
+msgid "Our internal rule for publishing work"
+msgstr ""
+
+#: templates/work.php:128
+msgid "Want a project assessed the same way?"
+msgstr ""
+
+#: templates/work.php:129
+msgid "Tell us the starting point — traffic, enquiries, response times. We will tell you what we would measure before promising anything."
+msgstr ""

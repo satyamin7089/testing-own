@@ -1,0 +1,233 @@
+/* Build4U — technology page */
+.tech-analytics {
+	background: var(--g-navy);
+	color: var(--c-on-dark);
+	position: relative;
+	overflow: hidden;
+	isolation: isolate;
+}
+
+.tech-analytics::before {
+	content: "";
+	position: absolute;
+	inset: -40% -10% auto auto;
+	width: 640px;
+	height: 640px;
+	background: radial-gradient(50% 50% at 50% 50%, rgba(37, 99, 235, 0.3), transparent 70%);
+	z-index: -1;
+}
+
+.tech-analytics__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--s-4);
+	margin-bottom: var(--s-6);
+}
+
+.tech-analytics__head h2 {
+	color: #fff;
+	font-size: var(--fs-h2);
+	margin: 0;
+	max-width: 22ch;
+}
+
+.tech-kpis {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--s-3);
+	margin-bottom: var(--s-6);
+}
+
+.tech-kpi {
+	display: grid;
+	gap: 2px;
+	padding: var(--s-4);
+	border-radius: var(--radius-md);
+	background: rgba(255, 255, 255, 0.05);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.tech-kpi span {
+	font-size: 0.6875rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--c-on-dark-soft);
+}
+
+.tech-kpi strong {
+	font-family: var(--font-display);
+	font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem);
+	color: #fff;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+}
+
+.tech-kpi small {
+	font-size: 0.6875rem;
+	color: var(--c-muted-soft);
+}
+
+.tech-chart {
+	padding: var(--s-5);
+	border-radius: var(--radius-xl);
+	background: rgba(255, 255, 255, 0.04);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.tech-chart__head {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--s-3);
+	margin-bottom: var(--s-4);
+	font-size: 0.6875rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--c-on-dark-soft);
+}
+
+.tech-chart__body {
+	display: grid;
+	gap: var(--s-3);
+}
+
+.tech-bar {
+	display: grid;
+	grid-template-columns: 92px minmax(0, 1fr) 64px;
+	align-items: center;
+	gap: var(--s-3);
+	font-size: 0.75rem;
+	color: var(--c-on-dark-soft);
+}
+
+.tech-bar__label {
+	font-family: var(--font-display);
+	color: #fff;
+}
+
+.tech-bar__track {
+	height: 10px;
+	border-radius: 5px;
+	background: rgba(255, 255, 255, 0.08);
+	overflow: hidden;
+}
+
+.tech-bar__track i {
+	display: block;
+	height: 100%;
+	width: var(--w);
+	border-radius: 5px;
+	background: linear-gradient(90deg, #2563eb, #22d3ee);
+}
+
+.tech-bar__hint {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+	color: var(--c-muted-soft);
+}
+
+.tech-chart__foot {
+	margin: var(--s-3) 0 0;
+	font-size: 0.6875rem;
+	color: var(--c-muted-soft);
+}
+
+@media (max-width: 860px) {
+	.tech-kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.tech-bar {
+		grid-template-columns: 74px minmax(0, 1fr) 56px;
+	}
+}
+
+/* Stack table */
+.stack-table {
+	border-radius: var(--radius-lg);
+	background: var(--g-panel);
+	box-shadow: var(--shadow-soft), inset 0 1px 0 #fff;
+	overflow: hidden;
+}
+
+.stack-row {
+	display: grid;
+	grid-template-columns: 140px 240px minmax(0, 1fr);
+	gap: var(--s-4);
+	padding: var(--s-4) var(--s-5);
+	font-size: 0.875rem;
+	align-items: baseline;
+}
+
+.stack-row + .stack-row {
+	box-shadow: inset 0 1px 0 rgba(11, 18, 32, 0.055);
+}
+
+.stack-row--head {
+	background: rgba(234, 242, 254, 0.65);
+	font-family: var(--font-display);
+	font-size: 0.6875rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--c-muted);
+}
+
+.stack-row > span:first-child {
+	font-family: var(--font-display);
+	font-weight: 600;
+	color: var(--c-navy-900);
+}
+
+.stack-row--head > span {
+	font-weight: 600;
+	color: var(--c-muted);
+}
+
+.stack-row > span:last-child {
+	color: var(--c-muted);
+}
+
+@media (max-width: 860px) {
+	.stack-row {
+		grid-template-columns: 1fr;
+		gap: 2px;
+	}
+	.stack-row--head {
+		display: none;
+	}
+	.stack-row > span:first-child {
+		font-size: 0.6875rem;
+		text-transform: uppercase;
+		letter-spacing: 0.07em;
+		color: var(--c-muted-soft);
+	}
+}
+
+/* Note */
+.tech-note {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: var(--s-4);
+	padding: clamp(24px, 3vw, 40px);
+	border-radius: var(--radius-xl);
+	background: linear-gradient(150deg, #fff, #eef5ff);
+	box-shadow: var(--shadow-raised), inset 0 1px 0 #fff;
+}
+
+.tech-note > .icon {
+	width: 26px;
+	height: 26px;
+	color: var(--c-blue-700);
+	margin-top: 2px;
+}
+
+.tech-note h2 {
+	font-size: var(--fs-h3);
+	margin-bottom: var(--s-2);
+}
+
+.tech-note p {
+	margin: 0;
+	color: var(--c-muted);
+	max-width: 74ch;
+}
