@@ -216,6 +216,11 @@ function b4u_template_key() {
 	if ( is_singular( 'post' ) ) {
 		return 'single';
 	}
+	// A front page without an assigned template is always the homepage layer,
+	// whatever the page slug happens to be.
+	if ( is_front_page() && ! is_page_template() ) {
+		return 'home';
+	}
 	if ( is_home() ) {
 		return 'blog';
 	}

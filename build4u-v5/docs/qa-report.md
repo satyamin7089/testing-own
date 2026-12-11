@@ -60,7 +60,9 @@ Script for the overflow sweep (run in the browser console on each template):
 6. `inc/seo.php` — thank-you page was indexable; now `noindex, follow` and excluded from the sitemap along with privacy and terms.
 7. `inc/seo.php` — legacy URL map documented but missing; `b4u_handle_legacy_redirects()` added (22 aliases, 301).
 8. SEO meta description was 156 characters; trimmed to 155.
-9. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
+9. **`b4u_template_key()` was declared twice** — in `functions.php` and in `inc/helpers.php`; PHP raised `Fatal error: Cannot redeclare b4u_template_key()` on every request after activation. The duplicate in `functions.php` was removed. The earlier duplicate scan had run before the second definition existed, which is why it passed; the scan now covers the whole theme and plugin and reports 105 functions with 0 duplicates.
+10. Every WordPress function called from the theme and plugin was checked against WordPress 6.7.1 core source (4,293 functions indexed): 0 undefined calls, 0 collisions with core function names.
+11. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
 
 ## 4. Accessibility engineering already in the code (to be verified above)
 
