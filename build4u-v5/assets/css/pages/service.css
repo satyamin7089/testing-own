@@ -767,3 +767,37 @@
 		grid-template-columns: 1fr;
 	}
 }
+
+/* Sections that are introduced by a two-column header block */
+.approval-flow__copy {
+	display: grid;
+	gap: var(--s-2);
+	align-content: start;
+	max-width: 42ch;
+}
+
+.approval-flow__copy h2 {
+	margin: 0;
+	font-size: var(--fs-h2);
+	max-width: 20ch;
+}
+
+.approval-flow__copy p {
+	margin: 0;
+	color: var(--c-muted);
+	font-size: 0.9375rem;
+}
+
+.seo-stages-head {
+	margin-bottom: var(--s-6);
+}
+
+.seo-stages-head .section-head {
+	margin-bottom: 0;
+}
+
+@media (max-width: 860px) {
+	.approval-flow__copy {
+		max-width: none;
+	}
+}

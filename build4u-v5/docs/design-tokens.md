@@ -25,10 +25,22 @@ Elevation is ambient, never a hard 1px rule: `--shadow-soft`, `--shadow-raised`,
 
 ## Type
 
-* Display/headings: **Inter** 600–700, self-hosted WOFF2, `--fs-display` → `--fs-h4` all `clamp()`.
-* Body: **IBM Plex Sans** 400–500, `--fs-body` 17px, `--fs-lead` for intros.
-* Technical labels: `--font-mono` for numbers in dashboards and code samples.
-* Seven `@font-face` declarations, `font-display: swap`, two preloaded (`inter-600`, `plex-400`).
+* **IBM Plex Sans only** — display, headings, body and UI. Four weights (400/500/600/700), all self-hosted WOFF2, `font-display: swap`.
+* `--fs-display` → `--fs-h4` are `clamp()`; body copy is 17px with `--fs-lead` for intros.
+* Technical figures use the system monospace stack (`--font-mono`) — no extra font request.
+* Two fonts preload (`plex-600`, `plex-400`); 100 KB of font files total.
+
+## Artwork
+
+Three generated brand visuals, abstract only (no photography, no devices, no people), each in three widths:
+
+| File | Used on | Size |
+|------|---------|------|
+| `hero-glass-{600,860,1180}.webp` | Homepage hero (`fetchpriority="high"`) | 26 / 45 / 72 KB |
+| `orbs-{520,760,1120}.webp` | Featured service card | 12 / 21 / 35 KB |
+| `mesh-{720,1080,1600}.webp` | Every page banner, the "system" band and closing bands | 6 / 14 / 35 KB |
+
+They carry the palette directly, so the hero has real visual weight without a single stock image or mockup.
 
 ## Space, radius, motion
 

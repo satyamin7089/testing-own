@@ -102,14 +102,6 @@ function b4u_whatsapp_url() {
 	return 'https://wa.me/917007607191?text=Hello%2C%20I%27d%20like%20to%20discuss%20digital%20services%20for%20my%20business.';
 }
 
-/**
- * Is the companion plugin active?
- *
- * @return bool
- */
-function b4u_core_active() {
-	return defined( 'BUILD4U_CORE_VERSION' );
-}
 
 /**
  * The five services. Copy is authored for this theme; no invented proof.
@@ -412,7 +404,7 @@ function b4u_page_hero( $args = array() ) {
 			<?php if ( $args['crumbs'] ) : ?>
 				<?php b4u_breadcrumbs(); ?>
 			<?php endif; ?>
-			<div class="page-hero__grid">
+			<div class="page-hero__grid<?php echo empty( $args['aside'] ) ? '' : ' page-hero__grid--split'; ?>">
 				<div class="page-hero__copy">
 					<?php if ( $args['eyebrow'] ) : ?>
 						<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $args['eyebrow'] ); ?></p>

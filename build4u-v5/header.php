@@ -14,6 +14,7 @@ defined( 'ABSPATH' ) || exit;
 <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
+<script>document.documentElement.className += ' js';</script>
 <?php wp_body_open(); ?>
 <?php b4u_sprite(); ?>
 <a class="skip-link" href="#main-content"><?php esc_html_e( 'Skip to content', 'build4u' ); ?></a>
