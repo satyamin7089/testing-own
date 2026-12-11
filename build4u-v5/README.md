@@ -4,7 +4,7 @@ A complete, installable WordPress theme for **Build4U.in**, owned and operated b
 
 > One digital partner. Everything connected.
 
-No page builder. No jQuery. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and a lead pipeline that keeps working when the CRM does not.
+No page builder. No jQuery. **No companion plugin required** — the theme is self-contained. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and generated brand artwork instead of stock imagery.
 
 ---
 
@@ -15,19 +15,18 @@ No page builder. No jQuery. No third-party plugins for forms, SEO, schema, slide
 | WordPress | 6.5 or newer |
 | PHP | 8.2 or newer |
 | MySQL / MariaDB | 5.7 / 10.4 or newer |
-| Companion plugin | `build4u-core` 1.0.0 (included in the release ZIP) |
+| Companion plugin | none — the theme is standalone |
 | Build tools | none — no npm, no asset pipeline at runtime |
 
 ## 2. Install
 
-1. Upload `build4u-v5.zip` to **Appearance → Themes → Add New → Upload**, activate.
-2. Upload `build4u-core.zip` to **Plugins → Add New → Upload**, activate.
-3. **Permalinks** → choose *Post name* and save (this also flushes rewrite rules).
-4. **Build4U Core → Import demo content** (or `wp build4u seed`). This creates the 15 pages with the correct templates, the primary menu, the five services, three plans, FAQ records and three blog drafts. Existing content is never overwritten.
-5. **Settings → Reading**: confirm *Your homepage displays* → *A static page* → **Home** (the importer sets this).
-6. **Appearance → Menus**: the importer assigns *Build4U Primary* to the `primary` location; adjust as needed.
-7. **Appearance → Customize → Site Identity**: upload the site icon (render `b4u_mark_svg()` or `assets/icons/favicon.svg` to a 512×512 PNG).
-8. Optional: **Build4U Core** → paste the CRM webhook URL and bearer token. Until then, enquiries are queued and emailed, so nothing is lost.
+1. Upload `build4u-v5.zip` to **Appearance → Themes → Add New → Upload**, activate. That is the whole installation.
+2. **Permalinks** → choose *Post name* and save (this also flushes rewrite rules).
+3. Create the pages listed in `docs/site-map.md` and assign each template (Pages → Add New → Page Attributes → Template). Content is written inside the templates, so a new page renders finished copy immediately.
+4. **Settings → Reading**: confirm *Your homepage displays* → *A static page* → **Home** (the importer sets this).
+5. **Appearance → Menus**: the importer assigns *Build4U Primary* to the `primary` location; adjust as needed.
+6. **Appearance → Customize → Site Identity**: upload the site icon (render `b4u_mark_svg()` or `assets/icons/favicon.svg` to a 512×512 PNG).
+7. Send a test enquiry from `/contact/` and confirm the email arrives. Enquiries are stored locally and emailed via `wp_mail`; no external CRM is connected.
 
 ## 3. File tree
 
@@ -106,52 +105,38 @@ URLs are resolved through `b4u_page_map()`; if a page is renamed, internal links
 
 Light-first: about 70% light surfaces, 30% deep navy. White/ice background, navy `#0b1220`–`#0f1b2d`, electric blue `#2563eb`, cyan `#06b6d4`. Elevation replaces borders: three shadows plus one glow, no 1px rule used as a primary separator.
 
-* Type: **Inter** for display and headings, **IBM Plex Sans** for body, both self-hosted (400/500/600/700 where used), `clamp()` scale from `--fs-h4` to `--fs-display`.
+* Type: **IBM Plex Sans only** — display, body and UI — self-hosted at 400/500/600/700, with `clamp()` from `--fs-h4` to `--fs-display`. System monospace for technical figures. No second typeface, no webfont CDN.
 * Layout: 12 columns, max 1240px, one `--gutter` (24 / 20 / 16), spacing on the 4–128 scale only, radii 12/16/24/32 + pill.
 * Breakpoints: 480, 768, 860, 1024, 1200. The sticky split column is measured and disabled below 961px.
 * Icon system: one inline sprite, 39 symbols, 24×24 viewBox, `stroke: currentColor`.
 * Motion: 120/180/320ms on `cubic-bezier(.22,.61,.36,1)`, transform and opacity only, all of it removed under `prefers-reduced-motion: reduce`.
 
+* Graphics: three generated brand artworks (`hero-glass-*.webp`, `orbs-*.webp`, `mesh-*.webp`) in the electric-blue/cyan palette, used as the hero visual, the service feature card and the dark band backgrounds. Abstract only — no stock photography, no device or human mockups.
+
 Full detail in [`docs/design-tokens.md`](docs/design-tokens.md).
 
 ## 6. The mega menu
 
-Full-width panel, max 1240px, radius 24, ice tint, glow edge. Rail (~34%) with the five services, preview (~42%) with an abstract SVG and benefit copy, utility column (~24%) with Solutions and Resources, and a bottom bar carrying the free review CTA and WhatsApp link. 120ms hover intent, click/Enter/Space to open, Esc and focus-out to close, arrow keys inside the rail, ArrowRight into the preview, never a focus trap on desktop; the mobile drawer is a different component with a trap, scroll lock and back-button close. Markup is rendered once, so opening the panel causes no layout shift.
+**Half-width panel** — `min(660px, 50vw − 16px)`, radius 24, ice tint, glow edge, anchored to the right edge of the header. Two columns: five services (icon, name, one-line benefit, chevron) plus "All services", then Solutions and Resources. Nothing scrolls inside it: eight links and five services fit in ~470px of height, and every item is a real `<a>` so one click always lands.
+
+Opens after 110ms hover intent, or on click/Enter/Space; ArrowDown opens and focuses the first link; Esc closes and returns focus; outside click and focus-out close; Tab leaves naturally (no desktop trap). The mobile drawer is a separate component with a focus trap, scroll lock and back-button close. Markup renders once, so opening causes no layout shift.
 
 Specification: [`docs/mega-menu-spec.md`](docs/mega-menu-spec.md).
 
-## 7. Lead flow and the CRM field map
+## 7. Forms and leads (no CRM)
+
+There is no CRM connection, no external form service and no plugin. The lead form is ordinary HTML that posts to WordPress:
 
 ```
-theme form (vanilla JS) → POST /wp-json/b4u/v1/lead → nonce + honeypot + time trap + rate limit
-   → queue entry → wp_remote_post to the CRM webhook (Bearer token)
-       → 2xx: removed from queue, last_sync updated
-       → failure: stays queued, retries 30s → 1m → 2m … capped at 30 minutes, forever
+theme form → admin-post.php (action=b4u_lead_fallback, nonce-checked)
+   → sanitised + validated server-side + honeypot + 2s time trap + 5/hour per-IP limit
+   → stored in wp_options (last 200) and emailed to the site admin via wp_mail
+   → redirect to /thank-you/?status=sent|queued|invalid|rate
 ```
 
-Field map (editable in **Build4U Core → Field mapping**, one `internal=remote` per line):
+JavaScript only improves the experience: inline validation before the round trip, a progress state on the button, and field-level errors. With JavaScript off, the same form still works.
 
-```
-name=name
-company=company
-email=email
-phone=phone
-website=website
-service_interest=service_interest
-requirement=requirement
-preferred_contact=preferred_contact
-page_url=page_url
-referrer=referrer
-gclid=gclid
-consent=consent
-consent_at=consent_at
-submitted_at=submitted_at
-utm=utm
-```
-
-Envelope: `{ event: "lead.created", lead_id, fields: {...}, site, plugin }`. The visitor never sees a CRM vendor's interface, badge, iframe or "Powered by" line, and nothing redirects away from the page.
-
-Diagram and failure matrix: [`docs/crm-lead-flow.md`](docs/crm-lead-flow.md).
+To read stored enquiries: **Tools → Site Health → Info** is not used for this; they are visible in the database option `b4u_lead_fallback_queue`, and every enquiry is emailed, which is the intended workflow for a single-business site. When a CRM is eventually connected, it is a code change in `inc/template-hooks.php`, not a plugin.
 
 ## 8. Security
 
@@ -161,7 +146,7 @@ Diagram and failure matrix: [`docs/crm-lead-flow.md`](docs/crm-lead-flow.md).
 * No SQL is written by hand — `WP_Query`, `get_page_by_path`, options API only.
 * Only a hashed IP fingerprint is stored; consent and its timestamp travel with the payload.
 * Admin actions are capability-gated (`manage_options`) and nonce-checked; the CRM token is never printed to the page.
-* No third-party requests at runtime: fonts, icons, CSS and JS are all first-party. No CDN, no analytics script, no embedded widget.
+* No third-party requests at runtime: fonts, icons, artwork, CSS and JS are all first-party. No CDN, no analytics script, no embedded widget, no external form or CRM endpoint.
 
 ## 9. Performance
 
@@ -172,8 +157,8 @@ Measured build sizes (`gzip -9`):
 | Shared CSS (tokens + base + components + nav) | 11.1 KB |
 | Home CSS total (shared + home layer) | 14.8 KB |
 | Largest page layer | `service.css` 2.7 KB |
-| All JavaScript (8 modules) | 7.5 KB |
-| Fonts | 168 KB (7 WOFF2, 2 preloaded) |
+| All JavaScript (8 modules) | ~7 KB |
+| Fonts | 100 KB (4 WOFF2, 2 preloaded) |
 | Theme total | 1.3 MB |
 
 Two fonts preload, everything else stays lazy. Scripts are `type="module"` + `defer` at the end of the document; page CSS is split per template so no page downloads another page's layout. Images carry dimensions and `srcset` through WordPress, and `fetchpriority="high"` is used only on the hero LCP element. Figures inside dashboards are marked illustrative in the markup.
@@ -204,6 +189,15 @@ Static verification is complete: 49/49 PHP files parse, 8/8 JS modules pass `nod
 Lighthouse, axe, screenshot and keyboard evidence have **not** been produced yet — they require a running WordPress install. The exact test matrix, targets and the defects already fixed are in [`docs/qa-report.md`](docs/qa-report.md).
 
 ## 14. Changelog
+
+### 5.1.0
+* **Design pass:** premium homepage with a graphics-led hero (generated glass artwork, floating information cards, orbit rings), a bento service grid, a navy "connected system" band with an orbital diagram, an editorial problem section, a process rail and a full-bleed closing band.
+* **Type:** IBM Plex Sans is now the only typeface (display, body and UI); Inter removed entirely, four WOFF2 files, 2 preloaded.
+* **Artwork:** three generated brand visuals (`hero-glass`, `orbs`, `mesh`) in WebP with three widths each; used in the hero, the featured service card and every dark band.
+* **Banners:** every inner-page hero now carries the mesh artwork, a taller type scale and consistent top padding under the fixed header.
+* **Mega menu:** rebuilt as a half-width, two-column panel with no inner scroll and no tab panes — every item is a direct link, so nothing needs to be "switched".
+* **No plugin, no CRM:** the `build4u-core` plugin and the REST lead API are removed. Forms post to `admin-post.php`, are validated server-side and email the team.
+* **Per-template JS:** the homepage module loads only on the homepage; hero-CRM module deleted with the mock dashboard.
 
 ### 5.0.1
 * **Critical fix:** `b4u_template_key()` was defined twice — once in `functions.php` and once in `inc/helpers.php` — which raised a fatal "cannot redeclare" error on every request after activation. The single definition now lives in `inc/helpers.php`, and a front page without an assigned template always resolves to the `home` layer.

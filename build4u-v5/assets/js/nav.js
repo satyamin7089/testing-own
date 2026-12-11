@@ -1,251 +1,230 @@
 /**
- * Sticky header, mega menu and mobile drawer.
+ * Build4U — navigation.
  *
- * Keyboard model:
- *  - Trigger: Enter/Space opens, Esc closes, ArrowDown opens and focuses the rail.
- *  - Rail (role=tablist, vertical): ArrowUp/ArrowDown/Home/End move, ArrowRight
- *    enters the preview pane, Esc closes the menu.
- *  - Focus leaving the header closes the panel. Focus is never trapped.
+ * Three independent pieces:
+ *   1. initHeader  — transparent → frosted, hide-on-scroll-down.
+ *   2. initMegaMenu — half-width panel: hover intent, click/Enter/Space,
+ *      Esc, outside click and focus-out close. No tab panes, no focus trap,
+ *      so every link is a single click and Tab leaves the panel naturally.
+ *   3. initDrawer — full-screen mobile drawer with focus trap and back-button
+ *      close.
  */
 
-const FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])';
+const HOVER_INTENT = 110;
+const HOVER_CLOSE = 240;
+const STUCK_AT = 24;
 
+/* -------------------------------------------------------------------------
+ * Header
+ * ---------------------------------------------------------------------- */
 export function initHeader() {
 	const header = document.querySelector( '[data-header]' );
 	if ( ! header ) return;
 
 	let lastY = window.scrollY;
 	let ticking = false;
-	const isMobile = () => window.matchMedia( '(max-width: 1024px)' ).matches;
 
-	const onScroll = () => {
+	const update = () => {
 		const y = window.scrollY;
-		header.classList.toggle( 'is-stuck', y > 24 );
+		header.classList.toggle( 'is-stuck', y > STUCK_AT );
 
-		// Mobile only: hide on scroll down, reveal on scroll up.
-		if ( isMobile() && ! document.body.classList.contains( 'is-locked' ) ) {
-			if ( y > lastY + 8 && y > 160 ) {
-				header.style.transform = 'translateY(-100%)';
-			} else if ( y < lastY - 8 || y < 80 ) {
-				header.style.transform = '';
-			}
-		} else {
-			header.style.transform = '';
+		const goingDown = y > lastY + 4;
+		const goingUp = y < lastY - 4;
+		const menuOpen = header.classList.contains( 'is-menu-open' );
+
+		if ( menuOpen || y < 120 ) {
+			header.classList.remove( 'is-hidden' );
+		} else if ( goingDown ) {
+			header.classList.add( 'is-hidden' );
+		} else if ( goingUp ) {
+			header.classList.remove( 'is-hidden' );
 		}
 
 		lastY = y;
 		ticking = false;
 	};
 
-	window.addEventListener( 'scroll', () => {
-		if ( ! ticking ) {
-			window.requestAnimationFrame( onScroll );
+	window.addEventListener(
+		'scroll',
+		() => {
+			if ( ticking ) return;
 			ticking = true;
-		}
-	}, { passive: true } );
+			window.requestAnimationFrame( update );
+		},
+		{ passive: true }
+	);
 
-	onScroll();
+	update();
 }
 
+/* -------------------------------------------------------------------------
+ * Mega menu
+ * ---------------------------------------------------------------------- */
 export function initMegaMenu() {
-	const trigger = document.querySelector( '[data-mega-trigger]' );
-	const panel = document.querySelector( '[data-mega]' );
-	if ( ! trigger || ! panel ) return;
-
-	const rail = panel.querySelector( '[data-mega-rail]' );
-	const tabs = Array.from( panel.querySelectorAll( '[data-mega-tab]' ) );
-	const panes = Array.from( panel.querySelectorAll( '[data-mega-pane]' ) );
 	const header = document.querySelector( '[data-header]' );
-	let openTimer = null;
-	let closeTimer = null;
-	let isOpen = false;
+	const panel = document.querySelector( '[data-mega]' );
+	const trigger = document.querySelector( '[data-mega-trigger]' );
+	if ( ! header || ! panel || ! trigger ) return;
 
-	const setTab = ( index, focus = false ) => {
-		tabs.forEach( ( tab, i ) => {
-			const active = i === index;
-			tab.classList.toggle( 'is-active', active );
-			tab.setAttribute( 'aria-selected', active ? 'true' : 'false' );
-			tab.tabIndex = active ? 0 : -1;
-		} );
-		panes.forEach( ( pane, i ) => {
-			const active = i === index;
-			pane.classList.toggle( 'is-active', active );
-			pane.hidden = ! active;
-		} );
-		if ( focus && tabs[ index ] ) tabs[ index ].focus();
+	let open = false;
+	let openTimer = 0;
+	let closeTimer = 0;
+
+	const setState = ( next ) => {
+		if ( open === next ) return;
+		open = next;
+		panel.classList.toggle( 'is-open', open );
+		panel.setAttribute( 'aria-hidden', open ? 'false' : 'true' );
+		trigger.setAttribute( 'aria-expanded', open ? 'true' : 'false' );
+		header.classList.toggle( 'is-menu-open', open );
 	};
 
-	const open = ( focusRail = false ) => {
+	const openNow = () => {
 		window.clearTimeout( closeTimer );
-		isOpen = true;
-		panel.classList.add( 'is-open' );
-		panel.setAttribute( 'aria-hidden', 'false' );
-		trigger.setAttribute( 'aria-expanded', 'true' );
-		if ( focusRail && tabs[ 0 ] ) tabs[ 0 ].focus();
+		openTimer = window.setTimeout( () => setState( true ), HOVER_INTENT );
 	};
 
-	const close = ( returnFocus = false ) => {
+	const closeSoon = () => {
 		window.clearTimeout( openTimer );
-		isOpen = false;
-		panel.classList.remove( 'is-open' );
-		panel.setAttribute( 'aria-hidden', 'true' );
-		trigger.setAttribute( 'aria-expanded', 'false' );
+		closeTimer = window.setTimeout( () => setState( false ), HOVER_CLOSE );
+	};
+
+	const closeNow = ( returnFocus = false ) => {
+		window.clearTimeout( openTimer );
+		window.clearTimeout( closeTimer );
+		setState( false );
 		if ( returnFocus ) trigger.focus();
 	};
 
-	// Hover intent: 120ms open delay, 180ms close grace.
+	// Pointer: open on intent, stay open while the pointer is inside the panel.
 	trigger.addEventListener( 'pointerenter', ( event ) => {
-		if ( event.pointerType !== 'mouse' ) return;
-		window.clearTimeout( openTimer );
-		openTimer = window.setTimeout( () => open(), 120 );
+		if ( event.pointerType === 'mouse' ) openNow();
 	} );
-
-	trigger.addEventListener( 'pointerleave', () => {
-		window.clearTimeout( openTimer );
+	trigger.addEventListener( 'pointerleave', ( event ) => {
+		if ( event.pointerType === 'mouse' ) closeSoon();
 	} );
-
-	panel.addEventListener( 'pointerenter', ( event ) => {
-		if ( event.pointerType !== 'mouse' ) return;
-		window.clearTimeout( closeTimer );
-	} );
-
-	const scheduleClose = () => {
-		window.clearTimeout( closeTimer );
-		closeTimer = window.setTimeout( () => close(), 180 );
-	};
-
+	panel.addEventListener( 'pointerenter', () => window.clearTimeout( closeTimer ) );
 	panel.addEventListener( 'pointerleave', ( event ) => {
-		if ( event.pointerType !== 'mouse' ) return;
-		scheduleClose();
+		if ( event.pointerType === 'mouse' ) closeSoon();
 	} );
 
-	trigger.addEventListener( 'click', () => {
-		if ( isOpen ) {
-			close();
-		} else {
-			open();
+	// Click / keyboard toggle. Space and Enter both open and move focus in.
+	trigger.addEventListener( 'click', ( event ) => {
+		event.preventDefault();
+		if ( open ) {
+			closeNow( true );
+			return;
 		}
+		window.clearTimeout( openTimer );
+		setState( true );
+		const first = panel.querySelector( 'a, button' );
+		if ( first ) first.focus();
 	} );
 
 	trigger.addEventListener( 'keydown', ( event ) => {
 		if ( event.key === 'ArrowDown' ) {
 			event.preventDefault();
-			open( true );
-		}
-		if ( event.key === 'Escape' ) close();
-	} );
-
-	// Rail navigation.
-	rail?.addEventListener( 'keydown', ( event ) => {
-		const current = tabs.indexOf( document.activeElement );
-		if ( event.key === 'ArrowDown' ) {
-			event.preventDefault();
-			setTab( ( current + 1 ) % tabs.length, true );
-		} else if ( event.key === 'ArrowUp' ) {
-			event.preventDefault();
-			setTab( ( current - 1 + tabs.length ) % tabs.length, true );
-		} else if ( event.key === 'Home' ) {
-			event.preventDefault();
-			setTab( 0, true );
-		} else if ( event.key === 'End' ) {
-			event.preventDefault();
-			setTab( tabs.length - 1, true );
-		} else if ( event.key === 'ArrowRight' ) {
-			event.preventDefault();
-			const pane = panes[ current ];
-			const target = pane?.querySelector( FOCUSABLE );
-			if ( target ) target.focus();
-		} else if ( event.key === 'Escape' ) {
-			event.preventDefault();
-			close( true );
+			setState( true );
+			const first = panel.querySelector( 'a, button' );
+			if ( first ) first.focus();
 		}
 	} );
 
-	tabs.forEach( ( tab, index ) => {
-		tab.addEventListener( 'click', () => setTab( index ) );
-		tab.addEventListener( 'focus', () => setTab( index ) );
-		tab.addEventListener( 'pointerenter', ( event ) => {
-			if ( event.pointerType === 'mouse' ) setTab( index );
-		} );
+	// Esc anywhere closes; focus returns to the trigger when focus was inside.
+	document.addEventListener( 'keydown', ( event ) => {
+		if ( event.key !== 'Escape' || ! open ) return;
+		const inside = panel.contains( document.activeElement );
+		closeNow( inside || trigger === document.activeElement );
 	} );
 
-	// ArrowLeft inside a pane returns to the rail.
-	panel.addEventListener( 'keydown', ( event ) => {
-		if ( event.key === 'ArrowLeft' && event.target.closest( '[data-mega-pane]' ) ) {
-			const active = tabs.findIndex( ( tab ) => tab.classList.contains( 'is-active' ) );
-			event.preventDefault();
-			setTab( active, true );
-		}
-		if ( event.key === 'Escape' ) {
-			event.preventDefault();
-			close( true );
-		}
+	// Outside click.
+	document.addEventListener( 'pointerdown', ( event ) => {
+		if ( ! open ) return;
+		if ( panel.contains( event.target ) || trigger.contains( event.target ) ) return;
+		closeNow();
 	} );
 
-	// Outside click + focus leaving the header closes the panel.
-	const onDocumentClick = ( event ) => {
-		if ( ! isOpen ) return;
-		if ( ! panel.contains( event.target ) && ! trigger.contains( event.target ) ) close();
-	};
-
-	const onFocusOut = ( event ) => {
-		if ( ! isOpen ) return;
+	// Focus leaving the whole header closes the panel (Tab past the last link).
+	header.addEventListener( 'focusout', ( event ) => {
+		if ( ! open ) return;
 		const next = event.relatedTarget;
-		if ( next && ! header.contains( next ) ) close();
-	};
-
-	document.addEventListener( 'click', onDocumentClick );
-	document.addEventListener( 'focusin', ( event ) => {
-		if ( isOpen && ! header.contains( event.target ) ) close();
+		if ( ! next ) return;
+		if ( panel.contains( next ) || trigger.contains( next ) ) return;
+		closeNow();
 	} );
-	panel.addEventListener( 'focusout', onFocusOut );
 
-	// A route change (clicking a link) closes the panel.
+	// Clicking a link inside the panel closes it immediately.
 	panel.addEventListener( 'click', ( event ) => {
-		if ( event.target.closest( 'a' ) ) close();
+		if ( event.target.closest( 'a' ) ) closeNow();
 	} );
+
+	// Anything else that opens the drawer closes this panel first.
+	document.addEventListener( 'b4u:drawer-open', () => closeNow() );
 }
 
+/* -------------------------------------------------------------------------
+ * Mobile drawer
+ * ---------------------------------------------------------------------- */
 export function initDrawer() {
-	const toggle = document.querySelector( '[data-drawer-toggle]' );
 	const drawer = document.querySelector( '[data-drawer]' );
-	if ( ! toggle || ! drawer ) return;
+	const toggle = document.querySelector( '[data-drawer-toggle]' );
+	const closeBtn = document.querySelector( '[data-drawer-close]' );
+	if ( ! drawer || ! toggle ) return;
 
-	const panel = drawer.querySelector( '.drawer__panel' );
-	const closers = drawer.querySelectorAll( '[data-drawer-close]' );
+	const root = document.documentElement;
 	let lastFocus = null;
+	let pushed = false;
+	let isOpen = false;
+
+	const focusables = () =>
+		Array.from(
+			drawer.querySelectorAll(
+				'a[href], button:not([disabled]), summary, input, select, textarea, [tabindex]:not([tabindex="-1"])'
+			)
+		).filter( ( el ) => el.offsetParent !== null );
 
 	const open = () => {
 		lastFocus = document.activeElement;
+		isOpen = true;
+		pushed = true;
 		drawer.classList.add( 'is-open' );
 		drawer.setAttribute( 'aria-hidden', 'false' );
 		toggle.setAttribute( 'aria-expanded', 'true' );
-		document.body.classList.add( 'is-locked' );
-		const first = drawer.querySelector( '.drawer__close' );
-		window.setTimeout( () => first?.focus(), 60 );
+		root.classList.add( 'is-locked' );
+		document.dispatchEvent( new CustomEvent( 'b4u:drawer-open' ) );
+		try {
+			window.history.pushState( { b4uDrawer: true }, '' );
+		} catch ( error ) {
+			pushed = false;
+		}
+		const first = focusables()[ 0 ];
+		if ( first ) first.focus();
 	};
 
-	const close = () => {
+	const close = ( restoreFocus = true ) => {
+		isOpen = false;
 		drawer.classList.remove( 'is-open' );
 		drawer.setAttribute( 'aria-hidden', 'true' );
 		toggle.setAttribute( 'aria-expanded', 'false' );
-		document.body.classList.remove( 'is-locked' );
-		if ( lastFocus instanceof HTMLElement ) lastFocus.focus();
+		root.classList.remove( 'is-locked' );
+		if ( pushed ) {
+			pushed = false;
+			if ( window.history.state && window.history.state.b4uDrawer ) {
+				window.history.back();
+			}
+		}
+		if ( restoreFocus && lastFocus ) lastFocus.focus();
 	};
 
 	toggle.addEventListener( 'click', () => {
-		if ( drawer.classList.contains( 'is-open' ) ) close();
+		if ( isOpen ) close();
 		else open();
 	} );
 
-	closers.forEach( ( el ) => el.addEventListener( 'click', close ) );
-
-	drawer.addEventListener( 'click', ( event ) => {
-		if ( event.target.closest( '.drawer__nav a, .drawer__foot a' ) ) close();
-	} );
+	if ( closeBtn ) closeBtn.addEventListener( 'click', () => close() );
 
 	document.addEventListener( 'keydown', ( event ) => {
-		if ( ! drawer.classList.contains( 'is-open' ) ) return;
+		if ( ! isOpen ) return;
 
 		if ( event.key === 'Escape' ) {
 			event.preventDefault();
@@ -255,11 +234,8 @@ export function initDrawer() {
 
 		if ( event.key !== 'Tab' ) return;
 
-		const items = Array.from( panel.querySelectorAll( FOCUSABLE ) ).filter(
-			( el ) => el.offsetParent !== null || el === document.activeElement
-		);
+		const items = focusables();
 		if ( ! items.length ) return;
-
 		const first = items[ 0 ];
 		const last = items[ items.length - 1 ];
 
@@ -272,12 +248,20 @@ export function initDrawer() {
 		}
 	} );
 
-	// Handle the Android back button while the drawer is open.
 	window.addEventListener( 'popstate', () => {
-		if ( drawer.classList.contains( 'is-open' ) ) close();
+		if ( isOpen ) close( false );
 	} );
 
-	window.matchMedia( '(min-width: 1025px)' ).addEventListener( 'change', ( event ) => {
-		if ( event.matches && drawer.classList.contains( 'is-open' ) ) close();
+	// A resize to desktop should never leave the page locked.
+	const media = window.matchMedia( '(min-width: 1025px)' );
+	const onChange = ( event ) => {
+		if ( event.matches && isOpen ) close( false );
+	};
+	if ( media.addEventListener ) media.addEventListener( 'change', onChange );
+
+	drawer.querySelectorAll( 'a[href]' ).forEach( ( link ) => {
+		link.addEventListener( 'click', () => {
+			root.classList.remove( 'is-locked' );
+		} );
 	} );
 }

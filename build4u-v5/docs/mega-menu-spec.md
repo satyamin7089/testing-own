@@ -1,42 +1,48 @@
-# Mega menu specification (v5)
+# Mega menu specification (v5.1)
+
+## Shape
+
+Half the screen, never more. The panel is anchored to the right edge of the header:
+
+```css
+.mega { width: min(660px, calc(50vw - var(--s-4))); border-radius: var(--radius-xl); }
+```
+
+At 1024px wide that is 496px; at 1440px it is 660px. It never spans the viewport, never covers the hero copy, and **never scrolls internally** — the content is eight links and five service rows, roughly 470px tall.
 
 ## Structure
 
-Full-width panel, max 1240px, 24px radius, ice tint (`--g-panel`), glow edge via shadow, no 1px border.
-
-| Region | Width | Contents |
+| Column | Width | Contents |
 |--------|-------|----------|
-| Rail | ~34% | 5 services: icon, name, one-line benefit, chevron |
-| Preview | ~42% | Abstract SVG, two-sentence benefit, 3 bullets, "Explore X →" |
-| Utility | ~24% | Solutions (CRM, Custom Development, Ecosystem, Technology, Work, Pricing) and Resources (Journal, About, Contact) |
-| Bottom bar | full | "Free digital presence review" CTA + WhatsApp link |
+| Services | ~57% | Five services: icon, name, one-line benefit, arrow. Plus "All services". |
+| More | ~43% | **Solutions:** CRM & integrations, Custom development, Ecosystem, Technology, Work, Pricing. **Resources:** Journal, About, Contact. |
+| Footer bar | full | "Free presence review" button + WhatsApp link |
 
-Markup is rendered once by `b4u_mega_menu()` in `inc/nav.php`; previews are pre-rendered `<div>`s shown/hidden with `hidden` and `aria-hidden`, so there is no layout shift when the panel opens (absolute positioning within a reserved container).
+No tab panes, no preview switching. Every row is `<a href>`, so hover, keyboard, middle-click and "open in new tab" all behave normally — there is no state to switch, and no second click.
 
-## Keyboard model
+## Interaction
 
-| Key | Behaviour |
-|-----|-----------|
-| Enter / Space on "Services" | Opens the panel, focus moves to the first rail item |
-| Arrow Down / Up in the rail | Moves within services, wraps at the ends |
-| ArrowRight | Moves focus into the preview pane |
-| Esc | Closes the panel, focus returns to the trigger |
-| Tab | Leaves the panel (no focus trap on desktop) |
-| Hover | 120ms intent delay before opening; 220ms close delay |
+| Trigger | Behaviour |
+|---------|-----------|
+| Pointer over trigger | Opens after 110ms intent delay |
+| Pointer leaves trigger/panel | Closes after 240ms grace |
+| Click / Enter / Space | Toggles; on open, focus moves to the first link |
+| ArrowDown on trigger | Opens and focuses the first link |
+| Esc | Closes; focus returns to the trigger if focus was inside |
+| Tab past the last link | Closes (focus-out, no trap) |
+| Outside pointerdown | Closes |
+| Click on any link | Closes immediately, navigation proceeds |
 
-`role="button"` on the trigger with `aria-expanded`, `aria-controls`; panel is `role="group"` with `aria-label="Services menu"`. Rail items are real links, so middle-click and "open in new tab" work.
+`aria-expanded` on the trigger, `aria-controls="mega-services"`, `aria-hidden` on the panel, `role` left as plain divs — it is a disclosure, not a tabset.
 
 ## Motion
 
-180ms lift + fade, `cubic-bezier(.22,.61,.36,1)`. The panel is `visibility: hidden; opacity: 0; transform: translateY(-6px)` when closed and `is-open` reverses it. Under `prefers-reduced-motion: reduce`, both the transform and the transition are removed — it appears instantly.
+180ms lift + fade on `cubic-bezier(.22,.61,.36,1)`, `transform-origin: top right`, 8px rise and 0.985 scale. Under `prefers-reduced-motion: reduce` there is no transform and no transition.
 
 ## Header behaviour
 
-Transparent over the hero, then `.is-stuck` adds the frosted background once `scrollY > 24`. Scroll direction hides the header on the way down and reveals it on the way up, driven by a single `requestAnimationFrame` loop with a 6px threshold (no per-event layout reads).
+Transparent over the hero, `.is-stuck` frosted state after 24px, hide on scroll down / reveal on scroll up with a 4px threshold inside a single `requestAnimationFrame`, and the panel stays open while scrolling inside it.
 
 ## Mobile drawer
 
-* Full-screen panel, `aria-modal="true"`, focus trap, `Esc` and the back button (`history.pushState` + `popstate`) both close it.
-* Scroll lock via a class on `<html>`; safe-area padding respected (`env(safe-area-inset-bottom)`).
-* Accordion for Services; every target is at least 44×44px.
-* Footer block: call, WhatsApp, email, address.
+Separate component, below 1025px: full-screen panel, `aria-modal`, focus trap, Esc, backdrop click, back-button close (`pushState`/`popstate`), scroll lock on `<html>`, 44px minimum targets, service accordion, and a close button in the top corner. Resizing to desktop closes it and releases the scroll lock.

@@ -1,6 +1,8 @@
-# QA report — v5.0.0
+# QA report — v5.1.0
 
-**Status: static verification complete; runtime verification not yet run.**
+**Status: static verification complete; runtime + visual verification not yet run.**
+
+> **v5.1.0 note.** This release is a design pass: IBM Plex Sans only, generated brand artwork, a rebuilt homepage, half-width mega menu, and the removal of the companion plugin and CRM wiring. It has **not** been rendered in a browser from this environment, so the pixel-perfect checks at 320/360/390/480/768/860/1024/1200/1440/1920 are still the reviewer's step. What could be verified statically is listed below.
 
 This environment has no PHP binary, no web server and no browser, so nothing in this report claims a Lighthouse score, an axe result, a rendered screenshot or a live keyboard test. Everything below is either an automated static check that was actually executed, or an explicit test still to be run on a real install. Read the columns literally.
 
@@ -8,8 +10,8 @@ This environment has no PHP binary, no web server and no browser, so nothing in 
 
 | Check | Tool | Scope | Result |
 |-------|------|-------|--------|
-| PHP syntax | php-parser 3.2.5 (node) | 49 files (`build4u-v5/`, `build4u-core/`) | **49/49 parsed, 0 errors** |
-| JavaScript syntax | `node --check` | 8 ES modules | **8/8 OK** |
+| PHP syntax | php-parser 3.2.5 (node) | 49 theme files | **49/49 parsed, 0 errors** |
+| JavaScript syntax | `node --check` | 8 ES modules (incl. `pages/home.js`) | **8/8 OK** |
 | CSS brace balance | script | 17 stylesheets | **17/17 balanced** |
 | `theme.json` | `JSON.parse` | theme config | **valid, version 3** |
 | Custom function references | static scan | all `b4u_*` calls vs definitions | **0 undefined**, 0 duplicate definitions |
@@ -21,7 +23,8 @@ This environment has no PHP binary, no web server and no browser, so nothing in 
 | External hosts in code | grep | PHP/JS/CSS | only `wa.me`, `build4u.in`, `schema.org`, `w3.org`, `gnu.org` (license) — no CDN, no Google Fonts |
 | Placeholder copy | grep | PHP | **0** `lorem ipsum` / `TODO` / `coming soon` |
 | HTML tag balance | script | page templates | **balanced** (header/footer intentionally split) |
-| Weight | `gzip -9` | assets | CSS 14.8 KB gz (home), JS 7.5 KB gz, fonts 168 KB, theme 1.3 MB total |
+| Weight | `gzip -9` | assets | CSS **14.8 KB gz** (home), JS **6.4 KB gz**, fonts **100 KB** (4 WOFF2), artwork 548 KB, theme 1.6 MB |
+| Dead references | grep | theme | no `build4u-core`, no REST endpoint, no Inter font files, no `hero-crm.js` |
 | Files | count | theme | 49 PHP (6,746 lines), 17 CSS, 8 JS, 7 WOFF2, 8 patterns |
 
 ## 2. Still to run on a real install
@@ -62,7 +65,11 @@ Script for the overflow sweep (run in the browser console on each template):
 8. SEO meta description was 156 characters; trimmed to 155.
 9. **`b4u_template_key()` was declared twice** — in `functions.php` and in `inc/helpers.php`; PHP raised `Fatal error: Cannot redeclare b4u_template_key()` on every request after activation. The duplicate in `functions.php` was removed. The earlier duplicate scan had run before the second definition existed, which is why it passed; the scan now covers the whole theme and plugin and reports 105 functions with 0 duplicates.
 10. Every WordPress function called from the theme and plugin was checked against WordPress 6.7.1 core source (4,293 functions indexed): 0 undefined calls, 0 collisions with core function names.
-11. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
+11. v5.1.0 — the homepage rendered a second `<main id="main">` inside the header's own `<main id="main-content">`; the wrapper is now a plain `<div>` and the skip link targets `#main-content`.
+12. v5.1.0 — `.contact-layout__form`, `.approval-flow__copy` and `.seo-stages-head` were used in templates but never styled; all three now have rules.
+13. v5.1.0 — hero and banner top padding added `--header-h` on top of a `position: sticky` header that already occupies flow, which would have pushed every banner 76px down; padding now budgets for the sticky bar only.
+14. v5.1.0 — plan-card rules lived in `home.css` but were also used by `/pricing/`; moved to `components.css`. Same for `.strip`, `.premium-split`, `.quote-block`, `.answer-list`, `.rail` and `.closing`.
+15. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
 
 ## 4. Accessibility engineering already in the code (to be verified above)
 

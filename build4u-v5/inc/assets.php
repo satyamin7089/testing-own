@@ -89,8 +89,6 @@ function b4u_enqueue_assets() {
 		)
 	);
 	wp_localize_script( 'b4u-main', 'b4uSettings', array(
-		'restUrl'   => esc_url_raw( rest_url( 'b4u/v1/lead' ) ),
-		'nonce'     => wp_create_nonce( 'wp_rest' ),
 		'homeUrl'   => esc_url_raw( home_url( '/' ) ),
 		'thankYou'  => esc_url_raw( b4u_page_url( 'thank-you' ) ),
 		'whatsapp'  => esc_url_raw( b4u_whatsapp_url() ),
@@ -118,8 +116,9 @@ add_action( 'wp_enqueue_scripts', 'b4u_enqueue_assets' );
  * Preload the two fonts that paint the first screen (never all of them).
  */
 function b4u_preload_fonts() {
+	// IBM Plex Sans is the only typeface. Two weights paint the first screen.
 	$fonts = array(
-		'assets/fonts/inter-latin-600-normal.woff2',
+		'assets/fonts/ibm-plex-sans-latin-600-normal.woff2',
 		'assets/fonts/ibm-plex-sans-latin-400-normal.woff2',
 	);
 	foreach ( $fonts as $font ) {

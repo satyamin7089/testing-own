@@ -2,7 +2,7 @@
 /**
  * Form handling, no-JS fallbacks and small template niceties.
  *
- * The REST lead endpoint lives in the companion plugin (build4u-core). This
+ * There is no REST endpoint and no external CRM. This
  * file keeps a working non-JavaScript path so a submission never disappears.
  *
  * @package Build4U
@@ -125,15 +125,7 @@ function b4u_handle_lead_fallback() {
 		exit;
 	}
 
-	// The plugin owns delivery and queueing when present.
-	if ( function_exists( 'b4u_core_capture_lead' ) ) {
-		$result = b4u_core_capture_lead( $payload );
-		$status = ( ! empty( $result['queued'] ) && empty( $result['delivered'] ) ) ? 'queued' : 'sent';
-		wp_safe_redirect( add_query_arg( 'status', $status, $redirect ) );
-		exit;
-	}
-
-	// Fallback: store locally and email the team so nothing is lost.
+	// No plugin, no external CRM: store locally and email the team.
 	$stored   = get_option( 'b4u_lead_fallback_queue', array() );
 	$stored[] = $payload;
 	update_option( 'b4u_lead_fallback_queue', array_slice( $stored, -200 ), false );
@@ -175,22 +167,6 @@ function b4u_redirect_empty_search() {
 	}
 }
 add_action( 'template_redirect', 'b4u_redirect_empty_search' );
-
-/**
- * Add a body class when the companion plugin is missing so the admin notice
- * and any fallback styling can respond.
- */
-function b4u_plugin_notice() {
-	if ( b4u_core_active() || ! current_user_can( 'activate_plugins' ) ) {
-		return;
-	}
-	printf(
-		'<div class="notice notice-warning"><p><strong>%s</strong> %s</p></div>',
-		esc_html__( 'Build4U:', 'build4u' ),
-		esc_html__( 'Install and activate the Build4U Core plugin to enable the CRM lead API, queue and retry, custom post types and demo content. Forms still work without it via email fallback.', 'build4u' )
-	);
-}
-add_action( 'admin_notices', 'b4u_plugin_notice' );
 
 /**
  * Excerpts for pages in search results read better without the block markup.
