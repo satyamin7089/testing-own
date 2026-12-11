@@ -354,293 +354,7 @@ function b4u_button( $label, $url, $variant = 'primary', $args = array() ) {
 	);
 }
 
-/**
- * Section heading block with a consistent left edge.
- *
- * @param string $eyebrow Eyebrow text.
- * @param string $title   Heading (allowed inline HTML: <em>, <span>).
- * @param string $lead    Supporting copy.
- * @param string $tag     Heading tag.
- * @param string $align   left|center.
- * @param string $id      Optional heading id.
- */
-function b4u_section_head( $eyebrow, $title, $lead = '', $tag = 'h2', $align = 'left', $id = '' ) {
-	$tag = in_array( $tag, array( 'h1', 'h2', 'h3' ), true ) ? $tag : 'h2';
-	?>
-	<div class="section-head section-head--<?php echo esc_attr( $align ); ?>" data-reveal>
-		<?php if ( $eyebrow ) : ?>
-			<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $eyebrow ); ?></p>
-		<?php endif; ?>
-		<<?php echo esc_attr( $tag ); ?><?php echo $id ? ' id="' . esc_attr( $id ) . '"' : ''; ?> class="section-head__title">
-			<?php echo wp_kses( $title, array( 'em' => array(), 'span' => array( 'class' => array() ), 'br' => array() ) ); ?>
-		</<?php echo esc_attr( $tag ); ?>>
-		<?php if ( $lead ) : ?>
-			<p class="section-head__lead"><?php echo wp_kses_post( $lead ); ?></p>
-		<?php endif; ?>
-	</div>
-	<?php
-}
 
-/**
- * Page hero used by every inner page (breadcrumb + eyebrow + H1 + lead + actions).
- *
- * @param array $args Hero arguments.
- */
-function b4u_page_hero( $args = array() ) {
-	$args = wp_parse_args( $args, array(
-		'eyebrow'  => '',
-		'title'    => get_the_title(),
-		'lead'     => '',
-		'actions'  => array(),
-		'meta'     => array(),
-		'variant'  => 'light',
-		'crumbs'   => true,
-		'class'    => '',
-	) );
-	?>
-	<section class="page-hero page-hero--<?php echo esc_attr( $args['variant'] ); ?> <?php echo esc_attr( $args['class'] ); ?>">
-		<div class="page-hero__glow" aria-hidden="true"></div>
-		<div class="container">
-			<?php if ( $args['crumbs'] ) : ?>
-				<?php b4u_breadcrumbs(); ?>
-			<?php endif; ?>
-			<div class="page-hero__grid<?php echo empty( $args['aside'] ) ? '' : ' page-hero__grid--split'; ?>">
-				<div class="page-hero__copy">
-					<?php if ( $args['eyebrow'] ) : ?>
-						<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><?php echo esc_html( $args['eyebrow'] ); ?></p>
-					<?php endif; ?>
-					<h1 class="page-hero__title"><?php echo wp_kses( $args['title'], array( 'em' => array(), 'span' => array( 'class' => array() ), 'br' => array() ) ); ?></h1>
-					<?php if ( $args['lead'] ) : ?>
-						<p class="page-hero__lead"><?php echo wp_kses_post( $args['lead'] ); ?></p>
-					<?php endif; ?>
-					<?php if ( $args['actions'] ) : ?>
-						<div class="btn-row">
-							<?php
-							foreach ( $args['actions'] as $action ) {
-								echo b4u_button( $action['label'], $action['url'], $action['variant'] ?? 'primary', $action ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-							}
-							?>
-						</div>
-					<?php endif; ?>
-					<?php if ( $args['meta'] ) : ?>
-						<ul class="hero-meta">
-							<?php foreach ( $args['meta'] as $item ) : ?>
-								<li><?php echo b4u_icon( 'check', 'icon--xs' ); ?><span><?php echo wp_kses_post( $item ); ?></span></li>
-							<?php endforeach; ?>
-						</ul>
-					<?php endif; ?>
-				</div>
-				<?php if ( ! empty( $args['aside'] ) ) : ?>
-					<div class="page-hero__aside"><?php echo $args['aside']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- theme-authored markup passed by templates. ?></div>
-				<?php endif; ?>
-			</div>
-		</div>
-	</section>
-	<?php
-}
-
-/**
- * Breadcrumb trail data — single source for rendering and BreadcrumbList schema.
- *
- * @return array<int,array<string,string>>
- */
-function b4u_breadcrumb_items() {
-	if ( is_front_page() ) {
-		return array();
-	}
-
-	$items = array( array( 'label' => __( 'Home', 'build4u' ), 'url' => home_url( '/' ) ) );
-
-	if ( is_singular( 'post' ) ) {
-		$items[] = array( 'label' => __( 'Blog', 'build4u' ), 'url' => b4u_page_url( 'blog' ) );
-		$items[] = array( 'label' => get_the_title(), 'url' => '' );
-	} elseif ( is_page() ) {
-		foreach ( array_reverse( get_post_ancestors( get_the_ID() ) ) as $ancestor ) {
-			$items[] = array( 'label' => get_the_title( $ancestor ), 'url' => (string) get_permalink( $ancestor ) );
-		}
-		$items[] = array( 'label' => get_the_title(), 'url' => '' );
-	} elseif ( is_search() ) {
-		$items[] = array( 'label' => __( 'Search results', 'build4u' ), 'url' => '' );
-	} elseif ( is_404() ) {
-		$items[] = array( 'label' => __( 'Page not found', 'build4u' ), 'url' => '' );
-	} elseif ( is_home() ) {
-		$items[] = array( 'label' => __( 'Blog', 'build4u' ), 'url' => '' );
-	} elseif ( is_archive() ) {
-		$items[] = array( 'label' => wp_strip_all_tags( get_the_archive_title() ), 'url' => '' );
-	}
-
-	return $items;
-}
-
-/**
- * Breadcrumbs (Home › Services › Website4U).
- */
-function b4u_breadcrumbs() {
-	$items = b4u_breadcrumb_items();
-	if ( ! $items ) {
-		return;
-	}
-	?>
-	<nav class="breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'build4u' ); ?>">
-		<ol>
-			<?php foreach ( $items as $index => $item ) : ?>
-				<li>
-					<?php if ( $item['url'] && $index < count( $items ) - 1 ) : ?>
-						<a href="<?php echo esc_url( $item['url'] ); ?>"><?php echo esc_html( $item['label'] ); ?></a>
-					<?php else : ?>
-						<span aria-current="page"><?php echo esc_html( $item['label'] ); ?></span>
-					<?php endif; ?>
-					<?php if ( $index < count( $items ) - 1 ) : ?>
-						<?php echo b4u_icon( 'chevron-right', 'breadcrumbs__sep' ); ?>
-					<?php endif; ?>
-				</li>
-			<?php endforeach; ?>
-		</ol>
-	</nav>
-	<?php
-}
-
-/**
- * Contextual CTA band repeated at decision points.
- *
- * @param array $args Overrides.
- */
-function b4u_cta_band( $args = array() ) {
-	$args = wp_parse_args( $args, array(
-		'title'      => 'Tell us what you are trying to fix.',
-		'lead'       => 'A 20-minute call is usually enough to say whether we are the right partner — and what we would do first.',
-		'primary'    => array( 'label' => 'Get a free digital presence review', 'url' => b4u_page_url( 'contact' ) ),
-		'secondary'  => array( 'label' => 'WhatsApp us', 'url' => b4u_whatsapp_url() ),
-		'note'       => 'No sales script. No obligation. Replies within one business day.',
-	) );
-	?>
-	<section class="cta-band" aria-labelledby="cta-band-title">
-		<div class="container">
-			<div class="cta-band__inner" data-reveal>
-				<div class="cta-band__copy">
-					<p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>Next step</p>
-					<h2 id="cta-band-title"><?php echo esc_html( $args['title'] ); ?></h2>
-					<p><?php echo esc_html( $args['lead'] ); ?></p>
-					<p class="cta-band__note"><?php echo b4u_icon( 'clock', 'icon--xs' ); ?><?php echo esc_html( $args['note'] ); ?></p>
-				</div>
-				<div class="cta-band__actions">
-					<?php
-					echo b4u_button( $args['primary']['label'], $args['primary']['url'], 'light', array( 'icon' => 'arrow-right' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-					echo b4u_button( $args['secondary']['label'], $args['secondary']['url'], 'outline-light', array( 'icon' => 'message', 'external' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-					?>
-					<p class="cta-band__contact">
-						<a href="tel:+917007607191"><?php echo b4u_icon( 'phone', 'icon--xs' ); ?>+91 700 760 7191</a>
-						<a href="mailto:support@build4u.in"><?php echo b4u_icon( 'mail', 'icon--xs' ); ?>support@build4u.in</a>
-					</p>
-				</div>
-			</div>
-		</div>
-	</section>
-	<?php
-}
-
-/**
- * Related service links for the foot of a service page.
- *
- * @param string $exclude Service key to omit.
- */
-function b4u_related_services( $exclude = '' ) {
-	$services = b4u_services();
-	unset( $services[ $exclude ] );
-	?>
-	<section class="section section--tight" aria-labelledby="related-services-title">
-		<div class="container">
-			<div class="section-head">
-				<p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Connected services</p>
-				<h2 id="related-services-title">One partner, five disciplines.</h2>
-				<p class="section-head__lead">Each service stands on its own. Together they share one lead record, one measurement model and one accountable team.</p>
-			</div>
-			<div class="related-grid">
-				<?php foreach ( $services as $key => $service ) : ?>
-					<a class="related-card" href="<?php echo esc_url( b4u_service_url( $key ) ); ?>" data-reveal>
-						<span class="related-card__icon"><?php echo b4u_icon( $service['icon'] ); ?></span>
-						<span class="related-card__name"><?php echo esc_html( $service['name'] ); ?></span>
-						<span class="related-card__benefit"><?php echo esc_html( $service['benefit'] ); ?></span>
-						<span class="related-card__cta">Explore <?php echo esc_html( $service['name'] ); ?><?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></span>
-					</a>
-				<?php endforeach; ?>
-			</div>
-		</div>
-	</section>
-	<?php
-}
-
-/**
- * FAQ accordion. Uses native <details> so it works without JavaScript.
- *
- * @param array  $items   Array of label/answer pairs.
- * @param string $heading Optional heading.
- * @param string $id      ID for the heading.
- */
-function b4u_faq( $items, $heading = '', $id = 'faq-title' ) {
-	if ( ! $items ) {
-		return;
-	}
-	?>
-	<div class="faq-block">
-		<?php if ( $heading ) : ?>
-			<h2 id="<?php echo esc_attr( $id ); ?>" class="faq-block__title"><?php echo esc_html( $heading ); ?></h2>
-		<?php endif; ?>
-		<div class="faq-list" data-faq>
-			<?php foreach ( $items as $index => $item ) : ?>
-				<details class="faq-item" data-reveal<?php echo 0 === $index ? ' open' : ''; ?>>
-					<summary>
-						<span><?php echo esc_html( $item['q'] ); ?></span>
-						<span class="faq-item__marker" aria-hidden="true"><?php echo b4u_icon( 'plus' ); ?></span>
-					</summary>
-					<div class="faq-item__body"><p><?php echo wp_kses_post( $item['a'] ); ?></p></div>
-				</details>
-			<?php endforeach; ?>
-		</div>
-	</div>
-	<?php
-}
-
-/**
- * Plans (custom-quoted, no invented prices).
- *
- * @return array<string,array<string,mixed>>
- */
-function b4u_plans() {
-	return array(
-		'starter' => array(
-			'name'    => 'Starter',
-			'for'     => 'A first serious website or a focused fix.',
-			'price'   => 'Custom quote',
-			'summary' => 'One clear digital job done properly — usually a conversion-led website with WhatsApp and CRM capture built in.',
-			'includes'=> array( 'Up to 6 core pages', 'Lead capture to CRM + WhatsApp click-to-chat', 'Mobile-first build, sub-2s target', 'Basic on-page SEO and schema', '30-day post-launch support' ),
-			'once'    => 'Design, build, content structure, integrations and launch.',
-			'monthly' => 'Optional care plan (updates, backups, monitoring).',
-			'icon'    => 'layout',
-		),
-		'growth'  => array(
-			'name'    => 'Growth',
-			'for'     => 'A business ready to be found and followed up.',
-			'price'   => 'Custom quote',
-			'summary' => 'Website plus the demand engine: SEO research, WhatsApp automation and email nurture on one lead record.',
-			'includes'=> array( 'Everything in Starter', 'SEO research sprint + query map', 'WhatsApp Business Platform setup', 'Email nurture and consent capture', 'Monthly reporting on enquiries' ),
-			'once'    => 'Website, integrations, tracking and the first content sprint.',
-			'monthly' => 'SEO and content cadence, campaign management, reporting.',
-			'icon'    => 'bolt',
-			'popular' => true,
-		),
-		'scale'   => array(
-			'name'    => 'Scale',
-			'for'     => 'Multi-service operations with real volume.',
-			'price'   => 'Custom quote',
-			'summary' => 'Custom development, automation and integration work across the stack, with one accountable roadmap.',
-			'includes'=> array( 'Everything in Growth', 'Custom modules and API integrations', 'Payment gateway without WooCommerce', 'Automation queue and scheduling', 'Quarterly roadmap and review' ),
-			'once'    => 'Discovery, architecture, build and migration.',
-			'monthly' => 'Retained engineering, automation and optimisation.',
-			'icon'    => 'layers',
-		),
-	);
-}
 
 /**
  * Lead form markup. Posts to the REST endpoint with a graceful fallback.
@@ -751,78 +465,45 @@ function b4u_lead_form( $args = array() ) {
 	<?php
 }
 
-/**
- * Contact detail card used on contact, footer and CTA areas.
- *
- * @param bool $show_address Include the postal address.
- */
-function b4u_contact_details( $show_address = true ) {
-	$c = b4u_contact();
-	?>
-	<ul class="contact-details">
-		<li>
-			<span class="contact-details__icon"><?php echo b4u_icon( 'mail' ); ?></span>
-			<span>
-				<small>Email</small>
-				<a href="mailto:<?php echo esc_attr( $c['email'] ); ?>"><?php echo esc_html( $c['email'] ); ?></a>
-			</span>
-		</li>
-		<li>
-			<span class="contact-details__icon"><?php echo b4u_icon( 'phone' ); ?></span>
-			<span>
-				<small>Phone</small>
-				<a href="tel:<?php echo esc_attr( $c['phone_raw'] ); ?>"><?php echo esc_html( $c['phone'] ); ?></a>
-			</span>
-		</li>
-		<li>
-			<span class="contact-details__icon"><?php echo b4u_icon( 'message' ); ?></span>
-			<span>
-				<small>WhatsApp</small>
-				<a href="<?php echo esc_url( b4u_whatsapp_url() ); ?>" target="_blank" rel="noopener noreferrer">Start a chat</a>
-			</span>
-		</li>
-		<?php if ( $show_address ) : ?>
-			<li>
-				<span class="contact-details__icon"><?php echo b4u_icon( 'pin' ); ?></span>
-				<span>
-					<small>Office</small>
-					<address><?php echo esc_html( $c['address'] ); ?></address>
-				</span>
-			</li>
-		<?php endif; ?>
-	</ul>
-	<?php
-}
 
 /**
- * Small "illustrative" badge for any sample figure.
+ * Breadcrumb trail as data, used by the schema graph.
  *
- * @param string $text Badge text.
+ * @return array<int,array{label:string,url:string}>
  */
-function b4u_illustrative( $text = 'Illustrative sample data' ) {
-	return '<span class="illus-badge" title="' . esc_attr__( 'Sample figures for demonstration — not client results.', 'build4u' ) . '">' . b4u_icon( 'info', 'icon--xs' ) . esc_html( $text ) . '</span>';
-}
+function b4u_breadcrumb_items() {
+	$items = array(
+		array(
+			'label' => __( 'Home', 'build4u' ),
+			'url'   => home_url( '/' ),
+		),
+	);
 
-/**
- * Render a sticky split section: shorter column stays put while the taller one
- * scrolls. Side is decided by measured heights in JS, with a CSS fallback.
- *
- * @param array $args left/right HTML and options.
- */
-function b4u_split( $args = array() ) {
-	$args = wp_parse_args( $args, array(
-		'id'     => '',
-		'left'   => '',
-		'right'  => '',
-		'ratio'  => '5-7',
-		'sticky' => true,
-		'class'  => '',
-	) );
-	$id_attr = $args['id'] ? ' id="' . esc_attr( $args['id'] ) . '"' : '';
-	?>
-	<div class="split split--<?php echo esc_attr( $args['ratio'] ); ?> <?php echo esc_attr( $args['class'] ); ?>"<?php echo $id_attr; // phpcs:ignore ?><?php echo $args['sticky'] ? ' data-sticky-split' : ''; ?>>
-		<div class="split__col split__col--left"><?php echo wp_kses_post( $args['left'] ); ?></div>
-		<div class="split__col split__col--right"><?php echo wp_kses_post( $args['right'] ); ?></div>
-	</div>
-	<?php
+	if ( is_front_page() ) {
+		return $items;
+	}
+
+	if ( is_singular() ) {
+		$ancestors = array_reverse( get_post_ancestors( get_queried_object_id() ) );
+		foreach ( $ancestors as $ancestor ) {
+			$items[] = array(
+				'label' => get_the_title( $ancestor ),
+				'url'   => (string) get_permalink( $ancestor ),
+			);
+		}
+		$items[] = array(
+			'label' => get_the_title(),
+			'url'   => (string) get_permalink(),
+		);
+		return $items;
+	}
+
+	if ( is_archive() ) {
+		$items[] = array(
+			'label' => wp_strip_all_tags( get_the_archive_title() ),
+			'url'   => '',
+		);
+	}
+
+	return $items;
 }

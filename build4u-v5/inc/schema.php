@@ -227,30 +227,6 @@ function b4u_output_schema() {
 		);
 	}
 
-	$faq_context = b4u_current_faq_context();
-	if ( $faq_context ) {
-		$faqs = b4u_faqs( $faq_context );
-		if ( $faqs ) {
-			$graph[] = array(
-				'@type'      => 'FAQPage',
-				'@id'        => $url . '#faq',
-				'mainEntity' => array_map(
-					static function ( $faq ) {
-						return array(
-							'@type'          => 'Question',
-							'name'           => $faq['q'],
-							'acceptedAnswer' => array(
-								'@type' => 'Answer',
-								'text'  => wp_strip_all_tags( $faq['a'] ),
-							),
-						);
-					},
-					$faqs
-				),
-			);
-		}
-	}
-
 	$graph = apply_filters( 'b4u_schema_graph', $graph );
 
 	$payload = array(
