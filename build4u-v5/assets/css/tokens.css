@@ -1,97 +1,75 @@
 /* ==========================================================================
-   Build4U V6 — tokens
-   A studio-ledger design language: bone paper, ink slabs, copper accents,
-   hairline rules, monospace indices. Nothing rounded, nothing glassy.
+   Build4U V6.1 — tokens
+   "Poster": ink canvas, bone slabs, vermilion signal, acid-lime data.
+   Heavy graphics, hairline rules, monospace instrumentation.
    ========================================================================== */
 
 :root {
-	/* --- palette ------------------------------------------------------- */
-	--c-ink: #0e1411;
-	--c-ink-2: #17201b;
-	--c-ink-3: #24312a;
-	--c-bone: #f4f1e9;
-	--c-bone-2: #eae4d7;
-	--c-bone-3: #ded6c4;
-	--c-paper: #fffcf6;
-	--c-copper: #b45f2b;
-	--c-copper-2: #8f4a1f;
-	--c-copper-soft: #f2dccd;
-	--c-sage: #5f7c6b;
-	--c-sage-soft: #d9e2d6;
+	/* --- surface ------------------------------------------------------- */
+	--ink: #0b0b0c;
+	--ink-1: #101014;
+	--ink-2: #16161c;
+	--ink-3: #1e1e26;
+	--ink-4: #262630;
 
-	/* text */
-	--c-text: #222b25;
-	--c-text-soft: #55635a;
-	--c-text-mute: #6d7a71;
-	--c-on-ink: #f4f1e9;
-	--c-on-ink-soft: #c3c9bf;
-	--c-on-ink-mute: #97a096;
+	--paper: #f2efe6;
+	--paper-1: #e9e4d6;
+	--paper-2: #dcd5c2;
+	--paper-card: #fffdf7;
 
-	/* lines */
-	--c-line: rgba(14, 20, 17, 0.14);
-	--c-line-2: rgba(14, 20, 17, 0.24);
-	--c-line-strong: rgba(14, 20, 17, 0.4);
-	--c-line-ink: rgba(244, 241, 233, 0.16);
-	--c-line-ink-2: rgba(244, 241, 233, 0.28);
+	/* --- signal -------------------------------------------------------- */
+	--accent: #ff4a17;
+	--accent-2: #ff8a5c;
+	--accent-deep: #d4360a;
+	--accent-wash: rgba(255, 74, 23, 0.12);
+	--lime: #d6f24b;
+	--lime-wash: rgba(214, 242, 75, 0.14);
 
-	/* states */
-	--c-error: #a3271c;
-	--c-success: #2f6b47;
+	/* --- text on ink --------------------------------------------------- */
+	--on: #f4f1e9;
+	--on-2: #a9a9b3;
+	--on-3: #75757f;
+
+	/* --- text on paper ------------------------------------------------- */
+	--tx: #0d0d10;
+	--tx-2: #3e3e46;
+	--tx-3: #6b6b75;
+
+	/* --- rules --------------------------------------------------------- */
+	--rule-ink: rgba(244, 241, 233, 0.14);
+	--rule-ink-2: rgba(244, 241, 233, 0.26);
+	--rule-paper: rgba(13, 13, 16, 0.14);
+	--rule-paper-2: rgba(13, 13, 16, 0.26);
 
 	/* --- type ---------------------------------------------------------- */
-	--font-sans: "IBM Plex Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-	--font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+	--sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	--mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
+	--fs-display: clamp(2.6rem, 5.8vw, 4.9rem);
+	--fs-h1: clamp(2.15rem, 3.6vw, 3.4rem);
+	--fs-h2: clamp(1.8rem, 2.8vw, 2.7rem);
+	--fs-h3: clamp(1.12rem, 1.4vw, 1.32rem);
 	--fs-body: 1.0625rem;
-	--fs-small: 0.9375rem;
-	--fs-micro: 0.8125rem;
+	--fs-lead: clamp(1.06rem, 1.25vw, 1.22rem);
 	--fs-label: 0.6875rem;
-	--fs-lead: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
-	--fs-h3: clamp(1.1875rem, 1rem + 0.55vw, 1.375rem);
-	--fs-h2: clamp(1.875rem, 1.1rem + 2.6vw, 3.25rem);
-	--fs-h1: clamp(2.25rem, 1.2rem + 4vw, 4.25rem);
-	--fs-display: clamp(2.75rem, 1rem + 6.4vw, 6rem);
 
-	--lh-tight: 0.98;
-	--lh-heading: 1.05;
-	--lh-body: 1.7;
-	--tr-tight: -0.035em;
-	--tr-label: 0.16em;
-
-	/* --- space --------------------------------------------------------- */
-	--s-1: 4px;
-	--s-2: 8px;
-	--s-3: 12px;
-	--s-4: 16px;
-	--s-5: 24px;
-	--s-6: 32px;
-	--s-7: 48px;
-	--s-8: 64px;
-	--s-9: 88px;
-	--s-10: 120px;
-
-	--gutter: clamp(20px, 4vw, 56px);
-	--section-y: clamp(64px, 7vw, 120px);
-	--container: 1240px;
-	--container-narrow: 760px;
-
-	/* --- structure ----------------------------------------------------- */
+	/* --- geometry ------------------------------------------------------ */
+	--container: 1300px;
+	--gutter: clamp(18px, 4.2vw, 48px);
 	--radius: 2px;
-	--radius-lg: 3px;
-	--header-h: 78px;
+	--section-y: clamp(60px, 7vw, 112px);
+	--header-h: 72px;
+	--utility-h: 34px;
+	--ease: cubic-bezier(0.22, 0.68, 0.18, 1);
 
-	--shadow-sheet: 0 24px 48px -36px rgba(14, 20, 17, 0.5);
-	--shadow-plate: 0 2px 0 rgba(14, 20, 17, 0.04);
-
-	/* --- motion -------------------------------------------------------- */
-	--ease: cubic-bezier(0.2, 0.7, 0.3, 1);
-	--dur: 200ms;
-	--dur-slow: 520ms;
+	/* --- state --------------------------------------------------------- */
+	--ok: #4fbf86;
+	--err: #ff6a4d;
 }
 
 @media (max-width: 900px) {
 	:root {
-		--header-h: 68px;
-		--section-y: clamp(52px, 8vw, 80px);
+		--header-h: 62px;
+		--utility-h: 0px;
 	}
 }

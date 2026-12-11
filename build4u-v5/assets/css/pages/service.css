@@ -1,18 +1,14 @@
-/* Service pages — the hero aside sits slightly narrower than the copy. */
-.page-hero__grid--split {
-	grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+/* Service pages */
+
+.page-hero + .section--tight .figures {
+	margin-top: 4px;
 }
 
-.step__body {
-	max-width: 46ch;
+.section--scope .scope__art {
+	max-width: 520px;
 }
 
-.price-grid .price__for {
-	min-height: 3.2em;
-}
-
-@media (max-width: 960px) {
-	.page-hero__grid--split {
-		grid-template-columns: 1fr;
-	}
+.section--diagram .diagram__art .scene {
+	max-height: 620px;
+	object-fit: contain;
 }

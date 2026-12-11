@@ -181,11 +181,20 @@ Content strategy, keyword clusters and the 12-week calendar: [`docs/content-plan
 
 ## 13. QA status
 
-Static verification is complete: 49/49 PHP files parse, 8/8 JS modules pass `node --check`, 17/17 stylesheets balance, `theme.json` validates, no undefined `b4u_*` functions, all icon names and CSS tokens resolve, one H1 per template, and every meta description is ≤155 characters.
+Static verification is complete: 49/49 PHP files parse, 8/8 JS modules pass `node --check`, 18/18 stylesheets balance, `theme.json` validates, no undefined `b4u_*` functions, all icon names and CSS tokens resolve, one H1 per template, and every meta description is ≤155 characters.
 
 Lighthouse, axe, screenshot and keyboard evidence have **not** been produced yet — they require a running WordPress install. The exact test matrix, targets and the defects already fixed are in [`docs/qa-report.md`](docs/qa-report.md).
 
 ## 14. Changelog
+
+### 6.1.0
+* **Graphics-heavy V6.** 6.0 read as a ledger; 6.1 is the poster version: ink canvas, vermilion signal, lime for live data, and a drawn figure in every section. Same 19 pages, same installer, same copy spine — entirely new visual system.
+* **18 inline SVG scenes** replace the old line diagrams: CRM pipeline board, orbit (five channels into one record), isometric stack, enquiry path, growth chart, page system, browser plate, WhatsApp phone thread, funnel, twelve-system network, capability radar, Lighthouse gauge, content calendar, SERP, campaign room, code editor, dot matrix, capability ring — plus six mini plates for bento tiles. All geometry, no images.
+* **New homepage (13 sections):** poster hero with the pipeline board, accent ticker, four figures, bento disciplines, orbit diagram, browser showcase, WhatsApp phone showcase, three cases, quote, plans, process rail, FAQ, CTA.
+* **Every page ≥10 sections** — home 13, services and all service/vertical pages 12, about 11, pricing, work, contact, journal, thank-you, privacy and terms 10 each. Contact, journal, thank-you, privacy and terms gained the sections they were short of.
+* **New design system:** `tokens.css`, `base.css`, `graphics.css`, `components.css` (20 blocks), `mega-menu.css`, 13 page layers. Hairline 1px grids instead of card borders, corner-tick figure plates, alternating ink/paper section rhythm, mono instrumentation.
+* **Header and footer restyled** for the ink canvas; mega menu rebuilt as a bone plate on ink with a vermilion rule and an ink foot bar.
+* **Legal pages** gained five real sections each (what we hold, boundaries, retention, enforcement / scope, exclusions, payments, delivery) instead of a wall of prose.
 
 ### 6.0.0
 * **A different design language, not a repaint.** V6 “Ledger”: bone paper, ink slabs, copper accent, hairline rules, visible grid, monospace indices. Soft rounded cards, glass gradients and floating orbs are gone.

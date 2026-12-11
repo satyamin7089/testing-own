@@ -1,14 +1,18 @@
-/* Services hub — ledger rows breathe a little wider than the homepage. */
-.row__title {
-	font-size: clamp(1.375rem, 1.05rem + 1vw, 1.875rem);
+/* Services hub */
+
+.section--services-index .bento {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.row__body {
-	max-width: 52ch;
-}
-
-@media (min-width: 1001px) {
-	.row {
-		grid-template-columns: 72px minmax(0, 1fr) minmax(0, 0.85fr) auto;
-	}
+.services-note {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 26px;
+	padding-top: 18px;
+	border-top: 1px solid var(--rule);
+	font-family: var(--mono);
+	font-size: 10px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--fg-3);
 }

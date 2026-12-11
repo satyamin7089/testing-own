@@ -1,82 +1,159 @@
-# Design tokens — V6 “Ledger”
+# Design tokens — Build4U 6.1 "Poster"
 
-V6 is a deliberate break from the V5 look. V5 was soft: ice-white cards, rounded
-corners, glassy gradients, floating orbs. V6 is a **studio ledger**: bone paper,
-ink slabs, one copper accent, hairline rules, monospace indices and a
-grid you can see. Nothing is rounded, nothing is glassy, nothing floats without
-a line around it.
+The lockstep reference for colour, type, spacing, geometry and the graphic
+vocabulary. If a value is not in this file, it does not belong in the theme.
 
-## Palette
+---
+
+## 1. Idea
+
+6.0 was a ledger: bone paper, hairlines, restraint. 6.1 is the poster version of
+the same business — ink canvas, one hot signal, and a **drawing in every
+section** instead of a paragraph.
+
+Three rules hold it together:
+
+1. **Every section carries a figure.** Not decoration: a pipeline, a funnel, a
+   SERP, a calendar, a gauge. If a section has no argument to draw, it does not
+   ship.
+2. **Graphics are geometry, never pictures.** All artwork is inline SVG built
+   from lines, bars, arcs and type. No rasters, no icon libraries, no
+   illustrations downloaded from anywhere.
+3. **One accent does the shouting.** Vermilion for signal. Acid lime marks live
+   data only (SLA, online, newsletter). Everything else is ink and bone.
+
+## 2. Palette
+
+| Token | Value | Role |
+| --- | --- | --- |
+| `--ink` | `#0b0b0c` | Page canvas |
+| `--ink-1` | `#101014` | CTA band, deep panels |
+| `--ink-2` | `#16161c` | Cards, scene plates |
+| `--ink-3` | `#1e1e26` | Nested chips, skeleton bars |
+| `--ink-4` | `#262630` | Tracks, rails |
+| `--paper` | `#f2efe6` | Bright sections |
+| `--paper-1` | `#e9e4d6` | Table heads, secondary fills |
+| `--paper-2` | `#dcd5c2` | Hairlines on paper |
+| `--paper-card` | `#fffdf7` | Cards on paper |
+| `--accent` | `#ff4a17` | Signal: labels, links, primary buttons |
+| `--accent-2` | `#ff8a5c` | Hover |
+| `--accent-deep` | `#d4360a` | Text-safe accent on paper |
+| `--lime` | `#d6f24b` | Live data only |
+| `--on` | `#f4f1e9` | Text on ink |
+| `--on-2` | `#a9a9b3` | Secondary on ink |
+| `--on-3` | `#75757f` | Tertiary on ink |
+| `--tx` | `#0d0d10` | Text on paper |
+| `--tx-2` | `#3e3e46` | Secondary on paper |
+| `--tx-3` | `#6b6b75` | Tertiary on paper |
+
+**Tone scoping.** `.section` sets the ink foreground set; `.section--paper` swaps
+it for the paper set. Components read `--fg`, `--fg-2`, `--fg-3`, `--rule`,
+`--card`, `--card-fg`, so no component needs a paper variant. Panels and figure
+plates stay ink on both tones — that is what makes them read as printed plates.
+
+## 3. Type
+
+IBM Plex Sans 400/500/600/700, IBM Plex Mono 400/500 — self-hosted WOFF2, latin
+subset, preloaded: Sans 600, Sans 400, Mono 400.
 
 | Token | Value | Use |
-|-------|-------|-----|
-| `--c-ink` | `#0e1411` | Dark slabs, primary buttons, diagrams |
-| `--c-ink-2` | `#17201b` | Dark section panels |
-| `--c-ink-3` | `#24312a` | Hover state on dark plates |
-| `--c-bone` | `#f4f1e9` | Page canvas |
-| `--c-bone-2` | `#eae4d7` | Inputs, insets |
-| `--c-paper` | `#fffcf6` | Cards, plates, forms |
-| `--c-copper` | `#b45f2b` | The only accent: indices, arrows, rules |
-| `--c-copper-soft` | `#f2dccd` | Accent on ink |
-| `--c-sage` | `#5f7c6b` | Secondary, rarely used |
-| `--c-text` | `#222b25` | Body |
-| `--c-text-soft` | `#55635a` | Secondary body |
-| `--c-text-mute` | `#6d7a71` | Labels, captions |
-| `--c-on-ink` | `#f4f1e9` | Text on ink |
-| `--c-on-ink-soft` | `#c3c9bf` | Secondary text on ink |
-| `--c-on-ink-mute` | `#97a096` | Labels on ink |
+| --- | --- | --- |
+| `--fs-display` | `clamp(2.6rem, 5.8vw, 4.9rem)` | Homepage hero, CTA title |
+| `--fs-h1` | `clamp(2.15rem, 3.6vw, 3.4rem)` | Page hero title |
+| `--fs-h2` | `clamp(1.8rem, 2.8vw, 2.7rem)` | Section titles |
+| `--fs-h3` | `clamp(1.12rem, 1.4vw, 1.32rem)` | Tile headings |
+| `--fs-body` | `1.0625rem` / 1.62 | Body |
+| `--fs-lead` | `clamp(1.06rem, 1.25vw, 1.22rem)` | Hero and section leads |
+| `--fs-label` | `0.6875rem` | Mono labels, `.16em` tracking |
 
-Hairlines: `--c-line` (`rgba(14,20,17,.14)`), `--c-line-2` (`.24`), `--c-line-strong` (`.4`), and `--c-line-ink` / `--c-line-ink-2` for dark slabs.
+Display weight 700, tracking `-0.055em`, line-height 0.9. Section titles weight
+600, tracking `-0.04em`. Mono labels are uppercase, `0.18em`–`0.2em` tracking,
+never larger than 11px except the rail numerals.
 
-## Type
+## 4. Geometry
 
-Two families, both IBM Plex, both self-hosted:
+| Token | Value |
+| --- | --- |
+| `--container` | `1300px` |
+| `--gutter` | `clamp(18px, 4.2vw, 48px)` |
+| `--radius` | `2px` |
+| `--section-y` | `clamp(60px, 7vw, 112px)` |
+| `--header-h` | `72px` / 62px under 900 |
+| `--utility-h` | `34px` / 0 under 900 |
 
-| Role | Family | Weights | Files |
-|------|--------|---------|-------|
-| Display, headings, body | IBM Plex Sans | 400 / 500 / 600 / 700 | 4 × WOFF2 |
-| Labels, indices, numbers, table heads | IBM Plex Mono | 400 / 500 | 2 × WOFF2 |
+**Hairline grids.** Repeated items (bento tiles, figures, steps, prices, cases,
+case results) are built with `gap: 1px; background: var(--rule)` on a solid card
+fill. That gives a true 1px rule at any zoom, no border doubling, and collapses
+cleanly to one column.
 
-* Headings use weight **500**, tracking `-0.035em`, line-height `0.98`–`1.05`.
-* `--fs-display` `clamp(2.75rem, 1rem + 6.4vw, 6rem)` (hero).
-* `--fs-h1` `clamp(2.25rem, 1.2rem + 4vw, 4.25rem)` (inner banners).
-* `--fs-h2` `clamp(1.875rem, 1.1rem + 2.6vw, 3.25rem)` (section heads).
-* Body 17px / 1.7. Labels are 11px mono, uppercase, `0.16em` tracking.
-* Preloaded: Sans 600, Sans 400, Mono 400. Total 121 KB for six files.
+## 5. Section vocabulary
 
-## Space and structure
+| Block | Class root | What it draws |
+| --- | --- | --- |
+| Hero poster | `.hero-poster` | Eyebrow, display title, lead, actions, framed figure, 4-cell rail |
+| Ticker | `.ticker` | Duplicated mono strip, CSS translate, pauses on hover |
+| Figures | `.figures` | Four numerals, each with an accent sparkline |
+| Bento | `.bento` | Tiles with mini-scene art; first tile is the accent plate |
+| Split | `.split--7-5 / 6-6 / 5-7` | Copy + sticky aside (panel) |
+| Panel | `.panel` | Ink slab, numbered rows, accent top rule |
+| Steps | `.steps` | Four numbered stages on a hairline grid |
+| Rows | `.rows` | Index, title, body, arrow; accent wash on hover |
+| Timeline | `.timeline` | Year rail + body |
+| Cases | `.cases` | Art plate + results strip, sides alternate |
+| Prices | `.prices` | Three plates, middle inverted |
+| Quote | `.quote` | Oversized mark, balance-set text |
+| FAQ | `.faq` | Native `<details>`, plus/minus drawn in CSS |
+| CTA | `.cta` | Dot-matrix field, poster title, stacked actions |
+| Table | `.table` | Mono head, hairline rows, accent hover |
+| Scope | `.scope` | Copy + capability ring built from the pill list |
+| Showcase | `.showcase` | Copy + large device plate, mirrorable |
+| Diagram | `.diagram` | Copy + legend + full scene |
 
-* Space scale `--s-1`…`--s-10` (4 → 120px), `--gutter` `clamp(20px, 4vw, 56px)`.
-* `--container` 1240px; `--container-narrow` 760px.
-* Section rhythm `--section-y` `clamp(64px, 7vw, 120px)`.
-* Radii: `--radius: 2px`, `--radius-lg: 3px`. Nothing is pill-shaped except tags.
-* Header height 78px (68px under 900px), sticky, one hairline under it.
+## 6. The scenes
 
-## The visible grid
+All live in `templates/*.php` as literal SVG — no PHP functions, no JS.
 
-Two grid textures, both pure CSS:
+| Scene | ViewBox | Used on |
+| --- | --- | --- |
+| Pipeline board | 660×470 | Home hero, CRM |
+| Orbit (5 → 1) | 680×600 | Home diagram, Services hero |
+| Stack (4 layers) | 680×540 | About hero |
+| Enquiry path | 720×340 | Contact, thank-you, terms |
+| Growth chart | 640×420 | Pricing hero |
+| Page system | 640×440 | Work hero |
+| Browser plate | 760×520 | Home showcase, Website4U |
+| Phone thread | 380×680 | Home showcase, WhatsApp4U, Contact |
+| Funnel | 680×470 | Services, service pages |
+| Network (12 systems) | 700×520 | CRM, Ecosystem |
+| Radar | 580×500 | Technology |
+| Gauge | 520×400 | Technology, service pages |
+| Content calendar | 680×400 | Journal, SMO4U |
+| SERP | 700×470 | SEO4U, work case |
+| Campaign room | 700×460 | Marketing4U, work case |
+| Code editor | 700×460 | Custom development, privacy |
+| Dot matrix | 640×320 | CTA band, FAQ |
+| Capability ring | 680×600 | Scope bands (built from the pill list) |
+| Mini plates | 240×120 | Bento tiles, six variants |
 
-* `.hero::before` and `.page-hero::after` — vertical hairlines every 25% plus horizontal lines, masked so they fade out. This is what makes the page read as a drawing sheet.
-* `.grid-veil` — the same texture inside ink sections at 5% opacity, radial mask from the top-left.
+Scene rules: ink `#14141a` or `#0b0b0c` background, 1px strokes at 14–28%
+opacity, accent for the one thing that matters, mono 6–9px labels, no gradients
+except the single radial glow and the chart fill. Text inside SVG never exceeds
+11px and is never used for copy that must be read on a phone.
 
-## Artwork
+## 7. Motion
 
-All artwork is inline SVG or CSS. No raster images anywhere in the design.
+- Reveals: `[data-reveal]` → `.is-visible`, 14px rise, 0.7s, once.
+- Ticker: 46s linear loop, duplicated track, mobile-safe.
+- Hover: 3–4px arrow travel, card fill shift, tile art scale 1.04.
+- Everything is disabled under `prefers-reduced-motion`.
 
-| Where | How |
-|-------|-----|
-| Homepage hero | CRM pipeline board: SVG with four stages, nine enquiry cards, mono labels, “avg first reply 09 min” |
-| Service loop | SVG orbit: five stations around a hairlined core, `FIG. 01 — THE LOOP` |
-| Stack | SVG layered rows with numbered bands, `FIG. 02` |
-| Enquiry path | SVG five-box flow with copper arrows, `FIG. 03` |
-| Case chart | SVG bars + line with mono caption, `FIG. 04` |
-| Module grid | SVG 3×3 hairlines, `FIG. 05` |
-| Tile texture | CSS gradients + masked grids |
+## 8. Files
 
-Figures are captioned like drawings (`FIG. 04 — ILLUSTRATIVE SHAPE, NOT A CLIENT RESULT`) because that is the honest register: the diagrams explain a system, they are not client results.
-
-## Motion
-
-* Reveals: 14px rise, 520ms, only when `.js` is present and only once per element.
-* Hover: 200ms, colour and 3px shifts. No parallax, no scroll hijack.
-* Reduced motion: all transitions and reveals collapse to instant.
+```
+assets/css/tokens.css       palette, type, geometry
+assets/css/base.css         fonts, reset, typography, header, footer, forms, WP templates
+assets/css/graphics.css     scene plates, corner ticks, grid fields, ticker, reveal
+assets/css/components.css   the 20 blocks above
+assets/css/mega-menu.css    half-screen services panel
+assets/css/pages/*.css      thirteen per-template layers
+```

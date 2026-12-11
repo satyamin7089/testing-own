@@ -29,6 +29,7 @@ function b4u_enqueue_assets() {
 		'tokens'     => array( 'assets/css/tokens.css', array() ),
 		'base'       => array( 'assets/css/base.css', array( 'tokens' ) ),
 		'components' => array( 'assets/css/components.css', array( 'tokens' ) ),
+		'graphics'   => array( 'assets/css/graphics.css', array( 'tokens' ) ),
 		'nav'        => array( 'assets/css/mega-menu.css', array( 'tokens' ) ),
 	);
 

@@ -1,0 +1,189 @@
+/* ==========================================================================
+   Build4U V6.1 — graphics
+   The SVG plates: frames, corner ticks, grid fields, ticker, glows.
+   ========================================================================== */
+
+/* --- scene plates -------------------------------------------------------- */
+.scene {
+	display: block;
+	width: 100%;
+	height: auto;
+	background: var(--ink-2);
+}
+
+.scene--mini {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* A framed plate with instrument corner ticks. Used for every big figure. */
+.plate {
+	position: relative;
+	background: var(--ink-2);
+	border: 1px solid var(--rule-ink);
+	padding: 0;
+	overflow: hidden;
+}
+
+.plate::before,
+.plate::after {
+	content: "";
+	position: absolute;
+	width: 14px;
+	height: 14px;
+	border: 1.5px solid var(--accent);
+	z-index: 2;
+	pointer-events: none;
+}
+
+.plate::before {
+	top: -1.5px;
+	left: -1.5px;
+	border-right: 0;
+	border-bottom: 0;
+}
+
+.plate::after {
+	bottom: -1.5px;
+	right: -1.5px;
+	border-left: 0;
+	border-top: 0;
+}
+
+.hero-poster__art,
+.showcase__art,
+.diagram__art,
+.scope__art,
+.case__art,
+.faq__art {
+	position: relative;
+	margin: 0;
+	border: 1px solid var(--rule-ink);
+	background: var(--ink-2);
+	overflow: hidden;
+}
+
+.hero-poster__art::before,
+.showcase__art::before,
+.diagram__art::before,
+.scope__art::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border: 1px solid rgba(255, 74, 23, 0.35);
+	clip-path: polygon(0 0, 34px 0, 34px 1px, 1px 1px, 1px 34px, 0 34px,
+		0 100%, 34px 100%, 34px calc(100% - 1px), 1px calc(100% - 1px), 1px calc(100% - 34px), 0 calc(100% - 34px),
+		100% 100%, calc(100% - 34px) 100%, calc(100% - 34px) calc(100% - 1px), calc(100% - 1px) calc(100% - 1px),
+		calc(100% - 1px) calc(100% - 34px), 100% calc(100% - 34px), 100% 0, calc(100% - 34px) 0,
+		calc(100% - 34px) 1px, calc(100% - 1px) 1px, calc(100% - 1px) 34px, 100% 34px);
+	pointer-events: none;
+	z-index: 3;
+}
+
+/* --- grid fields --------------------------------------------------------- */
+.band__grid {
+	position: absolute;
+	inset: 0;
+	background-image:
+		linear-gradient(to right, rgba(244, 241, 233, 0.055) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(244, 241, 233, 0.055) 1px, transparent 1px);
+	background-size: 96px 96px;
+	mask-image: linear-gradient(to bottom, #000, transparent 92%);
+	pointer-events: none;
+}
+
+.section--paper .band__grid {
+	background-image:
+		linear-gradient(to right, rgba(13, 13, 16, 0.06) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(13, 13, 16, 0.06) 1px, transparent 1px);
+}
+
+/* --- ticker -------------------------------------------------------------- */
+.ticker {
+	position: relative;
+	overflow: hidden;
+	padding-block: 0;
+	background: var(--accent);
+	color: #150800;
+	border-block: 1px solid var(--accent-deep);
+}
+
+.ticker__track {
+	display: flex;
+	width: max-content;
+	animation: ticker 46s linear infinite;
+}
+
+.ticker__item {
+	display: inline-flex;
+	align-items: center;
+	gap: 26px;
+	padding: 12px 26px;
+	font-family: var(--mono);
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.ticker__item i {
+	width: 6px;
+	height: 6px;
+	background: #150800;
+	opacity: 0.55;
+	transform: rotate(45deg);
+}
+
+@keyframes ticker {
+	from { transform: translateX(0); }
+	to { transform: translateX(-50%); }
+}
+
+.ticker:hover .ticker__track {
+	animation-play-state: paused;
+}
+
+/* --- accent bars + hairlines -------------------------------------------- */
+.hair {
+	display: block;
+	height: 1px;
+	background: var(--rule);
+	border: 0;
+}
+
+.hair--accent {
+	background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+/* --- reveal -------------------------------------------------------------- */
+.js [data-reveal] {
+	opacity: 0;
+	transform: translateY(14px);
+	transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+.js [data-reveal].is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+/* --- responsive art ------------------------------------------------------ */
+@media (max-width: 900px) {
+	.scene {
+		width: 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ticker__track {
+		animation: none;
+	}
+
+	.js [data-reveal] {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+}

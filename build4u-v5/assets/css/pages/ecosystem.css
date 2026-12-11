@@ -1,9 +1,5 @@
-/* Ecosystem — the loop diagram is the centre of the page. */
-.diagram__art {
-	max-width: 640px;
-	margin-inline: auto;
-}
+/* Ecosystem */
 
-.diagram__legend li {
-	grid-template-columns: minmax(96px, 0.6fr) minmax(0, 1.4fr);
+.section--scope .pills li {
+	letter-spacing: 0.1em;
 }
