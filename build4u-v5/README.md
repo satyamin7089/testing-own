@@ -205,6 +205,10 @@ Lighthouse, axe, screenshot and keyboard evidence have **not** been produced yet
 
 ## 14. Changelog
 
+### 5.0.1
+* **Critical fix:** `b4u_template_key()` was defined twice — once in `functions.php` and once in `inc/helpers.php` — which raised a fatal "cannot redeclare" error on every request after activation. The single definition now lives in `inc/helpers.php`, and a front page without an assigned template always resolves to the `home` layer.
+* Verified every WordPress function called by the theme and plugin against WordPress 6.7.1 core source; no undefined calls remain.
+
 ### 5.0.0
 * Complete rebuild of the theme for Build4U.in: new light-first palette, Inter + IBM Plex Sans, `b4u_` prefix, `build4u` text domain.
 * 19 page templates, 8 block patterns, a keyboard-operable mega menu and a mobile drawer.

@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BUILD4U_VERSION', '5.0.0' );
+define( 'BUILD4U_VERSION', '5.0.1' );
 define( 'BUILD4U_DIR', get_template_directory() );
 define( 'BUILD4U_URI', get_template_directory_uri() );
 
@@ -47,34 +47,6 @@ function b4u_body_classes( $classes ) {
 	return $classes;
 }
 add_filter( 'body_class', 'b4u_body_classes' );
-
-/**
- * Current template key used for per-page CSS/JS and analytics attributes.
- *
- * @return string
- */
-function b4u_template_key() {
-	if ( is_404() ) {
-		return '404';
-	}
-	if ( is_search() ) {
-		return 'search';
-	}
-	if ( is_front_page() ) {
-		return 'home';
-	}
-	if ( is_page_template() ) {
-		$slug = get_page_template_slug();
-		return sanitize_html_class( str_replace( array( 'templates/', '.php' ), '', (string) $slug ) );
-	}
-	if ( is_singular( 'post' ) ) {
-		return 'single';
-	}
-	if ( is_home() || is_archive() ) {
-		return 'blog';
-	}
-	return 'default';
-}
 
 /**
  * Reading-time helper used by blog cards and single posts.
