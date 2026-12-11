@@ -1,20 +1,15 @@
-/* Contact — form on the left, direct details pinned on the right. */
-#enquiry .lead-form {
+/* Contact */
+
+#enquiry .split__col--main {
 	position: relative;
 }
 
-#enquiry .split__col:last-child .panel {
-	position: sticky;
-	top: calc(var(--header-h) + 24px);
+.contact-details {
+	margin-top: 4px;
 }
 
-.contact-details a,
-.contact-details > li > span {
-	align-items: center;
-}
-
-@media (max-width: 960px) {
-	#enquiry .split__col:last-child .panel {
-		position: static;
+@media (max-width: 900px) {
+	#enquiry .split__col--aside {
+		margin-top: 8px;
 	}
 }

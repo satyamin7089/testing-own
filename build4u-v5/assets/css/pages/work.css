@@ -1,14 +1,5 @@
-/* Work — case rows alternate the art to keep the scroll from flattening. */
-.case:nth-child(even) .case__art {
-	order: 2;
-}
+/* Work */
 
-.case__results strong {
-	font-size: 1.375rem;
-}
-
-@media (max-width: 900px) {
-	.case:nth-child(even) .case__art {
-		order: 0;
-	}
+.cases .case__art .scene {
+	max-height: 420px;
 }

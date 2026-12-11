@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BUILD4U_VERSION', '6.0.0' );
+define( 'BUILD4U_VERSION', '6.1.0' );
 define( 'BUILD4U_DIR', get_template_directory() );
 define( 'BUILD4U_URI', get_template_directory_uri() );
 

@@ -1,11 +1,5 @@
-/* Custom development — plates carry the engagement shapes. */
-.plate-grid--2 .plate {
-	min-height: 100%;
-}
+/* Custom development */
 
-.plate__body code {
-	font-family: var(--font-mono);
-	font-size: 0.8125em;
-	background: rgba(14, 20, 17, 0.06);
-	padding: 1px 4px;
+.section--diagram .diagram__art .scene {
+	max-height: 560px;
 }

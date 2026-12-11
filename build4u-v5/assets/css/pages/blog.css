@@ -1,23 +1,5 @@
-/* Journal — a simple three-column archive. */
-.post-grid {
-	margin-top: var(--s-5);
-}
+/* Journal index */
 
-.post-card__excerpt {
-	display: -webkit-box;
-	-webkit-line-clamp: 3;
-	-webkit-box-orient: vertical;
-	overflow: hidden;
-}
-
-@media (max-width: 1020px) {
-	.post-grid {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-}
-
-@media (max-width: 680px) {
-	.post-grid {
-		grid-template-columns: 1fr;
-	}
+.post-grid + .pagination {
+	margin-top: 36px;
 }

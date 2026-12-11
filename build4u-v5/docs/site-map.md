@@ -1,4 +1,4 @@
-# Build4U — site map (v5)
+# Build4U — site map (v6.1)
 
 19 templates, 15 canonical URLs plus WordPress archives. Every URL is reachable from the header, the footer or a contextual link, and no page is a dead end.
 
@@ -61,17 +61,43 @@ Activating the theme runs `inc/installer.php`:
 
 It is idempotent: an existing page with the same slug is reused and its content is never touched. Re-run it from **Appearance → Themes → Install demo pages**.
 
-## Sections per template (V6)
+## Sections per template (v6.1)
 
 | Template | Sections |
 |----------|----------|
-| `home.php` | 12 |
+| `home.php` | 13 |
 | `services.php` | 12 |
 | each `service-*.php` (5) | 12 |
 | `crm-integrations.php`, `custom-development.php`, `ecosystem.php`, `technology.php` | 12 |
-| `pricing.php` | 12 |
 | `about.php` | 11 |
-| `work.php`, `contact.php`, `blog.php`, `thank-you.php`, `privacy-policy.php`, `terms.php` | 10 |
+| `pricing.php`, `work.php`, `contact.php`, `blog.php`, `thank-you.php`, `privacy-policy.php`, `terms.php` | 10 |
 
 Every section is written inline in its template — no content arrays, no section
-helpers, no block patterns.
+helpers, no block patterns — and every section carries at least one inline SVG
+scene. Section rhythm alternates ink and paper automatically: each rendered
+section takes the opposite tone of the one before it, except bands that are
+always ink (diagram, scope, CTA) or always paper (quote).
+
+### Scenes per template
+
+| Template | Scenes |
+|----------|--------|
+| `home.php` | pipeline, ticker, orbit, browser, phone, phone (case), SERP (case), campaign (case), dot matrix ×2 |
+| `services.php` | orbit (hero), funnel, tags |
+| `service-website4u.php` | browser (hero), funnel, gauge |
+| `service-whatsapp4u.php` | phone (hero), funnel, gauge |
+| `service-seo4u.php` | SERP (hero), funnel, gauge |
+| `service-smo4u.php` | calendar (hero), funnel, gauge |
+| `service-marketing4u.php` | campaign (hero), funnel, gauge |
+| `crm-integrations.php` | network (hero), funnel, tags |
+| `custom-development.php` | code (hero), funnel, tags |
+| `ecosystem.php` | network (hero), funnel, tags |
+| `technology.php` | radar (hero), gauge, tags |
+| `about.php` | stack (hero), network |
+| `work.php` | grid (hero), phone / SERP / campaign for the three cases |
+| `pricing.php` | chart (hero) |
+| `contact.php` | phone (hero), flow, tags |
+| `blog.php` | calendar (hero), calendar (system) |
+| `thank-you.php` | flow |
+| `privacy-policy.php` | code (hero), code (rights) |
+| `terms.php` | radar (hero), flow |

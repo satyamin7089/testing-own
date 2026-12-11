@@ -16,89 +16,69 @@
 			"customDuotone": false,
 			"palette": [
 				{
-					"slug": "white",
-					"color": "#ffffff",
-					"name": "White"
-				},
-				{
-					"slug": "ice-50",
-					"color": "#f5f9ff",
-					"name": "Ice 50"
-				},
-				{
-					"slug": "ice-100",
-					"color": "#eaf2fe",
-					"name": "Ice 100"
-				},
-				{
-					"slug": "ice-200",
-					"color": "#dbe7fb",
-					"name": "Ice 200"
-				},
-				{
-					"slug": "navy-950",
-					"color": "#070d18",
-					"name": "Navy 950"
-				},
-				{
-					"slug": "navy-900",
-					"color": "#0b1220",
-					"name": "Navy 900"
-				},
-				{
-					"slug": "navy-800",
-					"color": "#0f1b2d",
-					"name": "Navy 800"
-				},
-				{
-					"slug": "navy-700",
-					"color": "#16243a",
-					"name": "Navy 700"
-				},
-				{
-					"slug": "blue-700",
-					"color": "#1d4ed8",
-					"name": "Blue 700"
-				},
-				{
-					"slug": "blue-600",
-					"color": "#2563eb",
-					"name": "Blue 600"
-				},
-				{
-					"slug": "blue-500",
-					"color": "#3b82f6",
-					"name": "Blue 500"
-				},
-				{
-					"slug": "blue-100",
-					"color": "#dbe7fe",
-					"name": "Blue 100"
-				},
-				{
-					"slug": "cyan-500",
-					"color": "#06b6d4",
-					"name": "Cyan 500"
-				},
-				{
-					"slug": "cyan-300",
-					"color": "#67e8f9",
-					"name": "Cyan 300"
-				},
-				{
 					"slug": "ink",
-					"color": "#0b1220",
+					"color": "#0b0b0c",
 					"name": "Ink"
 				},
 				{
+					"slug": "ink-2",
+					"color": "#16161c",
+					"name": "Ink 2"
+				},
+				{
+					"slug": "ink-3",
+					"color": "#262630",
+					"name": "Ink 3"
+				},
+				{
+					"slug": "paper",
+					"color": "#f2efe6",
+					"name": "Paper"
+				},
+				{
+					"slug": "paper-2",
+					"color": "#dcd5c2",
+					"name": "Paper 2"
+				},
+				{
+					"slug": "paper-card",
+					"color": "#fffdf7",
+					"name": "Paper card"
+				},
+				{
+					"slug": "accent",
+					"color": "#ff4a17",
+					"name": "Vermilion"
+				},
+				{
+					"slug": "accent-2",
+					"color": "#ff8a5c",
+					"name": "Vermilion light"
+				},
+				{
+					"slug": "lime",
+					"color": "#d6f24b",
+					"name": "Lime"
+				},
+				{
 					"slug": "text",
-					"color": "#26374a",
+					"color": "#0d0d10",
 					"name": "Body text"
 				},
 				{
 					"slug": "muted",
-					"color": "#55677d",
+					"color": "#3e3e46",
 					"name": "Muted text"
+				},
+				{
+					"slug": "on-ink",
+					"color": "#f4f1e9",
+					"name": "On ink"
+				},
+				{
+					"slug": "on-ink-muted",
+					"color": "#a9a9b3",
+					"name": "On ink muted"
 				}
 			],
 			"gradients": [

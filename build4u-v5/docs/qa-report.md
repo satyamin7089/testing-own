@@ -1,7 +1,9 @@
-# QA report — v6.0.0
+# QA report — v6.1.0
 
 **Status: static verification complete; runtime + visual verification not yet run.**
 
+> **v6.1.0 note.** Graphic-heavy rebuild: 18 inline SVG scenes, a new five-layer CSS system, a 13-section homepage, and every page at 10+ sections. All artwork was rendered in isolation with `@resvg/resvg-js` against the real IBM Plex WOFF2 files and inspected; the scene fixes from that pass are listed in §9. Page-level layout still needs a browser.
+>
 > **v6.0.0 note.** New design language, new homepage with the CRM pipeline hero, helpers deleted, all 19 templates at 10–12 sections, mono face added. Static checks below were re-run against this tree. Visual verification at breakpoints is still the reviewer's step.
 >
 > **v5.2.0 note.** Every page now ships 10–12 full sections with inline copy, the theme installs its own pages and templates on activation, all raster artwork is gone (inline SVG and CSS only), and the mega menu is centred instead of right-aligned. Defects found and fixed in this pass are listed in §9.
@@ -16,20 +18,24 @@ This environment has no PHP binary, no web server and no browser, so nothing in 
 |-------|------|-------|--------|
 | PHP syntax | php-parser 3.2.5 (node) | 40 theme files | **40/40 parsed, 0 errors** |
 | JavaScript syntax | `node --check` | 8 ES modules (incl. `pages/home.js`) | **8/8 OK** |
-| CSS brace balance | script | 17 stylesheets | **17/17 balanced** |
+| CSS brace balance | script | 18 stylesheets | **18/18 balanced** |
 | `theme.json` | `JSON.parse` | theme config | **valid, version 3** |
 | Custom function references | static scan | all `b4u_*` calls vs definitions | **0 undefined**, 0 duplicate definitions |
 | Icon sprite coverage | static scan | `b4u_icon()` names vs 39 symbols | **all resolved** (`chevron-right` added during QA) |
-| CSS custom properties | static scan | `var(--x)` vs definitions | **all resolved**, 86 tokens |
+| CSS custom properties | static scan | `var(--x)` vs definitions | **all resolved**, 74 tokens, 0 undefined |
 | Template key resolver | manual review | `b4u_template_key()` | **was missing; implemented** (page CSS would not have loaded) |
 | Meta lengths | script | 17 titles + 17 descriptions | **max title 54, max description 155** |
 | Single H1 | script | 19 templates | **exactly one H1 each** |
+| Section count | script | 19 templates | **all ≥10**: home 13, four verticals + services + services×5 at 12, about 11, six pages at 10 |
+| SVG scene render | `@resvg/resvg-js` | 18 scenes + 6 minis | **all render**, geometry inspected, 8 fixed in this pass |
+| Undefined CSS classes | static scan | template class attrs vs 18 stylesheets | **0 undefined** |
+| Duplicate IDs | script | 19 templates | **0** |
 | External hosts in code | grep | PHP/JS/CSS | only `wa.me`, `build4u.in`, `schema.org`, `w3.org`, `gnu.org` (license) — no CDN, no Google Fonts |
 | Placeholder copy | grep | PHP | **0** `lorem ipsum` / `TODO` / `coming soon` |
 | HTML tag balance | script | page templates | **balanced** (header/footer intentionally split) |
-| Weight | `gzip -9` | assets | CSS **14.8 KB gz** (home), JS **6.4 KB gz**, fonts **100 KB** (4 WOFF2), artwork 548 KB, theme 1.6 MB |
+| Weight | `gzip -9` | assets | CSS **16.2 KB gz**, JS **8.3 KB gz**, fonts **132 KB** (6 WOFF2), home HTML 102 KB raw / **14.4 KB gz**, theme 2.2 MB |
 | Dead references | grep | theme | no `build4u-core`, no REST endpoint, no Inter font files, no `hero-crm.js` |
-| Files | count | theme | 49 PHP (6,746 lines), 17 CSS, 8 JS, 7 WOFF2, 8 patterns |
+| Files | count | theme | 40 PHP (8,392 lines), 18 CSS, 8 JS, 6 WOFF2, no patterns |
 
 ## 2. Still to run on a real install
 
@@ -84,7 +90,16 @@ Script for the overflow sweep (run in the browser console on each template):
 23. **v6.0.0** — `b4u_page_hero()` was used by `index.php`, `page.php` and `search.php`; all six root templates were rewritten inline so the helper could be deleted safely.
 24. **v6.0.0** — the FAQ schema block depended on `inc/content.php`; the block and the file are gone, so there is no orphaned include.
 25. **v6.0.0** — pattern library removed with its registration call, because the section library is now inline per template.
-26. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
+26. **v6.1.0** — the phone scene's quick-reply chips were positioned with a broken prefix sum (`sum(list[:i])`), so all three chips stacked at the same x and their labels collided. Positions are now explicit. Found by rendering the scene, not by reading it.
+27. **v6.1.0** — the gauge arc swept through the bottom of the circle (wrong sweep direction for a top semicircle), drawing a broken hook. Rebuilt on the 180°→360° arc with a matching needle.
+28. **v6.1.0** — the campaign scene's fourth KPI card overlapped the attribution column by 140px. KPI cards narrowed to 112px on a 122px pitch.
+29. **v6.1.0** — the funnel carried floating percentages parked at the frame edge, detached from their rows. Removed; the shape and numbers carry the argument.
+30. **v6.1.0** — the content calendar was a random heat field, not a calendar. Rebuilt as 12 weeks × 5 slots with a fixed plan and a legend.
+31. **v6.1.0** — `.step` inherited the hairline grid's background, so the whole steps strip painted in rule colour. Cards now fill.
+32. **v6.1.0** — the network scene's outer nodes were bare dots with labels sitting on their own connector curves; nodes are now chips and the dot marks the chip's inner edge.
+33. **v6.1.0** — the stack scene printed each layer name twice (inside the slab and in the right hand annotation). Annotations now describe only.
+34. **v6.1.0** — portrait scenes in the hero (phone, 380×680) would have run 1,070px tall in a 600px column. `.hero-poster__art--portrait` caps them at 340px.
+35. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
 
 ## 4. Accessibility engineering already in the code (to be verified above)
 

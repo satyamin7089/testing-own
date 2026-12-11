@@ -13,108 +13,161 @@ get_header();
 ?>
 
 <div class="page">
-<section class="page-hero" aria-labelledby="page-title">
+<!-- 01 · Hero ------------------------------------------------------------- -->
+<section class="hero-poster" aria-labelledby="page-title">
 	<div class="container">
-		<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page">Services</span></nav>
-		<div class="page-hero__grid page-hero__grid--split">
-			<div class="page-hero__copy">
-				<p class="label">Services</p>
-				<h1 class="page-hero__title" id="page-title">Five disciplines. One team accountable for all of them.</h1>
-				<p class="page-hero__lead">Build4U builds the website, runs the WhatsApp channel, earns the search visibility, keeps the social presence honest and measures the campaigns — with one plan, one report and one person to call.</p>
-				<div class="btn-row"><a class="btn btn--primary" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Book a 20-minute call<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--secondary" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>">See pricing</a></div>
+		<div class="hero-poster__top">
+			<p class="label label--accent">Services</p>
+			<nav class="crumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span></nav>
+		</div>
+		<div class="hero-poster__body">
+			<div class="hero-poster__copy">
+				<h1 class="display" id="page-title">Five disciplines. One team accountable for all of them.</h1>
+				<p class="hero-poster__lead">Build4U builds the website, runs the WhatsApp channel, earns the search visibility, keeps the social presence honest and measures the campaigns — with one plan, one report and one person to call.</p>
+				<div class="btn-row"><a class="btn btn--primary" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>"><span>Book a 20-minute call</span><?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--secondary" href="<?php echo esc_url( b4u_page_url( 'pricing' ) ); ?>"><span>See pricing</span></a></div>
 				
 			</div>
-			<aside class="page-hero__aside"><p class="panel__title">At a glance</p><div class="facts"><div class="fact"><span class="fact__value">5</span><span class="fact__label">Disciplines in one team</span></div><div class="fact"><span class="fact__value">1</span><span class="fact__label">Plan and one invoice</span></div><div class="fact"><span class="fact__value">0</span><span class="fact__label">Plugins in the build</span></div></div></aside>
+			<figure class="hero-poster__art">
+				<svg class="scene" viewBox="0 0 680 600" role="img" aria-label="Five service channels orbiting one shared enquiry record" focusable="false"><title>Five service channels orbiting one shared enquiry record</title><rect width="680" height="600" fill="#0b0b0c"/><path d="M40 0V600M80 0V600M120 0V600M160 0V600M200 0V600M240 0V600M280 0V600M320 0V600M360 0V600M400 0V600M440 0V600M480 0V600M520 0V600M560 0V600M600 0V600M640 0V600M0 40h680M0 80h680M0 120h680M0 160h680M0 200h680M0 240h680M0 280h680M0 320h680M0 360h680M0 400h680M0 440h680M0 480h680M0 520h680M0 560h680" stroke="#f2efe6" stroke-width="1" opacity="0.055"/><circle cx="340" cy="300" r="255" fill="none" stroke="#f2efe6" stroke-opacity=".12"/><circle cx="340" cy="300" r="205" fill="none" stroke="#f2efe6" stroke-opacity=".2" stroke-dasharray="2 6"/><circle cx="340" cy="300" r="150" fill="none" stroke="#f2efe6" stroke-opacity=".14" stroke-dasharray="1 8"/><circle cx="340" cy="300" r="96" fill="url(#b4u-orbit-glow)"/><defs><radialGradient id="b4u-orbit-glow"><stop offset="0" stop-color="#ff4a17" stop-opacity=".22"/><stop offset="1" stop-color="#ff4a17" stop-opacity="0"/></radialGradient></defs><path d="M572.0 300.0L580.0 300.0M571.1 320.2L583.1 321.3M568.5 340.3L580.3 342.4M564.1 360.0L575.7 363.2M558.0 379.3L569.3 383.5M550.3 398.0L561.1 403.1M540.9 416.0L547.8 420.0M530.0 433.1L539.9 440.0M517.7 449.1L526.9 456.8M504.0 464.0L512.5 472.5M489.1 477.7L496.8 486.9M473.1 490.0L480.0 499.9M456.0 500.9L460.0 507.8M438.0 510.3L443.1 521.1M419.3 518.0L423.5 529.3M400.0 524.1L403.2 535.7M380.3 528.5L382.4 540.3M360.2 531.1L361.3 543.1M340.0 532.0L340.0 540.0M319.8 531.1L318.7 543.1M299.7 528.5L297.6 540.3M280.0 524.1L276.8 535.7M260.7 518.0L256.5 529.3M242.0 510.3L236.9 521.1M224.0 500.9L220.0 507.8M206.9 490.0L200.0 499.9M190.9 477.7L183.2 486.9M176.0 464.0L167.5 472.5M162.3 449.1L153.1 456.8M150.0 433.1L140.1 440.0M139.1 416.0L132.2 420.0M129.7 398.0L118.9 403.1M122.0 379.3L110.7 383.5M115.9 360.0L104.3 363.2M111.5 340.3L99.7 342.4M108.9 320.2L96.9 321.3M108.0 300.0L100.0 300.0M108.9 279.8L96.9 278.7M111.5 259.7L99.7 257.6M115.9 240.0L104.3 236.8M122.0 220.7L110.7 216.5M129.7 202.0L118.9 196.9M139.1 184.0L132.2 180.0M150.0 166.9L140.1 160.0M162.3 150.9L153.1 143.2M176.0 136.0L167.5 127.5M190.9 122.3L183.2 113.1M206.9 110.0L200.0 100.1M224.0 99.1L220.0 92.2M242.0 89.7L236.9 78.9M260.7 82.0L256.5 70.7M280.0 75.9L276.8 64.3M299.7 71.5L297.6 59.7M319.8 68.9L318.7 56.9M340.0 68.0L340.0 60.0M360.2 68.9L361.3 56.9M380.3 71.5L382.4 59.7M400.0 75.9L403.2 64.3M419.3 82.0L423.5 70.7M438.0 89.7L443.1 78.9M456.0 99.1L460.0 92.2M473.1 110.0L480.0 100.1M489.1 122.3L496.8 113.1M504.0 136.0L512.5 127.5M517.7 150.9L526.9 143.2M530.0 166.9L539.9 160.0M540.9 184.0L547.8 180.0M550.3 202.0L561.1 196.9M558.0 220.7L569.3 216.5M564.1 240.0L575.7 236.8M568.5 259.7L580.3 257.6M571.1 279.8L583.1 278.7" stroke="#f2efe6" stroke-opacity=".28"/><polygon points="340.0,238.0 393.7,269.0 393.7,331.0 340.0,362.0 286.3,331.0 286.3,269.0" fill="#ff4a17" fill-opacity=".14" stroke="#ff4a17" stroke-width="1.5"/><text x="340" y="294" fill="#f2efe6" font-size="9" letter-spacing="2.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">ONE</text><text x="340" y="310" fill="#ff4a17" font-size="9" letter-spacing="2.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">RECORD</text><path d="M340.0 232.0L340.0 95.0" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="340.0" cy="232.0" r="4" fill="#ff4a17"/><circle cx="340.0" cy="95.0" r="9" fill="#0b0b0c" stroke="#ff4a17" stroke-width="1.5"/><circle cx="340.0" cy="95.0" r="2.6" fill="#ff4a17"/><rect x="294.0" y="109.0" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="340.0" y="126.0" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">WEBSITE</text><path d="M404.7 279.0L535.0 236.7" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="404.7" cy="279.0" r="4" fill="#ff4a17"/><circle cx="535.0" cy="236.7" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="535.0" cy="236.7" r="2.6" fill="#ff4a17"/><rect x="488.96658584050647" y="250.6515161531358" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="534.9665858405065" y="267.6515161531358" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">WHATSAPP</text><path d="M380.0 355.0L460.5 465.8" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="380.0" cy="355.0" r="4" fill="#ff4a17"/><circle cx="460.5" cy="465.8" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="460.5" cy="465.8" r="2.6" fill="#ff4a17"/><rect x="414.495976719957" y="479.84848384686427" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="460.495976719957" y="496.84848384686427" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">SEARCH</text><path d="M300.0 355.0L219.5 465.8" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="300.0" cy="355.0" r="4" fill="#ff4a17"/><circle cx="219.5" cy="465.8" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="219.5" cy="465.8" r="2.6" fill="#ff4a17"/><rect x="173.50402328004304" y="479.84848384686427" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="219.50402328004304" y="496.84848384686427" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">SOCIAL</text><path d="M275.3 279.0L145.0 236.7" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="275.3" cy="279.0" r="4" fill="#ff4a17"/><circle cx="145.0" cy="236.7" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="145.0" cy="236.7" r="2.6" fill="#ff4a17"/><rect x="99.0334141594935" y="250.65151615313582" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="145.0334141594935" y="267.65151615313584" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">CAMPAIGNS</text><text x="30" y="34" fill="#8b8b95" font-size="8" letter-spacing="2.2" font-family="IBM Plex Mono,monospace" text-anchor="start" font-weight="400" opacity="1">FIVE SOURCES</text><text x="650" y="34" fill="#8b8b95" font-size="8" letter-spacing="2.2" font-family="IBM Plex Mono,monospace" text-anchor="end" font-weight="400" opacity="1">PLATE 01</text><text x="30" y="570" fill="#8b8b95" font-size="8" letter-spacing="1.8" font-family="IBM Plex Mono,monospace" text-anchor="start" font-weight="400" opacity="1">EVERY ENQUIRY LANDS IN THE SAME PLACE</text></svg>
+				<figcaption class="fig">Fig. 01 — Services, drawn to scale</figcaption>
+			</figure>
 		</div>
+		<div class="hero-poster__rail"><div class="rail-cell"><span class="rail-cell__v">5</span><span class="rail-cell__l">Disciplines in one team</span></div><div class="rail-cell"><span class="rail-cell__v">1</span><span class="rail-cell__l">Plan and one invoice</span></div><div class="rail-cell"><span class="rail-cell__v">0</span><span class="rail-cell__l">Plugins in the build</span></div></div>
 	</div>
 </section>
 
-<section class="section section--tight" aria-label="Service standards">
+<section class="section section--tight section--paper" aria-label="Service standards">
 	<div class="container">
-			<p class="label">Service standards</p>
-			<div class="stat-strip"><div class="stat"><span class="stat__value">2s</span><span class="stat__label">Page target on a real 4G profile</span></div><div class="stat"><span class="stat__value">44px</span><span class="stat__label">Minimum tap target, every breakpoint</span></div><div class="stat"><span class="stat__value">1</span><span class="stat__label">Team for site, search and follow-up</span></div><div class="stat"><span class="stat__value">90</span><span class="stat__label">Days to first honest search read</span></div></div>
+
+			<div class="figures-head">
+				<p class="label">Service standards</p>
+				<span class="figures-head__rule" aria-hidden="true"></span>
+			</div>
+			<div class="figures">
+				<div class="figure">
+					<span class="figure__v">2s</span>
+					<span class="figure__l">Page target on a real 4G profile</span>
+					<svg class="figure__spark" viewBox="0 0 84 28" aria-hidden="true" focusable="false"><polyline points="0,20 12,14 24,18 36,10 48,16 60,8 72,12 84,4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+				</div>
+				<div class="figure">
+					<span class="figure__v">44px</span>
+					<span class="figure__l">Minimum tap target, every breakpoint</span>
+					<svg class="figure__spark" viewBox="0 0 84 28" aria-hidden="true" focusable="false"><polyline points="0,14 12,18 24,10 36,16 48,8 60,12 72,4 84,20" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+				</div>
+				<div class="figure">
+					<span class="figure__v">1</span>
+					<span class="figure__l">Team for site, search and follow-up</span>
+					<svg class="figure__spark" viewBox="0 0 84 28" aria-hidden="true" focusable="false"><polyline points="0,18 12,10 24,16 36,8 48,12 60,4 72,20 84,14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+				</div>
+				<div class="figure">
+					<span class="figure__v">90</span>
+					<span class="figure__l">Days to first honest search read</span>
+					<svg class="figure__spark" viewBox="0 0 84 28" aria-hidden="true" focusable="false"><polyline points="0,10 12,16 24,8 36,12 48,4 60,20 72,14 84,18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+				</div>
+			</div>
 	</div>
 </section>
 
-<section class="section" aria-labelledby="why-one-title">
+<section class="section section--ink" aria-labelledby="why-one-title">
 	<div class="container">
 
 			<div class="split split--7-5" data-sticky-split>
-				<div class="split__col">
-				<div class="split__body">
+				<div class="split__col split__col--main">
+				<div class="split__main">
 					<p class="sec-head__index"><span>01</span>Why one partner</p>
 					<h2 class="sec-head__title" id="why-one-title">Four vendors is how good work gets lost.</h2>
 					<p class="sec-head__lead">Each specialist does a competent job, then hands over a gap: the site is beautiful but slow, the ads land on a page nobody optimised, the leads sit in an inbox nobody owns. Nothing is broken, and nothing works either.</p>
-					<ul class="check-list"><li>One brief, one timeline, one accountable team</li><li>Website, search, social and WhatsApp share the same message</li><li>Every month ends with a written read of what changed</li></ul>
-					<div class="split__link"><div class="btn-row"><a class="text-link" href="<?php echo esc_url( b4u_page_url( 'ecosystem' ) ); ?>">See how the five connect<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div></div>
+					<ul class="ticks"><li><span class="tick" aria-hidden="true"></span>One brief, one timeline, one accountable team</li><li><span class="tick" aria-hidden="true"></span>Website, search, social and WhatsApp share the same message</li><li><span class="tick" aria-hidden="true"></span>Every month ends with a written read of what changed</li></ul>
+					<div class="split__link"><a class="link-arrow" href="<?php echo esc_url( b4u_page_url( 'ecosystem' ) ); ?>"><span>See how the five connect</span><?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a></div>
 				</div>
 				</div>
-				<div class="split__col">
-				<div class="panel">
-					<p class="panel__title">What that removes</p>
-					<ul class="panel-list"><li><strong>The handover gap</strong><span>No “that is the developer's part” between the site and the campaign.</span></li><li><strong>Duplicate spend</strong><span>One content plan feeding site, social and email — not three.</span></li><li><strong>Reporting theatre</strong><span>Numbers tied to enquiries, not impressions.</span></li></ul>
+				<div class="split__col split__col--aside">
+				<aside class="panel">
+					<div class="panel__head">
+						<p class="panel__title">What that removes</p>
+						<span class="panel__count">03</span>
+					</div>
+					<ul class="panel__list"><li><span class="panel__idx">01</span><div class="panel__text"><strong>The handover gap</strong><span>No “that is the developer's part” between the site and the campaign.</span></div></li><li><span class="panel__idx">02</span><div class="panel__text"><strong>Duplicate spend</strong><span>One content plan feeding site, social and email — not three.</span></div></li><li><span class="panel__idx">03</span><div class="panel__text"><strong>Reporting theatre</strong><span>Numbers tied to enquiries, not impressions.</span></div></li></ul>
 					
-				</div>
+				</aside>
 				</div>
 			</div>
 	</div>
 </section>
 
-<section class="section" aria-labelledby="five-title">
+<section class="section section--paper" aria-labelledby="five-title">
 	<div class="container">
 
-			<div class="sec-head">
-				<div>
+			<header class="sec-head">
+				<div class="sec-head__main">
 					<p class="sec-head__index"><span>02</span>The five</p>
 					<h2 class="sec-head__title" id="five-title">What each discipline actually delivers.</h2>
 					<p class="sec-head__lead">Every service below is run by the same team and reported in the same monthly document. Start with one, add the rest when the first is working.</p>
 				</div>
 				
-			</div>
-			<div class="plate-grid">
-				<article class="plate" data-reveal>
-					<div class="plate__top"><span>01</span><span class="plate__icon"><?php echo b4u_icon( 'layout' ); ?></span></div>
-					<h3 class="plate__title">Website4U</h3>
-					<p class="plate__body">Custom themes, sub-two-second targets, WhatsApp and form capture built in — no page builder to fight later.</p>
-					
+			</header>
+			<div class="bento">
+				<article class="tile tile--lead" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><rect x="22" y="82" width="14" height="14" fill="#f2efe6" fill-opacity="0.2"/><rect x="45" y="69" width="14" height="27" fill="#f2efe6" fill-opacity="0.2"/><rect x="68" y="56" width="14" height="40" fill="#f2efe6" fill-opacity="0.2"/><rect x="91" y="43" width="14" height="53" fill="#f2efe6" fill-opacity="0.2"/><rect x="114" y="30" width="14" height="66" fill="#f2efe6" fill-opacity="0.2"/><rect x="137" y="75" width="14" height="21" fill="#f2efe6" fill-opacity="0.2"/><rect x="160" y="62" width="14" height="34" fill="#f2efe6" fill-opacity="0.2"/><rect x="183" y="49" width="14" height="47" fill="#ff4a17" fill-opacity="0.9"/><rect x="206" y="36" width="14" height="60" fill="#ff4a17" fill-opacity="0.9"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">01</p>
+						<h3 class="tile__title">Website4U</h3>
+						<p class="tile__text">Custom themes, sub-two-second targets, WhatsApp and form capture built in — no page builder to fight later.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="1">
-					<div class="plate__top"><span>02</span><span class="plate__icon"><?php echo b4u_icon( 'message' ); ?></span></div>
-					<h3 class="plate__title">WhatsApp4U</h3>
-					<p class="plate__body">Business API setup, catalogues, quick replies and an inbox your team can actually keep up with.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><circle cx="120" cy="60" r="40" fill="none" stroke="#33333d" stroke-width="8"/><path d="M120 60 m0 -40 a40 40 0 0 1 34 60" fill="none" stroke="#ff4a17" stroke-width="8"/><text x="120" y="66" fill="#f2efe6" font-size="18" font-family="IBM Plex Sans,system-ui,sans-serif" text-anchor="middle" font-weight="600" letter-spacing="0" opacity="1">94</text></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">02</p>
+						<h3 class="tile__title">WhatsApp4U</h3>
+						<p class="tile__text">Business API setup, catalogues, quick replies and an inbox your team can actually keep up with.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="2">
-					<div class="plate__top"><span>03</span><span class="plate__icon"><?php echo b4u_icon( 'search' ); ?></span></div>
-					<h3 class="plate__title">SEO4U</h3>
-					<p class="plate__body">Technical fixes first, then pages mapped to what your buyers search — with a monthly visibility read.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><polyline points="20,76 48,59 76,42 104,25 132,70 160,53 188,36 216,19" fill="none" stroke="#ff4a17" stroke-width="2"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">03</p>
+						<h3 class="tile__title">SEO4U</h3>
+						<p class="tile__text">Technical fixes first, then pages mapped to what your buyers search — with a monthly visibility read.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="3">
-					<div class="plate__top"><span>04</span><span class="plate__icon"><?php echo b4u_icon( 'share' ); ?></span></div>
-					<h3 class="plate__title">SMO4U</h3>
-					<p class="plate__body">A calendar, a monthly approval loop and creative that looks like your business, not a stock library.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><rect x="30" y="30" width="180" height="20" fill="none" stroke="#f2efe6" stroke-opacity="0.3"/><rect x="48" y="50" width="144" height="20" fill="none" stroke="#f2efe6" stroke-opacity="0.3"/><rect x="66" y="70" width="108" height="20" fill="none" stroke="#f2efe6" stroke-opacity="0.3"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">04</p>
+						<h3 class="tile__title">SMO4U</h3>
+						<p class="tile__text">A calendar, a monthly approval loop and creative that looks like your business, not a stock library.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="4">
-					<div class="plate__top"><span>05</span><span class="plate__icon"><?php echo b4u_icon( 'mail' ); ?></span></div>
-					<h3 class="plate__title">Marketing4U</h3>
-					<p class="plate__body">Email, remarketing and paid search measured against enquiries and cost per lead, not clicks.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><rect x="24" y="46" width="30" height="28" fill="#ff4a17" fill-opacity="0.1" stroke="#f2efe6" stroke-opacity=".3"/><rect x="64" y="46" width="30" height="28" fill="#ff4a17" fill-opacity="0.28" stroke="#f2efe6" stroke-opacity=".3"/><rect x="104" y="46" width="30" height="28" fill="#ff4a17" fill-opacity="0.45999999999999996" stroke="#f2efe6" stroke-opacity=".3"/><rect x="144" y="46" width="30" height="28" fill="#ff4a17" fill-opacity="0.64" stroke="#f2efe6" stroke-opacity=".3"/><rect x="184" y="46" width="30" height="28" fill="#ff4a17" fill-opacity="0.82" stroke="#f2efe6" stroke-opacity=".3"/><path d="M39 60h162" stroke="#f2efe6" stroke-opacity=".4" stroke-dasharray="3 3"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">05</p>
+						<h3 class="tile__title">Marketing4U</h3>
+						<p class="tile__text">Email, remarketing and paid search measured against enquiries and cost per lead, not clicks.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="5">
-					<div class="plate__top"><span>06</span><span class="plate__icon"><?php echo b4u_icon( 'puzzle' ); ?></span></div>
-					<h3 class="plate__title">CRM & Integrations</h3>
-					<p class="plate__body">The tools you already pay for, connected: one enquiry record, one follow-up owner, one source of truth.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><circle cx="32" cy="26" r="3" fill="#ff4a17" opacity="0.85"/><circle cx="56" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="80" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="104" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="128" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="152" cy="26" r="3" fill="#ff4a17" opacity="0.85"/><circle cx="176" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="200" cy="26" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="32" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="56" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="80" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="104" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="128" cy="48" r="3" fill="#ff4a17" opacity="0.85"/><circle cx="152" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="176" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="200" cy="48" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="32" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="56" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="80" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="104" cy="70" r="3" fill="#ff4a17" opacity="0.85"/><circle cx="128" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="152" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="176" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="200" cy="70" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="32" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="56" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="80" cy="92" r="3" fill="#ff4a17" opacity="0.85"/><circle cx="104" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="128" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="152" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="176" cy="92" r="3" fill="#f2efe6" opacity="0.2"/><circle cx="200" cy="92" r="3" fill="#ff4a17" opacity="0.85"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">06</p>
+						<h3 class="tile__title">CRM & Integrations</h3>
+						<p class="tile__text">The tools you already pay for, connected: one enquiry record, one follow-up owner, one source of truth.</p>
+						
+					</div>
 				</article>
 			</div>
 	</div>
 </section>
 
-<section class="section section--ink" aria-labelledby="hub-title">
-	<span class="grid-veil" aria-hidden="true"></span>
+<section class="section section--ink section--diagram" aria-labelledby="hub-title">
 	<div class="container">
+
 			<div class="diagram">
 				<div class="diagram__copy">
 					<p class="sec-head__index"><span>03</span>One system</p>
@@ -122,86 +175,38 @@ get_header();
 					<p class="sec-head__lead">Each service writes into the same record. A WhatsApp reply, a form, a call note and a campaign source end up on one timeline — which is the only way follow-up stops depending on somebody's memory.</p>
 					<ul class="diagram__legend"><li><strong>Capture</strong><span>Site, WhatsApp and campaigns write one enquiry record.</span></li><li><strong>Qualify</strong><span>Service interest, budget band and source travel with it.</span></li><li><strong>Follow up</strong><span>One owner, one next action, visible to the team.</span></li><li><strong>Measure</strong><span>Monthly numbers trace back to the same record.</span></li></ul>
 				</div>
-				<div class="diagram__art"><svg viewBox="0 0 640 540" role="img" aria-label="Five services connected to one lead record" focusable="false">
-						<rect width="640" height="540" fill="#0e1411"/>
-						<g stroke="#f4f1e9" stroke-opacity=".07">
-							<path d="M0 90h640M0 180h640M0 270h640M0 360h640M0 450h640"/>
-							<path d="M80 0v540M160 0v540M240 0v540M320 0v540M400 0v540M480 0v540M560 0v540"/>
-						</g>
-						<g fill="none" stroke="#f4f1e9" stroke-opacity=".2">
-							<ellipse cx="320" cy="262" rx="238" ry="206"/>
-							<ellipse cx="320" cy="262" rx="170" ry="148" stroke-dasharray="2 7"/>
-						</g>
-						<g stroke="#b45f2b" stroke-opacity=".55">
-							<path d="M320 262 320 70"/><path d="M320 262 538 214"/><path d="M320 262 455 452"/>
-							<path d="M320 262 185 452"/><path d="M320 262 102 214"/>
-						</g>
-						<circle cx="320" cy="262" r="18" fill="none" stroke="#b45f2b" stroke-opacity=".5"/>
-						<rect x="290" y="232" width="60" height="60" fill="none" stroke="#d9a077" stroke-opacity=".8"/>
-						<text x="320" y="258" text-anchor="middle" fill="#f4f1e9" font-size="11" letter-spacing="2" font-family="inherit">ONE</text>
-						<text x="320" y="274" text-anchor="middle" fill="#f4f1e9" font-size="11" letter-spacing="2" font-family="inherit">RECORD</text>
-							<g>
-								<rect x="316" y="66" width="8" height="8" fill="#b45f2b"/>
-								<circle cx="320" cy="70" r="19" fill="none" stroke="#f4f1e9" stroke-opacity=".22"/>
-								<text x="320" y="114" text-anchor="middle" fill="#8b938a" font-size="11" letter-spacing="1.4" font-family="inherit">WEBSITE</text>
-								<text x="320" y="128" text-anchor="middle" fill="#d9a077" font-size="9" font-family="inherit">01</text>
-							</g>
-							<g>
-								<rect x="534" y="210" width="8" height="8" fill="#b45f2b"/>
-								<circle cx="538" cy="214" r="19" fill="none" stroke="#f4f1e9" stroke-opacity=".22"/>
-								<text x="538" y="258" text-anchor="middle" fill="#8b938a" font-size="11" letter-spacing="1.4" font-family="inherit">WHATSAPP</text>
-								<text x="538" y="272" text-anchor="middle" fill="#d9a077" font-size="9" font-family="inherit">02</text>
-							</g>
-							<g>
-								<rect x="451" y="448" width="8" height="8" fill="#b45f2b"/>
-								<circle cx="455" cy="452" r="19" fill="none" stroke="#f4f1e9" stroke-opacity=".22"/>
-								<text x="455" y="496" text-anchor="middle" fill="#8b938a" font-size="11" letter-spacing="1.4" font-family="inherit">SEARCH</text>
-								<text x="455" y="510" text-anchor="middle" fill="#d9a077" font-size="9" font-family="inherit">03</text>
-							</g>
-							<g>
-								<rect x="181" y="448" width="8" height="8" fill="#b45f2b"/>
-								<circle cx="185" cy="452" r="19" fill="none" stroke="#f4f1e9" stroke-opacity=".22"/>
-								<text x="185" y="496" text-anchor="middle" fill="#8b938a" font-size="11" letter-spacing="1.4" font-family="inherit">SOCIAL</text>
-								<text x="185" y="510" text-anchor="middle" fill="#d9a077" font-size="9" font-family="inherit">04</text>
-							</g>
-							<g>
-								<rect x="98" y="210" width="8" height="8" fill="#b45f2b"/>
-								<circle cx="102" cy="214" r="19" fill="none" stroke="#f4f1e9" stroke-opacity=".22"/>
-								<text x="102" y="258" text-anchor="middle" fill="#8b938a" font-size="11" letter-spacing="1.4" font-family="inherit">EMAIL</text>
-								<text x="102" y="272" text-anchor="middle" fill="#d9a077" font-size="9" font-family="inherit">05</text>
-							</g>
-						<text x="24" y="516" fill="#8b938a" font-size="9" letter-spacing="2" font-family="inherit">FIG. 01 — THE LOOP</text>
-					</svg></div>
+				<div class="diagram__art"><svg class="scene" viewBox="0 0 680 600" role="img" aria-label="Five service channels orbiting one shared enquiry record" focusable="false"><title>Five service channels orbiting one shared enquiry record</title><rect width="680" height="600" fill="#0b0b0c"/><path d="M40 0V600M80 0V600M120 0V600M160 0V600M200 0V600M240 0V600M280 0V600M320 0V600M360 0V600M400 0V600M440 0V600M480 0V600M520 0V600M560 0V600M600 0V600M640 0V600M0 40h680M0 80h680M0 120h680M0 160h680M0 200h680M0 240h680M0 280h680M0 320h680M0 360h680M0 400h680M0 440h680M0 480h680M0 520h680M0 560h680" stroke="#f2efe6" stroke-width="1" opacity="0.055"/><circle cx="340" cy="300" r="255" fill="none" stroke="#f2efe6" stroke-opacity=".12"/><circle cx="340" cy="300" r="205" fill="none" stroke="#f2efe6" stroke-opacity=".2" stroke-dasharray="2 6"/><circle cx="340" cy="300" r="150" fill="none" stroke="#f2efe6" stroke-opacity=".14" stroke-dasharray="1 8"/><circle cx="340" cy="300" r="96" fill="url(#b4u-hub-glow)"/><defs><radialGradient id="b4u-hub-glow"><stop offset="0" stop-color="#ff4a17" stop-opacity=".22"/><stop offset="1" stop-color="#ff4a17" stop-opacity="0"/></radialGradient></defs><path d="M572.0 300.0L580.0 300.0M571.1 320.2L583.1 321.3M568.5 340.3L580.3 342.4M564.1 360.0L575.7 363.2M558.0 379.3L569.3 383.5M550.3 398.0L561.1 403.1M540.9 416.0L547.8 420.0M530.0 433.1L539.9 440.0M517.7 449.1L526.9 456.8M504.0 464.0L512.5 472.5M489.1 477.7L496.8 486.9M473.1 490.0L480.0 499.9M456.0 500.9L460.0 507.8M438.0 510.3L443.1 521.1M419.3 518.0L423.5 529.3M400.0 524.1L403.2 535.7M380.3 528.5L382.4 540.3M360.2 531.1L361.3 543.1M340.0 532.0L340.0 540.0M319.8 531.1L318.7 543.1M299.7 528.5L297.6 540.3M280.0 524.1L276.8 535.7M260.7 518.0L256.5 529.3M242.0 510.3L236.9 521.1M224.0 500.9L220.0 507.8M206.9 490.0L200.0 499.9M190.9 477.7L183.2 486.9M176.0 464.0L167.5 472.5M162.3 449.1L153.1 456.8M150.0 433.1L140.1 440.0M139.1 416.0L132.2 420.0M129.7 398.0L118.9 403.1M122.0 379.3L110.7 383.5M115.9 360.0L104.3 363.2M111.5 340.3L99.7 342.4M108.9 320.2L96.9 321.3M108.0 300.0L100.0 300.0M108.9 279.8L96.9 278.7M111.5 259.7L99.7 257.6M115.9 240.0L104.3 236.8M122.0 220.7L110.7 216.5M129.7 202.0L118.9 196.9M139.1 184.0L132.2 180.0M150.0 166.9L140.1 160.0M162.3 150.9L153.1 143.2M176.0 136.0L167.5 127.5M190.9 122.3L183.2 113.1M206.9 110.0L200.0 100.1M224.0 99.1L220.0 92.2M242.0 89.7L236.9 78.9M260.7 82.0L256.5 70.7M280.0 75.9L276.8 64.3M299.7 71.5L297.6 59.7M319.8 68.9L318.7 56.9M340.0 68.0L340.0 60.0M360.2 68.9L361.3 56.9M380.3 71.5L382.4 59.7M400.0 75.9L403.2 64.3M419.3 82.0L423.5 70.7M438.0 89.7L443.1 78.9M456.0 99.1L460.0 92.2M473.1 110.0L480.0 100.1M489.1 122.3L496.8 113.1M504.0 136.0L512.5 127.5M517.7 150.9L526.9 143.2M530.0 166.9L539.9 160.0M540.9 184.0L547.8 180.0M550.3 202.0L561.1 196.9M558.0 220.7L569.3 216.5M564.1 240.0L575.7 236.8M568.5 259.7L580.3 257.6M571.1 279.8L583.1 278.7" stroke="#f2efe6" stroke-opacity=".28"/><polygon points="340.0,238.0 393.7,269.0 393.7,331.0 340.0,362.0 286.3,331.0 286.3,269.0" fill="#ff4a17" fill-opacity=".14" stroke="#ff4a17" stroke-width="1.5"/><text x="340" y="294" fill="#f2efe6" font-size="9" letter-spacing="2.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">ONE</text><text x="340" y="310" fill="#ff4a17" font-size="9" letter-spacing="2.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">RECORD</text><path d="M340.0 232.0L340.0 95.0" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="340.0" cy="232.0" r="4" fill="#ff4a17"/><circle cx="340.0" cy="95.0" r="9" fill="#0b0b0c" stroke="#ff4a17" stroke-width="1.5"/><circle cx="340.0" cy="95.0" r="2.6" fill="#ff4a17"/><rect x="294.0" y="109.0" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="340.0" y="126.0" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">WEBSITE</text><path d="M404.7 279.0L535.0 236.7" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="404.7" cy="279.0" r="4" fill="#ff4a17"/><circle cx="535.0" cy="236.7" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="535.0" cy="236.7" r="2.6" fill="#ff4a17"/><rect x="488.96658584050647" y="250.6515161531358" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="534.9665858405065" y="267.6515161531358" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">WHATSAPP</text><path d="M380.0 355.0L460.5 465.8" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="380.0" cy="355.0" r="4" fill="#ff4a17"/><circle cx="460.5" cy="465.8" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="460.5" cy="465.8" r="2.6" fill="#ff4a17"/><rect x="414.495976719957" y="479.84848384686427" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="460.495976719957" y="496.84848384686427" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">SEARCH</text><path d="M300.0 355.0L219.5 465.8" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="300.0" cy="355.0" r="4" fill="#ff4a17"/><circle cx="219.5" cy="465.8" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="219.5" cy="465.8" r="2.6" fill="#ff4a17"/><rect x="173.50402328004304" y="479.84848384686427" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="219.50402328004304" y="496.84848384686427" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">SOCIAL</text><path d="M275.3 279.0L145.0 236.7" stroke="#f2efe6" stroke-opacity=".35" stroke-dasharray="3 4"/><circle cx="275.3" cy="279.0" r="4" fill="#ff4a17"/><circle cx="145.0" cy="236.7" r="9" fill="#0b0b0c" stroke="#2e2e38" stroke-width="1.5"/><circle cx="145.0" cy="236.7" r="2.6" fill="#ff4a17"/><rect x="99.0334141594935" y="250.65151615313582" width="92" height="26" fill="#1c1c24" stroke="#2e2e38" opacity="1"/><text x="145.0334141594935" y="267.65151615313584" fill="#f2efe6" font-size="7.5" letter-spacing="1.4" font-family="IBM Plex Mono,monospace" text-anchor="middle" font-weight="400" opacity="1">EMAIL</text><text x="30" y="34" fill="#8b8b95" font-size="8" letter-spacing="2.2" font-family="IBM Plex Mono,monospace" text-anchor="start" font-weight="400" opacity="1">FIVE SOURCES</text><text x="650" y="34" fill="#8b8b95" font-size="8" letter-spacing="2.2" font-family="IBM Plex Mono,monospace" text-anchor="end" font-weight="400" opacity="1">PLATE 01</text><text x="30" y="570" fill="#8b8b95" font-size="8" letter-spacing="1.8" font-family="IBM Plex Mono,monospace" text-anchor="start" font-weight="400" opacity="1">EVERY ENQUIRY LANDS IN THE SAME PLACE</text></svg></div>
 			</div>
 	</div>
 </section>
 
-<section class="section section--ink" aria-labelledby="process-title"><span class="grid-veil" aria-hidden="true"></span>
-		<div class="container">
-			<div class="sec-head">
-				<div>
+<section class="section section--ink" aria-labelledby="process-title">
+	<div class="container">
+
+			<header class="sec-head">
+				<div class="sec-head__main">
 					<p class="sec-head__index"><span>04</span>How we work</p>
 					<h2 class="sec-head__title" id="process-title">Four steps, no mystery.</h2>
 					<p class="sec-head__lead">The same sequence on a five-page site and on a full programme. What changes is the depth, not the process.</p>
 				</div>
 				
-			</div>
-			<div class="step-list"><div class="step"><span class="step__num">01</span><h3 class="step__title">Understand</h3><p class="step__body">A 20-minute call and a written read of what is working, what is leaking and what it costs.</p></div><div class="step"><span class="step__num">02</span><h3 class="step__title">Plan</h3><p class="step__body">Scope, timeline, one primary action per page and a fixed quote split into build and monthly.</p></div><div class="step"><span class="step__num">03</span><h3 class="step__title">Build</h3><p class="step__body">Design and code reviewed on real devices at every breakpoint, with the copy approved before launch.</p></div><div class="step"><span class="step__num">04</span><h3 class="step__title">Grow</h3><p class="step__body">Launch, measure, then monthly work against enquiries with a report you can read in five minutes.</p></div>
-			</div>
-		</div>
+			</header>
+			<ol class="steps"><li class="step"><span class="step__n">01</span><h3 class="step__t">Understand</h3><p class="step__b">A 20-minute call and a written read of what is working, what is leaking and what it costs.</p></li><li class="step"><span class="step__n">02</span><h3 class="step__t">Plan</h3><p class="step__b">Scope, timeline, one primary action per page and a fixed quote split into build and monthly.</p></li><li class="step"><span class="step__n">03</span><h3 class="step__t">Build</h3><p class="step__b">Design and code reviewed on real devices at every breakpoint, with the copy approved before launch.</p></li><li class="step"><span class="step__n">04</span><h3 class="step__t">Grow</h3><p class="step__b">Launch, measure, then monthly work against enquiries with a report you can read in five minutes.</p></li>
+			</ol>
+	</div>
 </section>
 
-<section class="section" aria-labelledby="scope-title">
+<section class="section section--paper" aria-labelledby="scope-title">
 	<div class="container">
 
-			<div class="sec-head">
-				<div>
+			<header class="sec-head">
+				<div class="sec-head__main">
 					<p class="sec-head__index"><span>05</span>Scope</p>
 					<h2 class="sec-head__title" id="scope-title">What is included, what is quoted separately.</h2>
 					<p class="sec-head__lead">No line item appears on an invoice without being on this table first.</p>
 				</div>
 				
-			</div>
+			</header>
 			<div class="table-wrap">
 				<table class="table">
 					<thead><tr><th scope="col">Work</th><th scope="col">Included</th><th scope="col">Quoted separately</th></tr></thead>
@@ -215,90 +220,101 @@ get_header();
 <section class="section section--paper" aria-labelledby="fit-title">
 	<div class="container">
 
-			<div class="sec-head">
-				<div>
+			<header class="sec-head">
+				<div class="sec-head__main">
 					<p class="sec-head__index"><span>06</span>Fit</p>
 					<h2 class="sec-head__title" id="fit-title">Who this works for — and who it does not.</h2>
 					<p class="sec-head__lead">Being honest about fit saves both sides a month.</p>
 				</div>
 				
-			</div>
-			<div class="plate-grid">
-				<article class="plate" data-reveal>
-					<div class="plate__top"><span>01</span><span class="plate__icon"><?php echo b4u_icon( 'users' ); ?></span></div>
-					<h3 class="plate__title">Good fit</h3>
-					<p class="plate__body">Owner-run businesses with a real offer, a phone that gets answered, and patience for a six-month search curve.</p>
-					
+			</header>
+			<div class="bento">
+				<article class="tile tile--lead" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><rect x="22" y="82" width="14" height="14" fill="#f2efe6" fill-opacity="0.2"/><rect x="45" y="69" width="14" height="27" fill="#f2efe6" fill-opacity="0.2"/><rect x="68" y="56" width="14" height="40" fill="#f2efe6" fill-opacity="0.2"/><rect x="91" y="43" width="14" height="53" fill="#f2efe6" fill-opacity="0.2"/><rect x="114" y="30" width="14" height="66" fill="#f2efe6" fill-opacity="0.2"/><rect x="137" y="75" width="14" height="21" fill="#f2efe6" fill-opacity="0.2"/><rect x="160" y="62" width="14" height="34" fill="#f2efe6" fill-opacity="0.2"/><rect x="183" y="49" width="14" height="47" fill="#ff4a17" fill-opacity="0.9"/><rect x="206" y="36" width="14" height="60" fill="#ff4a17" fill-opacity="0.9"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">01</p>
+						<h3 class="tile__title">Good fit</h3>
+						<p class="tile__text">Owner-run businesses with a real offer, a phone that gets answered, and patience for a six-month search curve.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="1">
-					<div class="plate__top"><span>02</span><span class="plate__icon"><?php echo b4u_icon( 'bolt' ); ?></span></div>
-					<h3 class="plate__title">Also a good fit</h3>
-					<p class="plate__body">Teams replacing four vendors who want one plan and one report, even if the scope grows in stages.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><circle cx="120" cy="60" r="40" fill="none" stroke="#33333d" stroke-width="8"/><path d="M120 60 m0 -40 a40 40 0 0 1 34 60" fill="none" stroke="#ff4a17" stroke-width="8"/><text x="120" y="66" fill="#f2efe6" font-size="18" font-family="IBM Plex Sans,system-ui,sans-serif" text-anchor="middle" font-weight="600" letter-spacing="0" opacity="1">94</text></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">02</p>
+						<h3 class="tile__title">Also a good fit</h3>
+						<p class="tile__text">Teams replacing four vendors who want one plan and one report, even if the scope grows in stages.</p>
+						
+					</div>
 				</article>
-				<article class="plate" data-reveal data-reveal-delay="2">
-					<div class="plate__top"><span>03</span><span class="plate__icon"><?php echo b4u_icon( 'filter' ); ?></span></div>
-					<h3 class="plate__title">Not a good fit</h3>
-					<p class="plate__body">Anyone who needs page one in fifteen days, a ₹9,999 “complete package”, or a site nobody will update.</p>
-					
+				<article class="tile" data-reveal>
+					<div class="tile__art"><svg class="scene scene--mini" viewBox="0 0 240 120" role="img" aria-label="Interface detail" focusable="false"><title>Interface detail</title><rect width="240" height="120" fill="#14141a"/><path d="M24 0V120M48 0V120M72 0V120M96 0V120M120 0V120M144 0V120M168 0V120M192 0V120M216 0V120M0 24h240M0 48h240M0 72h240M0 96h240" stroke="#f2efe6" stroke-width="1" opacity="0.06"/><polyline points="20,76 48,59 76,42 104,25 132,70 160,53 188,36 216,19" fill="none" stroke="#ff4a17" stroke-width="2"/></svg></div>
+					<div class="tile__body">
+						<p class="tile__num">03</p>
+						<h3 class="tile__title">Not a good fit</h3>
+						<p class="tile__text">Anyone who needs page one in fifteen days, a ₹9,999 “complete package”, or a site nobody will update.</p>
+						
+					</div>
 				</article>
 			</div>
 	</div>
 </section>
 
-<section class="section" aria-labelledby="ninety-title">
+<section class="section section--ink" aria-labelledby="ninety-title">
 	<div class="container">
 
-			<div class="sec-head">
-				<div>
+			<header class="sec-head">
+				<div class="sec-head__main">
 					<p class="sec-head__index"><span>07</span>First 90 days</p>
 					<h2 class="sec-head__title" id="ninety-title">What a first quarter looks like.</h2>
 					<p class="sec-head__lead">A realistic order of events for a Growth-scope engagement. SEO work starts on day one because it takes the longest to mature.</p>
 				</div>
 				
-			</div>
-			<ol class="timeline"><li class="timeline__row"><span class="timeline__marker">Week 1</span><h3>Week 1 — Discovery</h3><p>Call, access, analytics audit, written read with the three things we would fix first.</p></li><li class="timeline__row"><span class="timeline__marker">Week 2</span><h3>Week 2 — Plan</h3><p>Sitemap, page-by-page actions, copy owners, fixed quote and a launch date.</p></li><li class="timeline__row"><span class="timeline__marker">Weeks 3–6</span><h3>Weeks 3–6 — Build</h3><p>Design and build in the open, reviewed on real devices, WhatsApp and forms wired and tested.</p></li><li class="timeline__row"><span class="timeline__marker">Week 7</span><h3>Week 7 — Launch</h3><p>Redirects, search console, schema, speed budget checked on 4G before the switch.</p></li><li class="timeline__row"><span class="timeline__marker">Weeks 8–12</span><h3>Weeks 8–12 — First read</h3><p>Search movement, enquiry sources, WhatsApp response times — and a decision on month four.</p></li>
+			</header>
+			<ol class="timeline"><li class="tl"><span class="tl__y">Week 1</span><div class="tl__body"><h3>Week 1 — Discovery</h3><p>Call, access, analytics audit, written read with the three things we would fix first.</p></div></li><li class="tl"><span class="tl__y">Week 2</span><div class="tl__body"><h3>Week 2 — Plan</h3><p>Sitemap, page-by-page actions, copy owners, fixed quote and a launch date.</p></div></li><li class="tl"><span class="tl__y">Weeks 3–6</span><div class="tl__body"><h3>Weeks 3–6 — Build</h3><p>Design and build in the open, reviewed on real devices, WhatsApp and forms wired and tested.</p></div></li><li class="tl"><span class="tl__y">Week 7</span><div class="tl__body"><h3>Week 7 — Launch</h3><p>Redirects, search console, schema, speed budget checked on 4G before the switch.</p></div></li><li class="tl"><span class="tl__y">Weeks 8–12</span><div class="tl__body"><h3>Weeks 8–12 — First read</h3><p>Search movement, enquiry sources, WhatsApp response times — and a decision on month four.</p></div></li>
 			</ol>
 	</div>
 </section>
 
-<section class="section" aria-labelledby="faq-title">
+<section class="section section--paper" aria-labelledby="faq-title">
 	<div class="container">
 
 			<div class="split split--5-7" data-sticky-split>
-				<div class="split__col">
+				<div class="split__col split__col--main">
 					<p class="sec-head__index"><span>08</span>Questions</p>
 					<h2 class="sec-head__title" id="faq-title">Questions we get before the first call.</h2>
 					<p class="sec-head__lead">If the answer you need is not here, ask it on the call — we would rather say no early.</p>
+					<figure class="faq__art"><svg class="scene" viewBox="0 0 640 320" role="img" aria-label="Dot matrix field with a diagonal accent band" focusable="false"><title>Dot matrix field with a diagonal accent band</title><rect width="640" height="320" fill="#0b0b0c"/><circle cx="40.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="91.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="65.5" cy="91.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="91.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="116.5" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="142.0" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="167.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="167.5" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="193.0" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="218.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="218.5" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="244.0" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="269.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="269.5" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="295.0" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="320.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="320.5" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="346.0" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="371.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="397.0" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="422.5" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="448.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="448.0" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="473.5" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="499.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="499.0" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="524.5" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="550.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/></svg></figure>
 				</div>
-				<div class="split__col">
-					<div class="faq"><details class="faq__item"><summary>Do we have to take all five services?</summary><div class="faq__body"><p>No. Most clients start with a website and add search or WhatsApp once the site is live. The plan is written so services can be added without a rebuild.</p></div></details><details class="faq__item"><summary>Who writes the copy?</summary><div class="faq__body"><p>We do, from a structured interview, and you approve it. If you have a writer, we work with their draft and edit for the web.</p></div></details><details class="faq__item"><summary>How do you report?</summary><div class="faq__body"><p>One monthly document: what changed, what it produced, what is next, and the one number that matters for your business.</p></div></details><details class="faq__item"><summary>Can you work with our current site?</summary><div class="faq__body"><p>Yes, if the foundation is sound. If it is not, we say so with the evidence rather than selling a rebuild you do not need.</p></div></details><details class="faq__item"><summary>What happens if we stop?</summary><div class="faq__body"><p>Everything is yours — theme, code, hosting access, analytics, content. The last invoice includes a handover call.</p></div></details></div>
+				<div class="split__col split__col--aside">
+					<div class="faq"><details class="faq__item"><summary><span>Do we have to take all five services?</span><i aria-hidden="true"></i></summary><div class="faq__body"><p>No. Most clients start with a website and add search or WhatsApp once the site is live. The plan is written so services can be added without a rebuild.</p></div></details><details class="faq__item"><summary><span>Who writes the copy?</span><i aria-hidden="true"></i></summary><div class="faq__body"><p>We do, from a structured interview, and you approve it. If you have a writer, we work with their draft and edit for the web.</p></div></details><details class="faq__item"><summary><span>How do you report?</span><i aria-hidden="true"></i></summary><div class="faq__body"><p>One monthly document: what changed, what it produced, what is next, and the one number that matters for your business.</p></div></details><details class="faq__item"><summary><span>Can you work with our current site?</span><i aria-hidden="true"></i></summary><div class="faq__body"><p>Yes, if the foundation is sound. If it is not, we say so with the evidence rather than selling a rebuild you do not need.</p></div></details><details class="faq__item"><summary><span>What happens if we stop?</span><i aria-hidden="true"></i></summary><div class="faq__body"><p>Everything is yours — theme, code, hosting access, analytics, content. The last invoice includes a handover call.</p></div></details></div>
 				</div>
 			</div>
 	</div>
 </section>
 
-<section class="section section--ink" aria-label="Client quote">
-	<span class="grid-veil" aria-hidden="true"></span>
+<section class="section section--ink section--quote" aria-label="Client quote">
 	<div class="container">
-			<figure class="quote-slab">
-				<span class="quote-slab__mark"><?php echo b4u_icon( 'quote', 'icon--lg' ); ?></span>
-				<blockquote class="quote-slab__text">We changed vendors three times before this. The difference was not the design — it was that one team now owns the site, the follow-up and the reporting, so nobody can point at the other guy.</blockquote>
-				<figcaption class="quote-slab__meta"><strong>Operations head</strong><span>Manufacturing business, Kanpur — engagement in progress</span></figcaption>
+
+			<figure class="quote" data-reveal>
+				<span class="quote__mark" aria-hidden="true">“</span>
+				<blockquote class="quote__text">We changed vendors three times before this. The difference was not the design — it was that one team now owns the site, the follow-up and the reporting, so nobody can point at the other guy.</blockquote>
+				<figcaption class="quote__meta"><strong>Operations head</strong><span>Manufacturing business, Kanpur — engagement in progress</span></figcaption>
 			</figure>
 	</div>
 </section>
 
-<section class="cta-slab" aria-labelledby="closing-title">
+<section class="cta" aria-labelledby="closing-title">
+	<span class="cta__dots" aria-hidden="true"><svg class="scene" viewBox="0 0 640 320" role="img" aria-label="Dot matrix field with a diagonal accent band" focusable="false"><title>Dot matrix field with a diagonal accent band</title><rect width="640" height="320" fill="#0b0b0c"/><circle cx="40.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="40.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="65.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="91.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="65.5" cy="91.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="91.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="91.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="116.5" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="142.0" cy="116.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="167.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="116.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="167.5" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="193.0" cy="142.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="218.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="142.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="218.5" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="244.0" cy="167.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="269.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="167.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="269.5" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="295.0" cy="193.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="320.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="193.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="320.5" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="346.0" cy="218.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="371.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="218.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="397.0" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="422.5" cy="244.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="448.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="499.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="244.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="448.0" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="473.5" cy="269.5" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="499.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="524.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="550.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="269.5" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="40.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="65.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="91.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="116.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="142.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="167.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="193.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="218.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="244.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="269.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="295.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="320.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="346.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="371.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="397.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="422.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="448.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="473.5" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="499.0" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="524.5" cy="295.0" r="2.8" fill="#ff4a17" opacity="0.95"/><circle cx="550.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="575.5" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/><circle cx="601.0" cy="295.0" r="2" fill="#f2efe6" opacity="0.14"/></svg></span>
 	<div class="container">
-		<div class="cta-slab__inner">
-			<div>
-				<p class="label">Next step</p>
-				<h2 id="closing-title">Tell us what is not working.</h2>
-				<p>A 20-minute call is usually enough to say whether we are the right partner — and what we would fix first.</p>
-				<p class="cta-slab__contact">Prefer to write? support@build4u.in — answered within one business day.</p>
+		<div class="cta__inner">
+			<div class="cta__copy">
+				<p class="label label--accent">Next step</p>
+				<h2 class="cta__title" id="closing-title">Tell us what is not working.</h2>
+				<p class="cta__text">A 20-minute call is usually enough to say whether we are the right partner — and what we would fix first.</p>
+				<p class="cta__note">Prefer to write? support@build4u.in — answered within one business day.</p>
 			</div>
-			<div class="cta-slab__actions"><a class="btn btn--light" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>">Book the call<?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--outline-light" href="tel:+917007607191"><?php echo b4u_icon( 'phone', 'icon--xs' ); ?>+91 700 760 7191</a></div>
+			<div class="cta__actions"><a class="btn btn--light" href="<?php echo esc_url( b4u_page_url( 'contact' ) ); ?>"><span>Book the call</span><?php echo b4u_icon( 'arrow-right', 'icon--xs' ); ?></a><a class="btn btn--outline-light" href="tel:+917007607191"><?php echo b4u_icon( 'phone', 'icon--xs' ); ?>+91 700 760 7191</a></div>
 		</div>
 	</div>
 </section>

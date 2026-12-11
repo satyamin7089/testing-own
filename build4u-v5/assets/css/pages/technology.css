@@ -1,14 +1,6 @@
-/* Technology — specification table, monospace emphasis. */
-.table td:first-child {
-	font-family: var(--font-mono);
-	font-size: 0.75rem;
-	letter-spacing: 0.03em;
-}
+/* Technology */
 
-.table td:nth-child(2) {
-	color: var(--c-text);
-}
-
-.table td:nth-child(3) {
-	color: var(--c-text-mute);
+.section--diagram .diagram__art .scene {
+	max-width: 620px;
+	margin-inline: auto;
 }

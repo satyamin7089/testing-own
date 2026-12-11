@@ -1,18 +1,13 @@
-/* Pricing — three columns, one ledger. */
-.price-grid {
-	margin-top: var(--s-2);
+/* Pricing */
+
+.prices {
+	margin-top: 4px;
 }
 
-.price {
-	gap: var(--s-2);
-}
-
-.price__foot .btn {
-	min-height: 48px;
-}
-
-@media (min-width: 981px) {
-	.price {
-		min-height: 100%;
-	}
+.price--featured::after {
+	content: "";
+	position: absolute;
+	inset: auto 0 0;
+	height: 2px;
+	background: var(--accent);
 }
