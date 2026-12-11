@@ -90,14 +90,3 @@ add_action( 'wp_head', 'b4u_pingback_header' );
  * third-party CSS, fonts or icon packs.
  */
 
-/**
- * Register block pattern categories for the section library in /patterns.
- */
-function b4u_register_pattern_categories() {
-	if ( ! function_exists( 'register_block_pattern_category' ) ) {
-		return;
-	}
-	register_block_pattern_category( 'build4u', array( 'label' => __( 'Build4U sections', 'build4u' ) ) );
-	register_block_pattern_category( 'build4u-pages', array( 'label' => __( 'Build4U page starters', 'build4u' ) ) );
-}
-add_action( 'init', 'b4u_register_pattern_categories' );

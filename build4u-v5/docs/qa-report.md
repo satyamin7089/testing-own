@@ -1,7 +1,9 @@
-# QA report — v5.2.0
+# QA report — v6.0.0
 
 **Status: static verification complete; runtime + visual verification not yet run.**
 
+> **v6.0.0 note.** New design language, new homepage with the CRM pipeline hero, helpers deleted, all 19 templates at 10–12 sections, mono face added. Static checks below were re-run against this tree. Visual verification at breakpoints is still the reviewer's step.
+>
 > **v5.2.0 note.** Every page now ships 10–12 full sections with inline copy, the theme installs its own pages and templates on activation, all raster artwork is gone (inline SVG and CSS only), and the mega menu is centred instead of right-aligned. Defects found and fixed in this pass are listed in §9.
 >
 > **v5.1.0 note.** This release is a design pass: IBM Plex Sans only, generated brand artwork, a rebuilt homepage, half-width mega menu, and the removal of the companion plugin and CRM wiring. It has **not** been rendered in a browser from this environment, so the pixel-perfect checks at 320/360/390/480/768/860/1024/1200/1440/1920 are still the reviewer's step. What could be verified statically is listed below.
@@ -12,7 +14,7 @@ This environment has no PHP binary, no web server and no browser, so nothing in 
 
 | Check | Tool | Scope | Result |
 |-------|------|-------|--------|
-| PHP syntax | php-parser 3.2.5 (node) | 50 theme files | **50/50 parsed, 0 errors** |
+| PHP syntax | php-parser 3.2.5 (node) | 40 theme files | **40/40 parsed, 0 errors** |
 | JavaScript syntax | `node --check` | 8 ES modules (incl. `pages/home.js`) | **8/8 OK** |
 | CSS brace balance | script | 17 stylesheets | **17/17 balanced** |
 | `theme.json` | `JSON.parse` | theme config | **valid, version 3** |
@@ -78,7 +80,11 @@ Script for the overflow sweep (run in the browser console on each template):
 19. **v5.2.0** — split sections put the same `id` on the wrapper and the heading (duplicate IDs on 17 templates).
 20. **v5.2.0** — `.footer-hours` declared `display` twice and used `--c-muted-soft` on the navy footer (4.75:1 on ice, not on navy); now `-muted-dark`.
 21. **v5.2.0** — schema referenced `assets/img/og-cover.jpg` and `logo.png`, neither of which existed; `logo.png` is generated from the brand mark and the OG path corrected.
-22. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
+22. **v6.0.0** — removed helpers still referenced by `schema.php` (`b4u_breadcrumb_items`) were restored as data-only functions after the trim; undefined-call scan is clean.
+23. **v6.0.0** — `b4u_page_hero()` was used by `index.php`, `page.php` and `search.php`; all six root templates were rewritten inline so the helper could be deleted safely.
+24. **v6.0.0** — the FAQ schema block depended on `inc/content.php`; the block and the file are gone, so there is no orphaned include.
+25. **v6.0.0** — pattern library removed with its registration call, because the section library is now inline per template.
+26. `--c-muted-soft` was `#6d8098` — 3.83:1 on the ice background, below AA for the small labels it is used on. Changed to `#5e7186` (4.75:1 on ice, 5.02:1 on white) with a scoped override to `#a8b8cd` (9.27:1) inside navy surfaces.
 
 ## 4. Accessibility engineering already in the code (to be verified above)
 

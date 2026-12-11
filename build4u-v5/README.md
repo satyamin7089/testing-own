@@ -4,7 +4,7 @@ A complete, installable WordPress theme for **Build4U.in**, owned and operated b
 
 > One digital partner. Everything connected.
 
-No page builder. No jQuery. **No companion plugin required** — the theme is self-contained. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and all artwork drawn in SVG and CSS — there is not a single raster image in the design.
+No page builder. No jQuery. **No companion plugin required** — the theme is self-contained. No third-party plugins for forms, SEO, schema, sliders, menus, popups or payments. Self-hosted fonts, one design system, a hard performance budget, and all artwork drawn in SVG and CSS — there is not a single raster image in the design. V6 is a studio-ledger look: bone paper, ink slabs, hairline rules, monospace indices and one copper accent.
 
 ---
 
@@ -105,13 +105,10 @@ URLs are resolved through `b4u_page_map()`; if a page is renamed, internal links
 
 Light-first: about 70% light surfaces, 30% deep navy. White/ice background, navy `#0b1220`–`#0f1b2d`, electric blue `#2563eb`, cyan `#06b6d4`. Elevation replaces borders: three shadows plus one glow, no 1px rule used as a primary separator.
 
-* Type: **IBM Plex Sans only** — display, body and UI — self-hosted at 400/500/600/700, with `clamp()` from `--fs-h4` to `--fs-display`. System monospace for technical figures. No second typeface, no webfont CDN.
-* Layout: 12 columns, max 1240px, one `--gutter` (24 / 20 / 16), spacing on the 4–128 scale only, radii 12/16/24/32 + pill.
-* Breakpoints: 480, 768, 860, 1024, 1200. The sticky split column is measured and disabled below 961px.
-* Icon system: one inline sprite, 39 symbols, 24×24 viewBox, `stroke: currentColor`.
-* Motion: 120/180/320ms on `cubic-bezier(.22,.61,.36,1)`, transform and opacity only, all of it removed under `prefers-reduced-motion: reduce`.
-
-* Graphics: **every illustration is inline SVG or CSS** — orbital service diagram, glass panels, case-study charts, layered stack, gradient mesh bands. No photographs, no WebP/PNG artwork, no icon fonts. The only image file in the theme is `og-cover` and the theme screenshot.
+* Type: **IBM Plex Sans** (400/500/600/700) for display, headings and body, plus **IBM Plex Mono** (400/500) for labels, indices, figures and table heads — six self-hosted WOFF2 files, 121 KB, three preloaded.
+* Palette: bone `#f4f1e9` canvas, ink `#0e1411` slabs, paper `#fffcf6` plates, a single copper accent `#b45f2b`. Hairline rules at 14/24/40% ink replace borders and shadows.
+* Structure: 2px radii, visible 25% grid texture on heroes and dark bands, numbered sections (`01`–`12`), ledger rows instead of card grids where a list is more honest.
+* Graphics: 100% inline SVG and CSS — the hero CRM pipeline board, the five-station loop, the stack, the enquiry path, the case chart and the module grid. No photographs, no WebP, no icon fonts.
 
 Full detail in [`docs/design-tokens.md`](docs/design-tokens.md).
 
@@ -189,6 +186,16 @@ Static verification is complete: 49/49 PHP files parse, 8/8 JS modules pass `nod
 Lighthouse, axe, screenshot and keyboard evidence have **not** been produced yet — they require a running WordPress install. The exact test matrix, targets and the defects already fixed are in [`docs/qa-report.md`](docs/qa-report.md).
 
 ## 14. Changelog
+
+### 6.0.0
+* **A different design language, not a repaint.** V6 “Ledger”: bone paper, ink slabs, copper accent, hairline rules, visible grid, monospace indices. Soft rounded cards, glass gradients and floating orbs are gone.
+* **Homepage rebuilt** around a framed **CRM pipeline board** in the top-right of the hero — four stages, nine enquiry cards, reply-time footer — with ledger service rows, a sticky position split, the system diagram, case studies, process, plans, quote, journal and FAQ.
+* **12 / 11 / 10 sections** on every page: home, services, five service pages, CRM, custom, ecosystem, technology and pricing carry 12; about 11; work, contact, journal, thank-you, privacy and terms carry 10.
+* **IBM Plex Mono** added for the ledger voice (464 lines of labels and figures), preloaded at 400.
+* **Helpers deleted.** `b4u_page_hero()`, `b4u_section_head()`, `b4u_split()`, `b4u_plans()`, `b4u_faq()`, `b4u_cta_band()`, `b4u_illustrative()`, `b4u_related_services()` and `inc/content.php` are gone. Templates hold their own markup and copy.
+* **Root templates rewritten** — journal index, single post, page, search, archive, 404 — with block patterns removed.
+* **Mega menu** rebuilt in the new language: half-screen, centred, hairline columns, mono labels, no inner scroll.
+* **Sticky splits** retained: the shorter column pins while the longer one finishes.
 
 ### 5.2.0
 * **Installer:** activating the theme now creates all 19 pages, assigns every page template, sets the front page, the posts page and the privacy page, builds the primary menu and flushes permalinks. Re-runnable from Appearance → Themes → “Install demo pages”.

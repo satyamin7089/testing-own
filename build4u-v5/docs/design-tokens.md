@@ -1,48 +1,82 @@
-# Build4U — design tokens
+# Design tokens — V6 “Ledger”
 
-`assets/css/tokens.css` is the single source of truth. `theme.json` mirrors the same values so the editor and the front end cannot drift.
+V6 is a deliberate break from the V5 look. V5 was soft: ice-white cards, rounded
+corners, glassy gradients, floating orbs. V6 is a **studio ledger**: bone paper,
+ink slabs, one copper accent, hairline rules, monospace indices and a
+grid you can see. Nothing is rounded, nothing is glassy, nothing floats without
+a line around it.
 
-## Colour
+## Palette
 
-| Token | Value | Role |
-|-------|-------|------|
-| `--c-ice-50` | `#f5f9ff` | Page background |
-| `--c-ice-100` | `#eaf2fe` | Tinted sections, chips |
-| `--c-ice-200` | `#dbe7fb` | Deepest ice tint |
-| `--c-navy-900` | `#0b1220` | Body text, dark bands |
-| `--c-navy-800` | `#0f1b2d` | Dark band gradient stop |
-| `--c-blue-600` | `#2563eb` | Primary action, links |
-| `--c-blue-700` | `#1d4ed8` | Hover, emphasis text on light |
-| `--c-cyan-500` | `#06b6d4` | Accent, gradient end |
-| `--c-text` | `#26374a` | Running copy |
-| `--c-muted` | `#52657c` | Secondary copy |
-| `--c-success` | `#047857` | Success state |
-| `--c-danger` | `#b42318` | Error state |
+| Token | Value | Use |
+|-------|-------|-----|
+| `--c-ink` | `#0e1411` | Dark slabs, primary buttons, diagrams |
+| `--c-ink-2` | `#17201b` | Dark section panels |
+| `--c-ink-3` | `#24312a` | Hover state on dark plates |
+| `--c-bone` | `#f4f1e9` | Page canvas |
+| `--c-bone-2` | `#eae4d7` | Inputs, insets |
+| `--c-paper` | `#fffcf6` | Cards, plates, forms |
+| `--c-copper` | `#b45f2b` | The only accent: indices, arrows, rules |
+| `--c-copper-soft` | `#f2dccd` | Accent on ink |
+| `--c-sage` | `#5f7c6b` | Secondary, rarely used |
+| `--c-text` | `#222b25` | Body |
+| `--c-text-soft` | `#55635a` | Secondary body |
+| `--c-text-mute` | `#6d7a71` | Labels, captions |
+| `--c-on-ink` | `#f4f1e9` | Text on ink |
+| `--c-on-ink-soft` | `#c3c9bf` | Secondary text on ink |
+| `--c-on-ink-mute` | `#97a096` | Labels on ink |
 
-Ratio target: roughly 70% light surfaces, 30% dark (engine band, CRM hero panel, quote panel, technology analytics band, CTA band, footer).
-
-Elevation is ambient, never a hard 1px rule: `--shadow-soft`, `--shadow-raised`, `--shadow-floating`, plus `--glow-blue` for focus-adjacent emphasis. The only hairline in the system is `--c-line` used as an inset divider inside lists, never as a card border.
+Hairlines: `--c-line` (`rgba(14,20,17,.14)`), `--c-line-2` (`.24`), `--c-line-strong` (`.4`), and `--c-line-ink` / `--c-line-ink-2` for dark slabs.
 
 ## Type
 
-* **IBM Plex Sans only** — display, headings, body and UI. Four weights (400/500/600/700), all self-hosted WOFF2, `font-display: swap`.
-* `--fs-display` → `--fs-h4` are `clamp()`; body copy is 17px with `--fs-lead` for intros.
-* Technical figures use the system monospace stack (`--font-mono`) — no extra font request.
-* Two fonts preload (`plex-600`, `plex-400`); 100 KB of font files total.
+Two families, both IBM Plex, both self-hosted:
+
+| Role | Family | Weights | Files |
+|------|--------|---------|-------|
+| Display, headings, body | IBM Plex Sans | 400 / 500 / 600 / 700 | 4 × WOFF2 |
+| Labels, indices, numbers, table heads | IBM Plex Mono | 400 / 500 | 2 × WOFF2 |
+
+* Headings use weight **500**, tracking `-0.035em`, line-height `0.98`–`1.05`.
+* `--fs-display` `clamp(2.75rem, 1rem + 6.4vw, 6rem)` (hero).
+* `--fs-h1` `clamp(2.25rem, 1.2rem + 4vw, 4.25rem)` (inner banners).
+* `--fs-h2` `clamp(1.875rem, 1.1rem + 2.6vw, 3.25rem)` (section heads).
+* Body 17px / 1.7. Labels are 11px mono, uppercase, `0.16em` tracking.
+* Preloaded: Sans 600, Sans 400, Mono 400. Total 121 KB for six files.
+
+## Space and structure
+
+* Space scale `--s-1`…`--s-10` (4 → 120px), `--gutter` `clamp(20px, 4vw, 56px)`.
+* `--container` 1240px; `--container-narrow` 760px.
+* Section rhythm `--section-y` `clamp(64px, 7vw, 120px)`.
+* Radii: `--radius: 2px`, `--radius-lg: 3px`. Nothing is pill-shaped except tags.
+* Header height 78px (68px under 900px), sticky, one hairline under it.
+
+## The visible grid
+
+Two grid textures, both pure CSS:
+
+* `.hero::before` and `.page-hero::after` — vertical hairlines every 25% plus horizontal lines, masked so they fade out. This is what makes the page read as a drawing sheet.
+* `.grid-veil` — the same texture inside ink sections at 5% opacity, radial mask from the top-left.
 
 ## Artwork
 
-All artwork is code: inline SVG and CSS gradients. There are no raster images in the design.
+All artwork is inline SVG or CSS. No raster images anywhere in the design.
 
-| Where | How it is drawn |
-|-------|-----------------|
-| Homepage hero | Inline SVG (glass panels, orbit rings, dot field, bar mark) inside `.art-frame--vector` |
-| Featured service card | CSS: two blurred radial glows, 44px grid mask, two orbit rings (`.bento__*`) |
-| Service diagram | `orbit_svg` composition — five nodes on a ring around a gradient core |
-| Case studies | Inline SVG charts, flow diagram and module grid |
-| Case art | SVG gradient chart / flow / grid variants |
-| Dark bands and banners | `--band-mesh`: layered radial + conic gradients with a masked grid (`.band-mesh`) |
-| Closing band | Same mesh, plus the type stack |
+| Where | How |
+|-------|-----|
+| Homepage hero | CRM pipeline board: SVG with four stages, nine enquiry cards, mono labels, “avg first reply 09 min” |
+| Service loop | SVG orbit: five stations around a hairlined core, `FIG. 01 — THE LOOP` |
+| Stack | SVG layered rows with numbered bands, `FIG. 02` |
+| Enquiry path | SVG five-box flow with copper arrows, `FIG. 03` |
+| Case chart | SVG bars + line with mono caption, `FIG. 04` |
+| Module grid | SVG 3×3 hairlines, `FIG. 05` |
+| Tile texture | CSS gradients + masked grids |
 
-Why: vector art is a few hundred bytes, scales to any breakpoint without srcset, never blocks LCP, and can be restyled from CSS variables when the palette changes.
+Figures are captioned like drawings (`FIG. 04 — ILLUSTRATIVE SHAPE, NOT A CLIENT RESULT`) because that is the honest register: the diagrams explain a system, they are not client results.
 
+## Motion
+
+* Reveals: 14px rise, 520ms, only when `.js` is present and only once per element.
+* Hover: 200ms, colour and 3px shifts. No parallax, no scroll hijack.
+* Reduced motion: all transitions and reveals collapse to instant.

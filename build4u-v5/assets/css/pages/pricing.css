@@ -1,84 +1,18 @@
-/* Build4U — pricing page */
-.plan-grid--page {
-	align-items: stretch;
+/* Pricing — three columns, one ledger. */
+.price-grid {
+	margin-top: var(--s-2);
 }
 
-.plan-card__summary {
-	margin: 0 0 var(--s-3);
-	font-size: 0.9375rem;
-	color: var(--c-text);
-}
-
-.plan-card__split {
-	display: grid;
-	gap: var(--s-2);
-	margin: 0 0 var(--s-4);
-	padding: var(--s-3) var(--s-4);
-	border-radius: var(--radius-sm);
-	background: rgba(234, 242, 254, 0.55);
-}
-
-.plan-card__split p {
-	margin: 0;
-	display: grid;
-	gap: 1px;
-}
-
-.plan-card__split strong {
-	font-family: var(--font-display);
-	font-size: 0.6875rem;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	color: var(--c-blue-700);
-}
-
-.plan-card__split span {
-	font-size: 0.8125rem;
-	color: var(--c-muted);
-}
-
-/* Cost list */
-.cost-list {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-	display: grid;
+.price {
 	gap: var(--s-2);
 }
 
-.cost-list li {
-	display: grid;
-	grid-template-columns: 40px minmax(0, 1fr);
-	gap: var(--s-3);
-	align-items: start;
-	margin: 0;
-	padding: var(--s-4);
-	border-radius: var(--radius-md);
-	background: #fff;
-	box-shadow: var(--shadow-soft), inset 0 1px 0 #fff;
+.price__foot .btn {
+	min-height: 48px;
 }
 
-.cost-list > li > span {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	width: 40px;
-	height: 40px;
-	border-radius: 12px;
-	background: var(--c-blue-50);
-	color: var(--c-blue-700);
-}
-
-.cost-list strong {
-	display: block;
-	font-family: var(--font-display);
-	font-size: 0.9375rem;
-	color: var(--c-navy-900);
-	margin-bottom: 1px;
-}
-
-.cost-list p {
-	margin: 0;
-	font-size: 0.8125rem;
-	color: var(--c-muted);
+@media (min-width: 981px) {
+	.price {
+		min-height: 100%;
+	}
 }

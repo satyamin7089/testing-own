@@ -61,7 +61,7 @@ Activating the theme runs `inc/installer.php`:
 
 It is idempotent: an existing page with the same slug is reused and its content is never touched. Re-run it from **Appearance → Themes → Install demo pages**.
 
-## Sections per template
+## Sections per template (V6)
 
 | Template | Sections |
 |----------|----------|
@@ -73,4 +73,5 @@ It is idempotent: an existing page with the same slug is reused and its content 
 | `about.php` | 11 |
 | `work.php`, `contact.php`, `blog.php`, `thank-you.php`, `privacy-policy.php`, `terms.php` | 10 |
 
-Every section is written inline in its template — no content arrays, no section helpers.
+Every section is written inline in its template — no content arrays, no section
+helpers, no block patterns.

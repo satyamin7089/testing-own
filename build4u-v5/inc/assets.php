@@ -120,6 +120,7 @@ function b4u_preload_fonts() {
 	$fonts = array(
 		'assets/fonts/ibm-plex-sans-latin-600-normal.woff2',
 		'assets/fonts/ibm-plex-sans-latin-400-normal.woff2',
+		'assets/fonts/ibm-plex-mono-latin-400-normal.woff2',
 	);
 	foreach ( $fonts as $font ) {
 		if ( ! file_exists( BUILD4U_DIR . '/' . $font ) ) {

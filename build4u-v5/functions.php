@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BUILD4U_VERSION', '5.2.0' );
+define( 'BUILD4U_VERSION', '6.0.0' );
 define( 'BUILD4U_DIR', get_template_directory() );
 define( 'BUILD4U_URI', get_template_directory_uri() );
 
@@ -16,7 +16,6 @@ require_once BUILD4U_DIR . '/inc/setup.php';
 require_once BUILD4U_DIR . '/inc/assets.php';
 require_once BUILD4U_DIR . '/inc/brand.php';
 require_once BUILD4U_DIR . '/inc/helpers.php';
-require_once BUILD4U_DIR . '/inc/content.php';
 require_once BUILD4U_DIR . '/inc/nav.php';
 require_once BUILD4U_DIR . '/inc/seo.php';
 require_once BUILD4U_DIR . '/inc/schema.php';
