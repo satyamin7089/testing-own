@@ -5,9 +5,7 @@
 
 import { initHeader, initMegaMenu, initDrawer } from './nav.js';
 import { initReveals, initParallax } from './motion.js';
-import { initEcosystem } from './ecosystem.js';
 import { initLeadForms } from './forms.js';
-import { initFeatureToggle } from './feature-toggle.js';
 import { initStickySplit } from './sticky-split.js';
 
 const ready = ( fn ) => {
@@ -27,6 +25,8 @@ const loadTemplateModule = () => {
 	const key = ( document.body.className.match( /b4u-template-([a-z0-9-]+)/ ) || [] )[ 1 ];
 	const modules = {
 		home: () => import( './pages/home.js' ).then( ( m ) => m.initHome() ),
+		ecosystem: () => import( './pages/ecosystem.js' ).then( ( m ) => m.initEcosystem() ),
+		'custom-development': () => import( './pages/custom-development.js' ).then( ( m ) => m.initFeatureToggle() ),
 	};
 	if ( key && modules[ key ] ) modules[ key ]();
 };
@@ -37,9 +37,7 @@ ready( () => {
 	initDrawer();
 	initReveals();
 	initParallax();
-	initEcosystem();
 	initLeadForms();
-	initFeatureToggle();
 	initStickySplit();
 	loadTemplateModule();
 } );
